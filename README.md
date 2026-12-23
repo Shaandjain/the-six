@@ -89,7 +89,7 @@ On the left the bounced light is switched off, on the right it is on: the low su
   <img src="docs/images/missions.jpg" width="49%" alt="The list of missions as a subway line, with a transfer slip for the first one">
 </p>
 
-There are 17 missions, 13 races against seven regular opponents and 6 time trials, plus 16 speed traps, 14 drift spots and 10 jumps. In the first mission you take six coffees up Bay Street before they get cold. Later you drive a sleeping raccoon home, carry a loveseat on the rear wing, catch the night streetcar because somebody left a double bass on it, and drive the man who rehearses the Stanley Cup parade every May. People, companies and stories are invented.
+There are 17 missions, 13 races against seven regular opponents and 6 time trials, plus 16 speed traps, 8 average-speed zones, 14 drift spots and 10 jumps. In the first mission you take six coffees up Bay Street before they get cold. Later you drive a sleeping raccoon home, carry a loveseat on the rear wing, catch the night streetcar because somebody left a double bass on it, and drive the man who rehearses the Stanley Cup parade every May. People, companies and stories are invented.
 
 Up to 90 vehicles and 250 people move around you. Streetcars open their doors at stops, and you wait behind them. Pedestrians always get out of the way in time. Every sound is computed while you play, including the 20 songs on five radio stations.
 

@@ -28,7 +28,7 @@ heavy tools/city/check_pack.py public/city    # validator, exit code 1 on errors
 heavy tools/city/world_preview.py out.png Queen/Spadina:60 12 lanes,signals,props     # graph and props from above, without the engine
 ```
 
-`pack_city.py` takes an area: `core` (the default), `all`, another window of `config.WINDOWS`, `x0,z0,x1,z1` or tiles such as `0_1,0_2`. It rewrites only tiles whose inputs changed, unless `force` follows, and leaves everything outside the area as it is. `props.py` always does the whole city. Both must work from the same `graph.npz`, because signal numbers follow the order of the intersections and the masts carry them.
+`pack_city.py` takes an area: `core` (the default), `all`, another window of `config.WINDOWS`, `x0,z0,x1,z1` or tiles such as `0_1,0_2`. It rewrites only tiles whose inputs changed, unless `force` follows, and leaves everything outside the area as it is. `props.py` always does the whole city. Both must work from the same `graph.npz`, because signal numbers follow the order of the intersections and the masts carry them. After packing, `node tools/test/vehicle/openings.mjs` finds the walls that stand across a lane and writes the ways through them for the collision world ([vehicle](vehicle.md)).
 
 | After a change of | run |
 |---|---|
@@ -71,7 +71,7 @@ All 545 tiles of `config.REGION`, 285 MB for the full tiles and 84 MB for the LO
 
 ## Known gaps
 - The packed city is older than the programs. A full run is due and will bring fewer kinks and sharp bends in the lanes (the validator counts 290 and 99), no turns across a curb, no lanes on streets that close right behind the last intersection, no trees in the asphalt of parking lots, street trees of 8 to 13 m instead of 20 m in the pits of main streets, no second pole beside a lamp at streetcar corners and no wires under 2 m. Its effects on streets and buildings are listed on their pages.
-- `check_pack.py` reports 14 buildings across a street, walls far outside the height of their building (both under [buildings](buildings.md#known-gaps)) and 5 lane points without a surface ([roads](roads.md#known-gaps)).
+- `check_pack.py` reports 14 buildings across a street, walls far outside the height of their building (both under [buildings](buildings.md#known-gaps)) and 5 lane points without a surface, which lie in cracks at the ends of bridges ([roads](roads.md#known-gaps)).
 - Six lanes obey a signal group of another direction: Parliament Street at Bloor (1437, -1818) and Eireann Quay at (-1815, 1411). The last placement found no room for 25 signal masts and 50 signal poles.
 - `tools/test/vehicle/lanes.mjs` finds furniture in car lanes at 57 places, 46 of them on streets, all barriers of closures at the edge of the map that stand right behind an intersection. No tree, expressway lamp or work zone stands in a lane, but 1,210 trees stand in the asphalt of parking lots and 33 in that of laneways. One construction fence floats at (1884, 1173).
 - On the bridges of Bathurst Street, Spadina Avenue and Dufferin Street most lamps stand on the ground 1.4 to 8.7 m below the road.

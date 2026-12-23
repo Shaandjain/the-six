@@ -1181,6 +1181,9 @@
   min-height: 0;
   border-top: 0.15rem solid #16130d;
 }
+.slip:empty {
+  display: none;
+}
 .slip.short {
   grid-template-rows: auto;
 }

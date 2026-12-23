@@ -182,6 +182,8 @@ export class Book implements Screen {
     );
     if (marks[0]) this.show(marks[0]);
     else {
+      // nothing takes the focus on an empty page, so the foot keeps the words of the page before
+      this.panel.say('');
       put(this.slip);
       put(this.act);
     }
