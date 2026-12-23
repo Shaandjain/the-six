@@ -21,7 +21,7 @@ Every picture on this page was taken inside the game. To drive it yourself, go t
   <img src="docs/images/toronto-sign.jpg" width="49%" alt="The Toronto sign and City Hall at blue hour, mirrored in the pool of Nathan Phillips Square">
 </p>
 
-The map is 1:1 and covers 36 km², from Dufferin Street to Broadview Avenue and from the harbour up to Bloor Street, with a corner that reaches Casa Loma. Street widths, lanes, one-way rules, turn arrows, signals, streetcar tracks and stops come from City of Toronto open data and from OpenStreetMap. So do the buildings, the shops and the street trees with their species.
+The map is 1:1 and covers 34 km², from Dufferin Street to Broadview Avenue and from the harbour up to Bloor Street, with a corner that reaches Casa Loma. Street widths, lanes, one-way rules, turn arrows, signals, streetcar tracks and stops come from City of Toronto open data and from OpenStreetMap. So do the buildings, the shops and the street trees with their species.
 
 <table>
   <tr><td>Buildings</td><td>44,389 on the map and 5,256 around it for the skyline, with 23 landmarks modelled one by one</td></tr>

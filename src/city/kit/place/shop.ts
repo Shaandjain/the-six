@@ -1,6 +1,5 @@
 /** Main streets: cornices, awnings, gooseneck lamps, parapet gables, oriels, fire escapes, window units and pipes.
- *  Signs: shopsigns.ts. Sizes and shares: docs/research/facades.md sections 6 (F07, F18, F19), 7 and 8, photos in
- *  .cache/refs/facades. */
+ *  Signs: shopsigns.ts. Sizes and shares: docs/research/facades.md sections 6 (F07, F18, F19), 7 and 8. */
 import { hash01, hash2, hashU32, rng } from '../../../core/rng';
 import { openingAt } from '../../facades/layout';
 import { FAMILY, FLAG, KIND, OPEN, SHOPBIT, SIGN } from '../../facades/model';

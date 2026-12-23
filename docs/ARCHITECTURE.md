@@ -82,7 +82,7 @@ Between the steps of the compiler a tile is an `.npz` with these arrays (absent 
 | `bv`, `bi` | same | walls and roofs, surface `facade`. mat = building index; extra = wall flags; u = metres along the wall from its left end seen from outside, v = metres above the base |
 | `cv`, `ci`, `hv`, `hi` | same | simpler buildings for the distance, and the coarsest mesh of those over 25 m for the skyline |
 | `pt`, `pp`, `pv` | u16 [n], f32 [n·4], u32 [n] | street furniture: type, x y z yaw, variant seed |
-| `tt`, `tp` | u8 [n], f32 [n·5] | trees: species, x y z, height, crown radius |
+| `tt`, `tp` | u8 [n], f32 [n·5] | trees, shrubs and flower beds: species, x y z, height, crown radius |
 | `sb`, `sp`, `sn`, `sw` | u32 [n], f32 [n·8], u32 [n], u16 [n] | storefronts: building, lower left corner, wall direction, width, height, kind; name; wall id |
 | `ab`, `ak`, `ap` | u32, u8, f32 [n·8] | anchors for 3D pieces: gable, bay, porch, chimney, dormer, door, cornice, balcony stack |
 | `wv`, `wi` | world | lake, harbour slips, Don, fountains: surface `water` |

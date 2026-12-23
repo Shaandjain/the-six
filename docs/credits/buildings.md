@@ -4,7 +4,7 @@ Everything shipped for buildings (`public/city/buildings.pack`, `far.pack`, the 
 
 | Source | Used for | Licence |
 |---|---|---|
-| City of Toronto, 3D Massing (multipatch) | towers, roof type, ridge and eave heights, far skyline | Open Government Licence - Toronto |
+| City of Toronto, 3D Massing (multipatch, and the shapefile for the far skyline) | towers, roof type, ridge and eave heights, far skyline | Open Government Licence - Toronto |
 | City of Toronto, Topographic Mapping: building outlines | footprints and heights of low buildings | Open Government Licence - Toronto |
 | City of Toronto, Property Boundaries | lot lines that divide rows, condominium lots | Open Government Licence - Toronto |
 | City of Toronto, Address Points | street, number, side of the front | Open Government Licence - Toronto |

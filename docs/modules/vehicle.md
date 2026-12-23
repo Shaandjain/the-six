@@ -68,7 +68,7 @@ Printed by `tools/test/physics.mjs`, which runs the code of the game in Node.
 - `addTrees(tileKey, tp)` and `removeTrees(tileKey)` take the tree array of a tile (x y z height crown-radius) and make the trunks near the car solid; `src/city/layers.ts` calls them. The `tag` of a `collision` with a prop is what it is made of: wood, concrete or metal.
 
 ## Known gaps
-1. The westbound exit ramp of the Gardiner ends one of its two lanes against a parapet at (594, 946): 7 g and a spin at 114 km/h. Where bridges and ramps meet there are steps of up to 1 m (x 785 to 885, 434 and 1453 to 1483, z about 985 and 936), which the car rides over with 1.6 to 3.5 g. Bloor Street East throws the car at x 766 to 809, z about -2016.
+1. Gardiner, westbound exit ramp: the left lane drops 2.6 m at (603, 947) and then runs into the deck of the right lane, 7 g and a spin at 114 km/h. The outer eastbound lane drops 2.9 m at (790, 986) and runs under the deck beside it. At x 425 to 433 and 1455 to 1484 parapets and railings stand across the lanes. The car drives through them. Bloor Street East throws the car at x 766 to 809, z about -2016.
 2. The feel rests on measured manoeuvres and a program that can only press keys. The rumble follows the table in [Game feel](../research/game-feel.md), 14.2, and has not been tried with a gamepad in hand.
 3. What one sees and what one can hit differ on the ramps: parapets stand across lanes although one drives through them, and masts of the street below reach through at (660, 950) and (816, 989).
 4. Work-zone furniture stands in 46 street lanes, and house walls reach into narrow laneways, for example at (-1702, -8), (-1945, -1736), (1073, -649) and (1101, -680).

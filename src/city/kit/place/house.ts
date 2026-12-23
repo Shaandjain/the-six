@@ -1,5 +1,5 @@
 /** Houses: porch or stoop at the front door, front yard, gables, eaves, chimneys and the small things people add.
- *  Sizes: docs/research/facades.md sections 3 and 6 (F08, F09, F21, F22) and the photos in .cache/refs/facades. */
+ *  Sizes: docs/research/facades.md sections 3 and 6 (F08, F09, F21, F22). */
 import { flagged, frameOf, solidAt, wallNear, type Site } from '../site';
 import {
   bins,
