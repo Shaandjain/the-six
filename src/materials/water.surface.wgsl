@@ -1,8 +1,7 @@
 #include <common/weather>
-// Lake, harbour, river and pools. Four octaves of real travelling waves; whatever is too small for a pixel becomes
-// roughness, which is
-// what draws the glitter path of the sun and the long streaks of city lights. mat: 0 lake, 1 harbour and slips, 2
-// river, 3 pool
+// Lake, harbour, river and pools. Five octaves of travelling waves; whatever is too small for a pixel becomes
+// roughness, which is what draws the glitter path of the sun and the long streaks of city lights.
+// mat: 0 lake, 1 harbour and slips, 2 river, 3 pool
 @group(3) @binding(0) var waves: texture_2d_array<f32>;  // tools/tex/masks.py: slopes in two phases
 struct VIn {
   @location(0) pos: vec3f,

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-/** Drives missions by script, without a picture: node tools/test/missions_play.mjs [M01 R03 races trials showcases
- *  errands ...|all] [--style careful,quick,fast] [--city /city_test] [--talk] [--limit 1500] One line per run: time,
+/** Drives missions by script, without a picture: node tools/test/missions_play.mjs [M01 R03 races trials
+ *  ...|all] [--style careful,quick,fast] [--city /city_test] [--talk] [--limit 1500] One line per run: time,
  *  medal, result, penalties. --talk prints the whole log. Exit code 1 when something cannot be finished. */
 import { open } from './missions_env.mjs';
 

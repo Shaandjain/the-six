@@ -1,7 +1,7 @@
 #include <common/weather>
 #include </src/materials/ground_parts.wgsl>
 // Paint, rails, covers and tar lying on the ground, drawn as decals. What uv means depends on the material:
-// docs/modules/roads.md, "Markings".
+// docs/modules/roads.md, "Vertices".
 struct VIn {
   @location(0) pos: vec3f,
   @location(1) nrm: vec2f,

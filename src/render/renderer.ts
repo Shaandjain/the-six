@@ -60,7 +60,7 @@ export interface RenderPass {
 export type Quality = 'low' | 'medium' | 'high' | 'ultra';
 export const QUALITIES: Quality[] = ['low', 'medium', 'high', 'ultra'];
 
-/** A moving occluder: cars, streetcars, people. Push into r.boxes every frame during update(). */
+/** A moving occluder: cars and streetcars. Push into r.boxes every frame during update(). */
 export interface OBoxDesc {
   pos: Vec3;
   yaw: number;

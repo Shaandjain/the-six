@@ -1,4 +1,4 @@
-"""City tree inventory -> plants of the game. Used by the tile compiler (tools/city/props.py).
+"""City tree inventory -> plants of the game, for checking the names. The tile compiler has its own rules in tools/city/world_green.py.
   from species import classify, size          (sys.path needs tools/vegetation)
   i = classify('Maple, Norway Crimson King')  index into data/trees.json for the `tt` array, -1 = nothing stands there
   h, r = size(i, dbh, seed)                   height and crown radius in metres for `tp`; numbers or arrays, trunk diameter in cm

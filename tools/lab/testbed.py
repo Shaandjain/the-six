@@ -326,5 +326,6 @@ for k, c in enumerate(np.unique(C)):
     arrays[f'v{k}'] = vv.reshape(-1)
     arrays[f'i{k}'] = inv.reshape(-1).astype(np.uint32)
     meta.append({'min': f[:, :3].min(0).tolist(), 'max': f[:, :3].max(0).tolist(), 'tris': len(t)})
+os.makedirs('public/lab', exist_ok=True)
 n = pack.write('public/lab/downtown.pack', {'chunks': meta}, arrays)
 print('chunks', len(meta), 'tris', sum(m['tris'] for m in meta), 'MB', round(n / 1e6, 1))

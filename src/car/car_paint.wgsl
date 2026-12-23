@@ -118,7 +118,7 @@ fn hexEdge(p: vec2f) -> f32 {
   let g = abs(select(b, a, dot(a, a) < dot(b, b)));
   return max(g.x, dot(g, vec2f(.5, .8660254)));
 }
-/** Black honeycomb grille, 8 mm cells 7 mm deep. The walls inside each cell show when one looks at it from the side. */
+/** Black honeycomb grille, 8.5 mm cells 7 mm deep. The walls inside each cell show when one looks at it from the side. */
 fn honeycomb(s: ptr<function, Surface>, k: Skin, V: vec3f) {
   let c = .0085;
   let v = toCar(V);

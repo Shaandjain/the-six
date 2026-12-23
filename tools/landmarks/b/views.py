@@ -64,6 +64,7 @@ def main():
             if i in VIEWS
             else []
         )
+    os.makedirs(f'{ROOT}/{OUT}', exist_ok=True)
     if '--gpu' not in flags:
         for i, n, w in jobs:
             W, H = 1000, 750

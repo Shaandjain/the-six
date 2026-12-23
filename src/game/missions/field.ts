@@ -1,6 +1,6 @@
 /** A race as an engine. Line: one drivable line through every corner of every lap, with its gates, its finish and the
  *  room to pass. Field: who drives it, who is where, who is first. The seven people of dossier section 6 and their
- *  habits live here too. races.ts and the errand PATIO SEASON use it. */
+ *  habits live here too. races.ts and races_odd.ts use it. */
 import type { Ctx, MissionPlace, MissionRun, TrafficAgent } from '../api';
 import type { Vec3 } from '../../core/math';
 import DATA from '../../../data/missions/events.json';

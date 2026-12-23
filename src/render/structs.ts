@@ -24,7 +24,7 @@ export const LightLayout = new StructLayout('Light', {
   cone: 'vec4f', // cos inner, cos outer, spare, tube half length
 });
 
-/** Dynamic oriented boxes (cars, streetcars, people) used by GI, AO and reflections because they are not in the height
+/** Dynamic oriented boxes (cars, streetcars) used by GI, AO and reflections because they are not in the height
  *  clipmap. */
 export const BoxLayout = new StructLayout('OBox', {
   pos: 'vec4f', // centre xyz, w = yaw

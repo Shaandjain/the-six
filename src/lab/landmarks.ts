@@ -3,7 +3,7 @@
  *  cam=x,y,z,tx,ty,tz,fov any other camera
  *  at=<landmark id>       orbit one: az=degrees (0 = from the south, 90 = from the east), dist=m, eye=height above its ground, aim=0..1 up its height
  *  groups=a,b,c           which index files to read (example = the worked example)
- *  ctx=a|b|c|none         neighbourhood built by tools/landmarks/context.py, none = flat ground at ground=y        lm=id,id   load only these landmarks
+ *  ctx=a|b|none           neighbourhood written by tools/landmarks/context.py, none = flat ground at ground=y        lm=id,id   load only these landmarks
  *  mods=sky,gi,post       other render modules to switch on, all of them by default when they exist (mods=none for the bare engine)
  *  open=1.5               stops the camera may open up at night: the lab has no street lamps, so the meter would brighten it far beyond a lit street
  */
@@ -139,9 +139,14 @@ lab(async page => {
     }
   const api = installLandmarks(r, undefined, params.get('groups')?.split(','));
   await api.ready;
-  const ctx = params.get('ctx') ?? 'a';
-  if (ctx !== 'none') await context(r, ctx, api);
-  else plane(r, num('ground', 0));
+  const ctx = params.get('ctx') ?? 'a',
+    flat = () => plane(r, num('ground', 0));
+  if (ctx === 'none') flat();
+  else
+    await context(r, ctx, api).catch(() => {
+      console.warn(`no neighbourhood, so flat ground: run tools/landmarks/context.py ${ctx}`);
+      flat();
+    });
   const aim = () => {
     const L = params.has('at') && api.get(params.get('at')!);
     if (L) {

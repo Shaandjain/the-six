@@ -10,7 +10,8 @@ const wgsl = (dir: string, out: Record<string, string> = {}) => {
   for (const e of readdirSync(dir, { withFileTypes: true })) {
     const p = join(dir, e.name);
     if (e.isDirectory()) wgsl(p, out);
-    else if (e.name.endsWith('.wgsl')) out['/src/' + p.slice(src.length)] = readFileSync(p, 'utf8');
+    else if (e.name.endsWith('.wgsl'))
+      out['/src/' + p.slice(src.length).replaceAll('\\', '/')] = readFileSync(p, 'utf8');
   }
   return out;
 };
@@ -66,6 +67,7 @@ const freshPublic: Plugin = {
 // HMR is off on purpose: several tools screenshot pages while files are being edited,
 // and a hot reload mid-capture would ruin the frame. Reload the page by hand.
 export default defineConfig({
+  appType: 'mpa', // a missing file is a 404 and not index.html
   plugins: [freshPublic],
   server: {
     port: 5199,
@@ -75,6 +77,6 @@ export default defineConfig({
   },
   preview: { port: 5198 },
   worker: { format: 'es' },
-  build: { target: 'esnext', assetsInlineLimit: 0, chunkSizeWarningLimit: 4000, license: true },
+  build: { target: 'esnext', assetsInlineLimit: 0, chunkSizeWarningLimit: 5000, license: true },
   optimizeDeps: { include: ['@dimforge/rapier3d-simd-compat'] },
 });

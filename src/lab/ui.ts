@@ -1,6 +1,6 @@
 /** UI lab. The whole interface over a still picture, with the real streets, a simulated drive and stand-in missions; no
  *  WebGPU needed. ?screen=boot|title|drive|pause|settings|sky|garage|missions|map|howto|credits|photo|specimen
- *  &hour=0-24 &bg=golden|day|night|snow painted streets, white|black, or a picture: &bg=/.cache/shots/x.png  &city=test
+ *  &hour=0-24 &bg=golden|day|night|snow painted streets, white|black, or a picture: &bg=/path/to/picture.png  &city=test
  *  the small test city &t=seconds of simulated driving before the shot (14)  &from= &to= place ids  &cap=m/s  &live=1
  *  the drive goes on  &step=n how far the loading map is &stations=ids found, comma between  &ride=station id: play the
  *  subway ride

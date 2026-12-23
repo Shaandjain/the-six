@@ -21,7 +21,7 @@ fn surfaceVertex(v: VIn) -> VS {
 }
 
 #if PASS_CUBE
-// the environment cube is 128 pixels wide: mean colours do
+// the environment cube is at most 256 pixels wide: mean colours do
 fn surfaceFragment(i: V2F, front: bool) -> Surface {
   let h = surfaceHf(i).albedo;
   var s = defaultSurface();

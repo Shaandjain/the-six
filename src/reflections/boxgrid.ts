@@ -1,4 +1,4 @@
-/** Which of the moving boxes (cars, people) stand where: a grid around the camera with one bit per box, so that a ray
+/** Which of the moving boxes (cars, streetcars) stand where: a grid around the camera with one bit per box, so that a ray
  *  tests the few on its way and not all 128. Traced by boxgrid.wgsl. */
 import { MAX_BOXES, type Renderer } from '../render/renderer';
 

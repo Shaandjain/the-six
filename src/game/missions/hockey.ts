@@ -1,5 +1,5 @@
 /** Road hockey on a side street: two nets, six kids, one rule. Somebody shouts "Car!", the nets go to the curb, the car
- *  goes by, "Game on!". Used by the living jokes and by the errand GAME ON. */
+ *  goes by, "Game on!". Used by the living jokes. */
 import type { RoadEdge } from '../api';
 import type { Vec3 } from '../../core/math';
 import { MAT } from '../../materials/table';

@@ -1,6 +1,6 @@
 #include <common/math>
 #use frame, boxes
-// Dynamic oriented boxes (cars, streetcars, people): ray test and exact occlusion.
+// Dynamic oriented boxes (cars, streetcars): ray test and exact occlusion.
 // world -> box axes, yaw turns left from -Z
 fn boxLocal(b: OBox, v: vec3f) -> vec3f {
   let c = cos(b.pos.w);

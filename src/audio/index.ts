@@ -6,7 +6,7 @@ import { Director } from './director';
 import { Host } from './host';
 import { Radio } from './radio/index';
 
-/** `horn` is remembered: 'horn', or the two that missions give away, 'horn-chime' and 'horn-arena' */
+/** `horn`: which one the key sounds. 'horn', or 'horn-chime' and 'horn-arena', which no mission hands out yet */
 export interface Audio extends AudioApi {
   host: Host;
   director: Director;

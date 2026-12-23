@@ -1,5 +1,5 @@
 /** The missions without the picture: city data, a kinematic car, stand-ins for input and HUD that write down what
- *  happened. Used by tools/test/missions*.mjs in Node and by lab/missions.html?sim=1, so a mission can be driven end to
+ *  happened. Used by tools/test/missions*.mjs in Node and by lab/missions_a.html?sim=1, so a mission can be driven end to
  *  end in a second or two. */
 import type { Action, CityApi, Ctx, HudApi, InputApi, PlayerApi, TrafficAgent } from '../game/api';
 import type { Vec3 } from '../core/math';

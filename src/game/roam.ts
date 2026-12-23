@@ -1,7 +1,6 @@
 /** The free city between two missions. This file owns the frame: scenes that exist only while the car is near, marks
  *  for the map, light, weather and season, the radio's small talk, the edge of the map. What there is to do has files
- *  of its own in src/game/missions: gord (speed traps), stunts (zones, drifts, jumps), finds, jokes, races, showcases,
- *  errands, opening. */
+ *  of its own in src/game/missions: gord (speed traps), stunts (zones, drifts, jumps), finds, jokes, races, opening. */
 import type { Ctx, MissionDef, MissionMark, MissionPart, MissionPlace, WeatherName } from './api';
 import type { Vec3 } from '../core/math';
 import { clamp } from '../core/math';
@@ -90,7 +89,7 @@ export const safely = (f: () => void) => {
 
 type File = { create(R: Roam): RoamPart };
 
-const FILES = import.meta.glob(['./missions/{gord,stunts,finds,jokes,races,showcases,errands,opening}.ts']) as Record<
+const FILES = import.meta.glob(['./missions/{gord,stunts,finds,jokes,races,opening}.ts']) as Record<
   string,
   () => Promise<File>
 >;
