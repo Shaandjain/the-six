@@ -1,0 +1,23 @@
+/** Places worth looking at with the kit on: [camera x, height, z, target x, height, z], heights above the ground there,
+ *  0 = eye level */
+export const VIEWS: Record<string, [number, number, number, number, number, number]> = {
+  queen_west: [-1440, 0, 50, -1700, 8, 43],
+  king_bay: [118, 0, 430, -200, 40, 430],
+  bay_north: [-14, 0, 90, -20, 32, -160],
+  wellington: [-700, 0, 585, -380, 26, 584],
+  chinatown: [-1246, 0, -560, -1264, 9, -330],
+  kensington: [-1513, 0, -640, -1513, 6, -800],
+  kensington_ave: [-1406, 0, -470, -1407, 6, -620],
+  cabbagetown: [1546, 0, -1120, 1541, 5, -1240],
+  palmerston: [-2095, 0, -1400, -2098, 6, -1540],
+  annex: [-1172, 0, -2140, -1174, 7, -2290],
+  cityplace: [-1180, 0, 1004, -1480, 40, 1010],
+  yonge: [179, 0, -300, 181, 14, -40],
+  yonge_wellesley: [178, 0, -1370, 150, 9, -1440],
+  gooderham: [640, 0, 568, 480, 16, 602],
+  air_queen: [-1500, 90, 260, -1640, 5, 20],
+  air_cabbage: [1500, 75, -1060, 1580, 5, -1260],
+  air_core: [-520, 260, 980, 40, 60, 380],
+  air_kensington: [-1380, 90, -560, -1530, 5, -740],
+  air_condo: [-900, 210, 1500, -1350, 60, 1020],
+};

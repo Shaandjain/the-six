@@ -1,0 +1,33 @@
+{
+  "name": "the-six",
+  "private": true,
+  "author": "Shaan Jain",
+  "license": "UNLICENSED",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "An open-world driving game in downtown Toronto for the browser, on a WebGPU renderer with real-time global illumination and HDR.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node tools/start.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && node tools/start.mjs --build",
+    "check": "tsc --noEmit",
+    "test": "node tools/test/missions.mjs && node tools/test/missions_roam.mjs && node tools/test/traffic/game.mjs && node --test tools/test/physics.mjs",
+    "format": "prettier --write \"src/**/*.{ts,css}\" \"tools/**/*.{ts,mjs}\" \"lab/*.html\" index.html vite.config.ts",
+    "shot": "node tools/shot.mjs",
+    "photo": "node tools/photo.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-simd-compat": "^0.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@webgpu/types": "^0.1.74",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}

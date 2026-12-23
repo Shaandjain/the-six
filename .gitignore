@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.cache/
+__pycache__/
+*.log
+.DS_Store
+
+# made by tools/city/buildings_lab.py, tools/city/ground_lab.py and tools/landmarks/context.py for their lab pages
+public/lab/*
+!public/lab/downtown.pack
+# locks and the worked example of tools/landmarks
+.*.lock
+public/city/landmarks/example*

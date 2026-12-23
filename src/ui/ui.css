@@ -1,0 +1,2601 @@
+/* THE SIX, interface. Materials: vitrolite wall tile, black enamel wayfinding signs, blue street plates, printed paper. Flat colour, square corners, everything on the tile grid. 1rem = 10 px on a 1512 x 982 window (dom.ts fitScale); --tw --th --g are whole device pixels. Two text weights, plus the station lettering. */
+@font-face {
+  font-family: 'Six Station';
+  src: url(/fonts/six-station.woff2) format('woff2');
+  font-display: block;
+}
+@font-face {
+  font-family: 'Six Text';
+  font-weight: 400;
+  src: url(/fonts/jost-text.woff2) format('woff2');
+  font-display: block;
+}
+@font-face {
+  font-family: 'Six Text';
+  font-weight: 700;
+  src: url(/fonts/jost-strong.woff2) format('woff2');
+  font-display: block;
+}
+
+.six {
+  --black: #0d0d0e;
+  --white: #f6f4ec;
+  --yellow: #f8c300;
+  --red: #c8202a;
+  --green: #00853c;
+  --blue: #0b4a94;
+  --sky: #0079b8;
+  --grey: #a7a59d;
+  --rule: #37373a;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  color: var(--white);
+  font:
+    400 1.7rem/1.3 'Six Text',
+    sans-serif;
+  font-feature-settings: 'tnum', 'ss01', 'kern';
+  -webkit-font-smoothing: antialiased;
+  text-align: left;
+}
+.six *,
+.six *::before,
+.six *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.six button,
+.six input {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  text-align: inherit;
+  border-radius: 0;
+  outline: none;
+  cursor: pointer;
+}
+.six strong,
+.six b {
+  font-weight: 700;
+}
+.six i {
+  font-style: normal;
+}
+.six svg {
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  overflow: visible;
+}
+.six .mark {
+  stroke-width: 1.7;
+}
+.six .sym {
+  stroke-width: 1.9;
+}
+.six .arrow {
+  stroke-width: 3.6;
+  stroke-linejoin: miter;
+  stroke-linecap: butt;
+}
+.st {
+  font-family: 'Six Station';
+  font-weight: 400;
+  line-height: 0.7;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-feature-settings: 'kern';
+}
+.gone {
+  display: none !important;
+}
+
+/* ------------------------------------------------ station wall */
+.wall {
+  position: absolute;
+  background:
+    var(--shades) 0 0 / calc(var(--tw) * 13) calc(var(--th) * 11),
+    var(--tile);
+  background-color: var(--tile);
+  color: var(--ink);
+  overflow: hidden;
+  pointer-events: auto;
+  image-rendering: pixelated;
+  will-change: transform;
+}
+.wall > .trim {
+  position: absolute;
+  inset: 0 0 auto;
+  height: var(--th);
+  background: var(--trim);
+  color: var(--on-trim);
+  font: 400 calc(var(--th) * 0.62)/1 'Six Station';
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.wall > .trim span {
+  position: absolute;
+  left: calc(var(--tw) * 0.5);
+  line-height: var(--th);
+}
+.wall > .trim .side {
+  left: auto;
+  right: calc(var(--tw) * 0.5 - 0.1em);
+}
+.wall > .name,
+.wall > .under {
+  position: absolute;
+  left: calc(var(--tw) * 0.5);
+  font: 400 calc(var(--th) * var(--cap) / 0.7)/0.7 'Six Station';
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.wall > .name {
+  top: calc(var(--th) * (var(--row, 3) - 0.045));
+  transform: translateY(-100%);
+}
+.wall > .under {
+  top: calc(var(--th) * (var(--row, 3) + 0.24));
+}
+.wall > .grout {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: var(--joint, 0.62);
+  background:
+    repeating-linear-gradient(90deg, var(--grout, #8a867c) 0 var(--g), transparent var(--g) var(--tw)),
+    repeating-linear-gradient(180deg, var(--grout, #8a867c) 0 var(--g), transparent var(--g) var(--th));
+}
+.wall > .on {
+  position: absolute;
+  inset: 0;
+}
+
+/* ------------------------------------------------ line-map menu: stops on a line, the car stands at the chosen one */
+.lines {
+  position: absolute;
+}
+.lines .rail {
+  position: absolute;
+  background: var(--yellow);
+}
+.stop {
+  position: absolute;
+  display: block;
+  white-space: nowrap;
+}
+.stop .dot {
+  position: absolute;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50%;
+  background: var(--white);
+  border: 0.5rem solid var(--black);
+}
+.stop .txt {
+  position: absolute;
+  font: 400 2.5rem/1 'Six Station';
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+  padding: 0.9rem 1rem 0.8rem;
+  color: var(--ink);
+}
+.stop:focus .txt {
+  background: var(--black);
+  color: var(--white);
+}
+.stop[disabled] {
+  opacity: 0.4;
+  cursor: default;
+}
+.lines .tram {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 13.2rem;
+  height: 4rem;
+  transition: transform 0.42s cubic-bezier(0.3, 0.05, 0.15, 1);
+  pointer-events: none;
+}
+.lines .tram svg {
+  width: 100%;
+  height: 100%;
+  stroke: none;
+}
+.lines.h .stop {
+  width: var(--pitch);
+  height: 9rem;
+}
+.lines.h .rail {
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 1.2rem;
+}
+.lines.h .dot {
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, calc(-50% + 0.6rem));
+}
+.lines.h .txt {
+  left: 50%;
+  top: 3rem;
+  transform: translateX(-50%);
+}
+.lines.v .tram {
+  width: 2.8rem;
+  height: 3.66rem;
+}
+.lines.h .stop:focus .dot {
+  opacity: 0;
+}
+.lines.v .stop {
+  left: 0;
+  right: 0;
+  height: var(--th);
+}
+.lines.v .rail {
+  left: 1.6rem;
+  top: 0;
+  width: 1.2rem;
+}
+.lines.v .dot {
+  left: 2.2rem;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.lines.v .txt {
+  left: 4.4rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* ------------------------------------------------ boot */
+.boot {
+  inset: 0;
+  --grout: #55555a;
+  --joint: 0.5;
+}
+.boot > .trim {
+  display: none;
+}
+.boot > .name {
+  left: calc(50% + 0.05em);
+  transform: translate(-50%, -100%);
+}
+.boot .u {
+  position: absolute;
+  overflow: visible;
+}
+.boot .u path {
+  fill: none;
+  stroke-linecap: butt;
+}
+.boot .u .todo {
+  stroke: #47474c;
+}
+.boot .u .done {
+  stroke: var(--yellow);
+  transition: stroke-dashoffset 0.5s linear;
+}
+.boot .s {
+  position: absolute;
+  width: 2.4rem;
+  height: 2.4rem;
+  margin: -1.2rem;
+  border-radius: 50%;
+  background: var(--black);
+  border: 0.5rem solid #77777d;
+}
+.boot .s.lit {
+  width: 2.6rem;
+  height: 2.6rem;
+  margin: -1.3rem;
+  background: var(--white);
+  border-color: var(--black);
+  outline: 0.3rem solid var(--white);
+}
+.boot .s span {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  font-size: 1.9rem;
+  line-height: 1;
+  color: var(--white);
+}
+.boot .s.l span {
+  right: 3.4rem;
+}
+.boot .s.r span {
+  left: 3.4rem;
+}
+.boot .s.d span {
+  top: 3.6rem;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.boot .s.now {
+  border-color: var(--yellow);
+}
+.boot .s.now span {
+  color: var(--yellow);
+}
+.boot .say {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(var(--tw) * 4);
+  text-align: center;
+  font-size: 1.9rem;
+  line-height: 1.35;
+  text-wrap: balance;
+  color: var(--white);
+}
+.boot .say b {
+  display: block;
+  margin-bottom: 1.4rem;
+  color: var(--yellow);
+}
+
+/* ------------------------------------------------ title */
+.title {
+  --th: var(--TH);
+  --tw: var(--TW);
+  --row: 3;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: calc(var(--th) * 5);
+}
+.title .lines {
+  left: calc(var(--tw) * 0.5);
+  right: 0;
+  top: calc(var(--th) * 3.62);
+}
+
+/* ------------------------------------------------ pause: five tiles of the nearest platform */
+.pause {
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: calc(var(--tw) * 5);
+  --row: 3;
+  box-shadow: 0.5rem 0 0 var(--black);
+}
+.pause .lines {
+  left: calc(var(--tw) * 0.5);
+  right: 0;
+  top: calc(var(--th) * 5);
+}
+.pause .now {
+  position: absolute;
+  left: calc(var(--tw) * 0.5);
+  right: calc(var(--tw) * 0.5);
+  top: calc(var(--th) * (var(--vr) - 2));
+  font-size: 1.7rem;
+  line-height: calc(var(--th) / 2);
+}
+.black {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* ------------------------------------------------ panel: one entry = one row of tiles */
+.panel {
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: calc(var(--tw) * var(--tiles));
+  --row: 3;
+  box-shadow: 0.5rem 0 0 var(--black);
+  --top: 5;
+  --foot: 2;
+}
+.panel.tabbed {
+  --top: 6;
+}
+.rows {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(var(--th) * var(--top));
+  height: calc(var(--th) * (var(--vr) - var(--top) - 1 - var(--foot)));
+  overflow: hidden auto;
+  scrollbar-width: none;
+  overscroll-behavior: contain;
+  scroll-snap-type: y mandatory;
+}
+.rows > * {
+  scroll-snap-align: start;
+}
+.six .row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: var(--th);
+  padding: 0 calc(var(--tw) * 0.5);
+  font-size: 1.95rem;
+  line-height: 1;
+  cursor: pointer;
+  outline: none;
+}
+.row .lab {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.3;
+}
+.row .val {
+  font-weight: 700;
+}
+.six .row.head {
+  cursor: default;
+}
+.row.head .lab,
+.platerow .lab {
+  font-weight: 700;
+}
+.six .row.text {
+  display: block;
+  cursor: default;
+  height: auto;
+  font-size: 1.8rem;
+  line-height: calc(var(--th) / 2);
+  padding-bottom: calc(var(--th) / 2);
+  text-wrap: pretty;
+}
+.row:focus {
+  background: var(--black);
+  color: var(--white);
+}
+.six[data-device='keyboard'] .row:focus,
+.six[data-device='gamepad'] .row:focus {
+  box-shadow: inset 0 0 0 0.3rem var(--yellow);
+}
+.row .line {
+  position: relative;
+  flex: none;
+  width: calc(var(--tw) * 2.6);
+  height: var(--th);
+  touch-action: none;
+  cursor: ew-resize;
+}
+.row .line::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(50% - 0.4rem);
+  height: 0.8rem;
+  background: currentColor;
+  opacity: 0.3;
+}
+.row .fill {
+  position: absolute;
+  left: 0;
+  top: calc(50% - 0.4rem);
+  height: 0.8rem;
+  background: currentColor;
+}
+.row .tick {
+  position: absolute;
+  top: calc(50% - 0.9rem);
+  width: 0.3rem;
+  height: 1.8rem;
+  margin-left: -0.15rem;
+  background: currentColor;
+  opacity: 0.55;
+}
+.row .knob {
+  position: absolute;
+  top: 50%;
+  width: 2.4rem;
+  height: 2.4rem;
+  margin: -1.2rem;
+  border-radius: 50%;
+  background: var(--white);
+  border: 0.5rem solid var(--black);
+}
+.row:focus .fill {
+  background: var(--yellow);
+}
+.row:focus .knob {
+  outline: 0.3rem solid var(--white);
+}
+.row.slider .val {
+  width: calc(var(--tw) * 1.25);
+  text-align: right;
+  flex: none;
+}
+.row .opts {
+  display: flex;
+  flex: none;
+}
+.row .opt {
+  padding: 0 1.2rem;
+  height: 3.2rem;
+  line-height: 3.1rem;
+  white-space: nowrap;
+}
+.row .opt.on {
+  background: var(--black);
+  color: var(--white);
+  font-weight: 700;
+}
+.row:focus .opt.on {
+  background: var(--yellow);
+  color: var(--black);
+}
+.row .opt:last-child {
+  margin-right: -1.2rem;
+}
+.row .opt.on:last-child {
+  margin-right: 0;
+}
+.row .pick {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  font-weight: 700;
+}
+.row .pick i {
+  width: 0;
+  height: 0;
+  border: 0.8rem solid transparent;
+}
+.row .prev {
+  border-right-color: currentColor !important;
+  margin-left: -1rem;
+}
+.row .next {
+  border-left-color: currentColor !important;
+  margin-right: -0.8rem;
+}
+.row .one {
+  min-width: 13rem;
+  text-align: center;
+}
+.row.run .val {
+  opacity: 1;
+}
+.row .caps {
+  display: grid;
+  grid-template-columns: calc(var(--tw) * 1.25) calc(var(--tw) * 1.75);
+}
+.row .caps .key {
+  background: var(--black);
+  color: var(--white);
+  justify-self: start;
+}
+.row .caps > span:not(.key) {
+  display: flex;
+  gap: 0.4rem;
+}
+.row:focus .caps .key {
+  background: var(--white);
+  color: var(--black);
+}
+.row.wait .caps .key.now {
+  grid-column: 1 / 3;
+  background: var(--yellow);
+  color: var(--black);
+}
+.foot {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(var(--th) * (var(--vr) - var(--foot)));
+  bottom: 0;
+  background: var(--black);
+  color: var(--white);
+  padding: 1.4rem calc(var(--tw) * 0.5) 0;
+}
+.help {
+  font-size: 1.8rem;
+  line-height: 1.28;
+  height: 2.56em;
+  text-wrap: pretty;
+  max-width: 66rem;
+}
+.prompts {
+  position: absolute;
+  right: calc(var(--tw) * 0.5);
+  bottom: calc(100% + var(--th) * 0.16);
+  display: flex;
+  gap: 2.2rem;
+  font-size: 1.7rem;
+  color: var(--ink);
+  align-items: center;
+}
+.prompt {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  white-space: nowrap;
+  line-height: 1;
+}
+.prompt.live {
+  cursor: pointer;
+}
+.prompt.tight {
+  margin-right: -1.6rem;
+}
+.more {
+  position: absolute;
+  left: calc(var(--tw) * 0.5);
+  bottom: calc(100% + var(--th) * 0.16);
+  font-size: 1.7rem;
+  line-height: 2.8rem;
+  color: var(--ink);
+}
+.prompts .key {
+  min-width: 2.8rem;
+  height: 2.8rem;
+  font-size: 1.6rem;
+  padding: 0 0.7rem;
+  background: var(--black);
+  color: var(--white);
+}
+.prompts .key.round {
+  width: 2.8rem;
+  padding: 0;
+}
+.key .sym {
+  width: 1.9rem;
+  height: 1.9rem;
+  stroke-width: 2.4;
+}
+.both:not(.press) .prompt[data-k='Enter'],
+.both.press .prompt[data-k='left-right'] {
+  display: none;
+}
+.tabs {
+  position: absolute;
+  left: calc(var(--tw) * 0.5);
+  right: calc(var(--tw) * 0.5);
+  top: calc(var(--th) * 4);
+  height: var(--th);
+  display: flex;
+}
+.tabs .rail {
+  position: absolute;
+  left: calc(50% / var(--n));
+  right: calc(50% / var(--n));
+  top: 0.5rem;
+  height: 0.8rem;
+  background: var(--trim);
+}
+.tab {
+  flex: 1;
+  position: relative;
+  cursor: pointer;
+  text-align: center;
+}
+.tab .dot {
+  position: absolute;
+  left: 50%;
+  top: -0.1rem;
+  width: 2rem;
+  height: 2rem;
+  margin-left: -1rem;
+  border-radius: 50%;
+  background: var(--white);
+  border: 0.5rem solid var(--black);
+}
+.tab .txt {
+  position: absolute;
+  left: 50%;
+  top: 2.3rem;
+  transform: translateX(-50%);
+  font-size: 1.8rem;
+  line-height: 2.8rem;
+  padding: 0 0.8rem;
+  white-space: nowrap;
+}
+.tab.on .dot {
+  background: var(--black);
+  outline: 0.3rem solid var(--white);
+  outline-offset: -0.6rem;
+}
+.tab.on .txt {
+  background: var(--black);
+  color: var(--white);
+  font-weight: 700;
+}
+
+/* ------------------------------------------------ time and weather */
+.panel.sky {
+  --top: calc(var(--vr) - 8);
+}
+.dial {
+  --d: min(8.6, var(--top) - 2.5);
+  position: absolute;
+  top: calc(var(--th) * (0.5 + (var(--top) - var(--d)) / 2));
+  right: calc(var(--tw) * 0.5);
+  height: calc(var(--th) * var(--d));
+  aspect-ratio: 1;
+  cursor: grab;
+  touch-action: none;
+  border-radius: 50%;
+  outline: none;
+}
+.dial:active {
+  cursor: grabbing;
+}
+.six .ring {
+  width: 100%;
+  height: 100%;
+  stroke: none;
+}
+.ring .face {
+  fill: var(--black);
+}
+.ring .h,
+.ring .m {
+  stroke: #f6f4ec;
+  stroke-width: 1.8;
+  stroke-linecap: butt;
+}
+.ring .m {
+  stroke: #8b8c90;
+  stroke-width: 1.2;
+}
+.ring text {
+  font: 400 11.5px 'Six Station';
+  fill: #f6f4ec;
+  text-anchor: middle;
+}
+.ring g path {
+  stroke: #f8c300;
+  stroke-width: 3.4;
+}
+.ring g circle {
+  fill: #f8c300;
+}
+.ring g .disc {
+  stroke: #0d0d0e;
+  stroke-width: 3;
+}
+.ring g .bite {
+  fill: none;
+}
+.ring g.moon path {
+  stroke: #f6f4ec;
+}
+.ring g.moon circle {
+  fill: #f6f4ec;
+}
+.ring g.moon .bite {
+  fill: #1b1d24;
+}
+.dial:focus .face {
+  stroke: var(--yellow);
+  stroke-width: 5;
+}
+.six[data-device='mouse'] .dial:focus .face {
+  stroke: none;
+}
+.sunset {
+  position: absolute;
+  left: calc(var(--tw) * 0.5);
+  width: calc(var(--tw) * 2.9);
+  top: calc(var(--th) * max(4.4, var(--top) - 5.5));
+}
+.sunset b {
+  display: block;
+  font-size: calc(var(--th) * 1.5);
+  line-height: 0.7;
+  letter-spacing: 0.04em;
+  margin-bottom: calc(var(--th) * 0.5);
+}
+.sunset strong {
+  display: block;
+  font-size: 2.4rem;
+  line-height: calc(var(--th) * 0.75);
+}
+.sunset p {
+  font-size: 1.8rem;
+  line-height: calc(var(--th) / 2);
+  white-space: pre-line;
+}
+.tiles {
+  display: flex;
+  height: calc(var(--th) * 2);
+  padding: 0 calc(var(--tw) * 0.5);
+}
+.six .tilebtn {
+  width: var(--tw);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  font-size: 1.65rem;
+  line-height: 1;
+  text-align: center;
+  padding-left: var(--g);
+}
+.tilebtn .sym {
+  width: 3.4rem;
+  height: 3.4rem;
+  stroke-width: 1.7;
+}
+.tilebtn.on {
+  background: var(--black);
+  color: var(--white);
+  font-weight: 700;
+}
+.six[data-device='keyboard'] .tilebtn:focus,
+.six[data-device='gamepad'] .tilebtn:focus {
+  box-shadow:
+    inset 0 0 0 0.3rem var(--yellow),
+    inset 0 0 0 0.5rem var(--black);
+}
+
+/* ------------------------------------------------ garage */
+.panel.garage {
+  --top: min(4, max(3, var(--vr) - 15));
+}
+.garage .val {
+  font-size: 1.8rem;
+}
+.garage .row .val {
+  font-weight: 400;
+}
+.garage .row .lab {
+  font-weight: 700;
+}
+.chips {
+  display: grid;
+  grid-template-columns: repeat(6, var(--tw));
+  grid-auto-rows: var(--th);
+  padding: 0 calc(var(--tw) * 0.5);
+}
+.six .chip {
+  position: relative;
+  display: block;
+  margin: var(--g) 0 0 var(--g);
+}
+.chip svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  stroke: none;
+}
+.chips.paint .chip svg {
+  height: 100%;
+  width: auto;
+}
+.chips.paint::before {
+  content: '';
+  position: absolute;
+  left: calc(var(--tw) * 0.5 - 0.2rem);
+  width: calc(var(--tw) * 6 + 0.4rem + var(--g));
+  top: -0.2rem;
+  height: calc(var(--th) * 2 + 0.4rem + var(--g));
+  background: var(--black);
+}
+.chips {
+  position: relative;
+}
+.chips.round {
+  grid-auto-rows: calc(var(--th) * 2);
+}
+.chips.round .chip svg {
+  inset: 0.7rem;
+  width: calc(100% - 1.4rem);
+  height: calc(100% - 1.4rem);
+}
+.chips .chip.on::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -0.1rem;
+  width: 1.8rem;
+  height: 1.8rem;
+  margin: 0 -0.9rem;
+  border-radius: 50%;
+  background: var(--white);
+  border: 0.45rem solid var(--black);
+}
+.chips.paint .chip.on::after {
+  bottom: auto;
+  top: 50%;
+  margin-top: -0.9rem;
+}
+.six .chip:focus {
+  box-shadow:
+    0 0 0 0.3rem var(--yellow),
+    inset 0 0 0 0.2rem var(--black);
+  z-index: 1;
+}
+/* a low window has one row for the plate instead of two, so that the shelf below it is in sight */
+.six .platerow {
+  --p: clamp(1, var(--vr) - 16, 2);
+  height: calc(var(--th) * var(--p));
+}
+.numplate {
+  width: calc(var(--tw) * 1.5 * var(--p));
+  height: calc(var(--th) * 0.78 * var(--p));
+  background: #fbfaf5;
+  box-shadow:
+    inset 0 0 0 0.3rem #1c3f94,
+    0 0 0 0.2rem var(--black);
+  display: grid;
+  place-items: center;
+  border-radius: 0.4rem;
+}
+.six .platein {
+  width: 100%;
+  text-align: center;
+  font: 700 calc(2rem * var(--p))/1 'Six Text';
+  letter-spacing: 0.06em;
+  color: #1c3f94;
+  text-transform: uppercase;
+  cursor: text;
+}
+.platein:focus {
+  background: #fff3b8;
+}
+/* the shelf: a board three rows of tiles high, its black edge carries the names. Four boards fit into a low window when the foot gives up a row */
+.panel.shelf {
+  --foot: clamp(1, var(--vr) - 16, 2);
+}
+.board {
+  position: relative;
+  display: flex;
+  height: calc(var(--th) * 3);
+  padding: 0 calc(var(--tw) * 0.5);
+}
+.board::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--th);
+  background: var(--black);
+}
+.thing {
+  position: relative;
+  width: 20%;
+  height: 100%;
+  z-index: 1;
+  outline: none;
+  color: var(--ink);
+}
+.thing .mark {
+  position: absolute;
+  left: 50%;
+  bottom: calc(var(--th) - 0.79rem);
+  width: 8.4rem;
+  height: 8.4rem;
+  margin-left: -4.2rem;
+  stroke-width: 1.1;
+}
+.thing.none .mark {
+  stroke-width: 1.4;
+  opacity: 0.55;
+}
+.thing span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--th);
+  display: grid;
+  place-items: center;
+  font-size: 1.5rem;
+  line-height: 1.1;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--white);
+}
+.thing:focus span {
+  background: var(--yellow);
+  color: var(--black);
+}
+.thing:focus .mark {
+  transform: translateY(-0.5rem);
+}
+.calm .thing:focus .mark {
+  transform: none;
+}
+
+/* ------------------------------------------------ missions: a line of stops on the left, a paper transfer on the right */
+.panel.book {
+  width: 100%;
+  box-shadow: none;
+}
+.book .tabs {
+  right: auto;
+  width: calc(var(--tw) * 7);
+}
+.book .rows {
+  right: auto;
+  width: calc(var(--tw) * 8);
+}
+.book .foot {
+  padding-left: calc(var(--tw) * 0.5);
+}
+.book .help {
+  max-width: calc(var(--tw) * 7);
+}
+.book .more {
+  right: auto;
+}
+.stoprow .lab {
+  padding-left: 5rem;
+}
+.stoprow .dot {
+  position: absolute;
+  left: calc(var(--tw) * 0.5 + 2.2rem);
+  top: 50%;
+  width: 2.6rem;
+  height: 2.6rem;
+  margin: -1.3rem;
+  border-radius: 50%;
+  background: var(--white);
+  border: 0.5rem solid var(--black);
+  z-index: 1;
+}
+.stoprow::before {
+  content: '';
+  position: absolute;
+  left: calc(var(--tw) * 0.5 + 1.6rem);
+  top: 0;
+  bottom: 0;
+  width: 1.2rem;
+  background: var(--trim);
+}
+.stoprow.head1::before {
+  top: 50%;
+}
+.stoprow.tail1::before {
+  bottom: 50%;
+}
+.stoprow.done .dot {
+  background: var(--black);
+}
+.stoprow.locked .dot {
+  border-color: #7d6a4a;
+  background: var(--tile);
+}
+.stoprow.locked .lab {
+  opacity: 0.9;
+}
+.stoprow:focus .dot {
+  outline: 0.3rem solid var(--white);
+}
+.stoprow:focus::before {
+  background: var(--yellow);
+}
+.stoprow .res {
+  padding-right: 1.6rem;
+  white-space: nowrap;
+}
+.stoprow > svg {
+  width: 3.4rem;
+  height: 3.4rem;
+  flex: none;
+}
+.stoprow > .sym {
+  width: 2.4rem;
+  height: 2.4rem;
+  margin: 0 0.5rem;
+}
+.stoprow {
+  --cutout: var(--tile);
+}
+.stoprow:focus {
+  --cutout: var(--black);
+}
+.stars {
+  display: flex;
+  gap: 0.3rem;
+}
+.stars .sym {
+  width: 2.2rem;
+  height: 2.2rem;
+  opacity: 0.4;
+}
+.stars .sym.on {
+  opacity: 1;
+  fill: currentColor;
+}
+.slipwrap {
+  position: absolute;
+  left: calc(var(--tw) * 9);
+  right: calc(var(--tw) * 0.5);
+  max-width: calc(var(--tw) * 6);
+  top: calc(var(--th) * 1.5);
+  max-height: calc(var(--th) * (var(--vr) - 4.6));
+  display: flex;
+  flex-direction: column;
+}
+.slip {
+  --paper: #f1e9d3;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 5.4rem 1fr;
+  grid-template-rows: auto minmax(0, calc(var(--th) * 4.5));
+  background: var(--paper);
+  color: #16130d;
+  padding-bottom: 0.8rem;
+  mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - 0.8rem) no-repeat,
+    conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / 1.6rem 0.81rem repeat-x;
+}
+.slip .hours {
+  display: flex;
+  flex-direction: column;
+  border-right: 0.15rem solid #16130d;
+  grid-row: 1 / 3;
+}
+.slip .hours span {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  font: 400 1.7rem/1 'Six Station';
+  border-bottom: 0.15rem solid #16130d;
+}
+.slip .hours span:last-child {
+  border-bottom: 0;
+}
+.slip .hours .hole {
+  position: relative;
+}
+.slip .hours .hole::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 3rem;
+  height: 3rem;
+  margin: -1.5rem;
+  border-radius: 50%;
+  background: var(--tile);
+}
+.slip .body {
+  padding: 2.6rem 3rem 2.2rem;
+}
+.slipmap {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  border-top: 0.15rem solid #16130d;
+}
+.slip.short {
+  grid-template-rows: auto;
+}
+.slip.short .slipmap {
+  display: none;
+}
+.slip h2 {
+  font-size: 4.6rem;
+  line-height: 0.95;
+  letter-spacing: 0.05em;
+  color: #b3121d;
+  text-wrap: balance;
+}
+.slip .by {
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin: 1rem 0 1.6rem;
+}
+.slip .blurb {
+  font-size: 2.2rem;
+  line-height: 1.32;
+  text-wrap: pretty;
+  min-height: 8.7rem;
+}
+.slip dl {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  border-top: 0.15rem solid #16130d;
+  margin-top: 1.8rem;
+  font-size: 1.85rem;
+  line-height: 1.25;
+}
+.slip dt,
+.slip dd {
+  padding: 0.8rem 0 0.7rem;
+  border-bottom: 0.1rem solid #16130d;
+}
+.slip dd {
+  font-weight: 700;
+}
+.targets {
+  display: flex;
+  gap: 2.4rem;
+  font-size: 1.85rem;
+  line-height: 1.15;
+}
+.slip .targets {
+  margin-top: 1.9rem;
+  gap: 1.2rem;
+  justify-content: space-between;
+}
+.targets span {
+  display: grid;
+  grid-template-columns: 3.8rem auto;
+  column-gap: 0.9rem;
+  white-space: nowrap;
+}
+.targets .token {
+  width: 3.8rem;
+  height: 3.8rem;
+  grid-row: 1 / 3;
+  --cutout: var(--paper, var(--tile));
+}
+.slipact {
+  flex: none;
+  display: flex;
+  gap: calc(var(--th) / 2);
+  margin-top: calc(var(--th) / 2);
+}
+.six .do {
+  height: var(--th);
+  padding: 0 2rem;
+  background: var(--black);
+  color: var(--white);
+  font-size: 2rem;
+  line-height: var(--th);
+  font-weight: 700;
+}
+.six .do:focus {
+  background: var(--yellow);
+  color: var(--black);
+  box-shadow: 0 0 0 0.3rem var(--black);
+}
+
+/* ------------------------------------------------ results */
+.results {
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: calc(var(--tw) * 7);
+  --row: 3;
+  box-shadow: 0.5rem 0 0 var(--black);
+}
+.sum {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(var(--th) * 4);
+}
+.medal {
+  display: flex;
+  align-items: center;
+  gap: 2.2rem;
+  height: calc(var(--th) * 3);
+  padding: 0 calc(var(--tw) * 0.5);
+}
+.medal .token {
+  width: calc(var(--th) * 2.6);
+  height: calc(var(--th) * 2.6);
+  --cutout: var(--tile);
+}
+.medal b {
+  font-size: 3.6rem;
+  letter-spacing: 0.06em;
+}
+.sumrow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  height: calc(var(--th) * min(1, (var(--vr) - var(--m) - 8.1) / var(--n)));
+  padding: 0 calc(var(--tw) * 0.5);
+  font-size: 1.95rem;
+  line-height: 1.1;
+}
+.sumrow.head {
+  font-weight: 700;
+}
+.results .lines {
+  left: calc(var(--tw) * 0.5);
+  right: 0;
+  top: calc(var(--th) * (var(--vr) - var(--m) - 1));
+}
+
+/* ------------------------------------------------ map */
+.bigmap {
+  position: absolute;
+  inset: 0;
+  background: #ebe5d6;
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+}
+.six .sheet {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  outline: none;
+  touch-action: none;
+}
+.mapsign {
+  position: absolute;
+  left: 4rem;
+  top: 4rem;
+  width: 40rem;
+  background: var(--black);
+  color: var(--white);
+  pointer-events: none;
+}
+.mapsign button {
+  pointer-events: auto;
+}
+.mapsign h2 {
+  font-size: 2.6rem;
+  line-height: 1.12;
+  font-weight: 700;
+  text-wrap: balance;
+}
+.mapsign p {
+  font-size: 1.8rem;
+  line-height: 1.3;
+  color: #dedbd1;
+  text-wrap: pretty;
+}
+.mapsign .what {
+  padding: 1.4rem 1.8rem 1.5rem;
+}
+.mapsign .what.big {
+  display: flex;
+  gap: 1.4rem;
+}
+.mapsign .what > .mark,
+.mapsign .what > .sym,
+.mapsign .what > .token {
+  width: 5.6rem;
+  height: 5.6rem;
+  flex: none;
+}
+.mapsign .do {
+  margin-top: 1.2rem;
+  background: var(--yellow);
+  color: var(--black);
+  height: 4.2rem;
+  line-height: 4.2rem;
+  padding: 0 0.6rem 0 1.6rem;
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+.mapsign .do .key {
+  background: var(--black);
+  color: var(--white);
+  height: 3rem;
+}
+.mapsign .way {
+  background: #0d0d0e;
+  border-top: var(--g) solid #56575b;
+  padding: 1rem 1.8rem 1.1rem;
+}
+.mapsign .way b {
+  color: var(--yellow);
+  font-size: 2.1rem;
+}
+.stname {
+  position: relative;
+  height: 9.6rem;
+  overflow: hidden;
+}
+.stname .band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2.4rem;
+  background: var(--trim);
+}
+.stname b {
+  position: absolute;
+  left: 1.8rem;
+  bottom: 1.9rem;
+  font-size: 4.4rem;
+  white-space: nowrap;
+}
+.stname::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.5;
+  background:
+    repeating-linear-gradient(90deg, #8a867c 0 var(--g), transparent var(--g) 4.8rem),
+    repeating-linear-gradient(180deg, #8a867c 0 var(--g), transparent var(--g) 2.4rem);
+}
+.mapbar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4.8rem;
+  background: var(--black);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  padding: 0 4rem;
+  gap: 3rem;
+  font-size: 1.7rem;
+  line-height: 1;
+}
+.mapbar .prompts {
+  position: static;
+  margin-left: auto;
+  color: var(--white);
+}
+.mapbar .prompts .key {
+  background: var(--white);
+  color: var(--black);
+}
+.scale {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.scale i {
+  height: 0.9rem;
+  border: 0.2rem solid var(--white);
+  border-top: 0;
+}
+.scale b {
+  font-weight: 400;
+}
+
+/* ------------------------------------------------ subway ride, on black */
+.ride {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+}
+.ride .next {
+  font-size: 2.4rem;
+  margin-bottom: 2.4rem;
+}
+.ride h2 {
+  font-size: 9.6rem;
+  margin-bottom: 7rem;
+  white-space: nowrap;
+}
+.ride .track {
+  position: relative;
+  width: min(100rem, 78vw);
+  height: 10rem;
+}
+.ride .rail {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 2rem;
+  height: 1.2rem;
+  outline: 0.3rem solid var(--white);
+}
+.ride .dot {
+  position: absolute;
+  top: 50%;
+  width: 2rem;
+  height: 2rem;
+  margin: -1rem;
+  border-radius: 50%;
+  background: var(--white);
+  border: 0.45rem solid var(--black);
+}
+.ride .dot.end {
+  outline: 0.3rem solid var(--white);
+}
+.ride .train {
+  position: absolute;
+  top: -3.4rem;
+  left: 0;
+  display: flex;
+  gap: 0.3rem;
+  transform: translateX(-50%);
+}
+.ride .train i {
+  width: 4.4rem;
+  height: 2.4rem;
+  background: var(--white);
+  border-bottom: 0.8rem solid var(--c);
+}
+.ride .train i:last-child {
+  border-top-right-radius: 1.2rem;
+}
+.ride .track span {
+  position: absolute;
+  top: 5.4rem;
+  transform: translateX(-50%);
+  font-size: 2rem;
+  white-space: nowrap;
+}
+.ride .a {
+  left: 0;
+}
+.ride .b {
+  left: 100%;
+  font-weight: 700;
+}
+
+/* ------------------------------------------------ medals: transit tokens, rank = notches in the rim */
+.six .token {
+  stroke: none;
+}
+.token .rim {
+  fill: #55565a;
+}
+.token .cut rect {
+  fill: var(--cutout, #101011);
+}
+.token .ring {
+  fill: none;
+  stroke: #101011;
+  stroke-width: 1.4;
+  opacity: 0.55;
+}
+.token text {
+  font: 400 19px 'Six Station';
+  fill: #101011;
+}
+.token.gold .rim {
+  fill: #e8b93c;
+}
+.token.silver .rim {
+  fill: #c9cdd0;
+}
+.token.bronze .rim {
+  fill: #c17f4a;
+}
+.token.none .rim {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-dasharray: 3 3.6;
+  opacity: 0.75;
+}
+.token.none .ring {
+  display: none;
+}
+.token.none text {
+  fill: currentColor;
+  opacity: 0.88;
+}
+
+/* ------------------------------------------------ driving display. All text sits on enamel, so its contrast does not depend on the picture behind; over snow the plates get denser */
+.hud {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: min(100%, 200vh);
+  transform: translateX(-50%);
+  --plate: rgba(10, 11, 12, 0.76);
+  --m: 4rem;
+}
+.hud.snow {
+  --plate: rgba(10, 11, 12, 0.93);
+}
+.hud > div {
+  position: absolute;
+  transition: opacity 0.15s;
+}
+.hud > .off {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.12s,
+    visibility 0s 0.12s;
+}
+.hud > div .off {
+  display: none;
+}
+.hud.dim > .sw,
+.hud.dim > .se {
+  opacity: 0.6;
+}
+.hud .nw {
+  left: var(--m);
+  top: var(--m);
+  max-width: var(--side);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--g);
+}
+.hud .ne {
+  right: var(--m);
+  top: var(--m);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.8rem;
+}
+.hud .sw {
+  left: var(--m);
+  bottom: var(--m);
+  width: 25rem;
+}
+.hud .se {
+  right: var(--m);
+  bottom: var(--m);
+  display: flex;
+  align-items: flex-end;
+  gap: 1.2rem;
+}
+.hud .w {
+  left: calc(var(--m) + 26.4rem);
+  bottom: 12rem;
+}
+.hud .n {
+  left: 50%;
+  top: var(--m);
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+}
+.hud .s {
+  left: 50%;
+  bottom: var(--m);
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: min(90rem, var(--low));
+  pointer-events: none;
+}
+.hud.over .s {
+  left: calc(50% + var(--tw) * 3.5);
+  width: calc(100% - var(--tw) * 7 - var(--m) * 2);
+}
+.rollwin {
+  position: relative;
+  overflow: hidden;
+}
+.rolltx {
+  white-space: nowrap;
+}
+.rolltx.old {
+  position: absolute;
+  inset: 0;
+}
+
+.place {
+  border: 0.4rem solid var(--black);
+  border-bottom: 0;
+  background: var(--black);
+}
+.hoodwall {
+  position: relative;
+  height: 3.2rem;
+  overflow: hidden;
+  background: var(--tile);
+  color: var(--ink);
+  transition: height 0.3s cubic-bezier(0.3, 0, 0.1, 1);
+  margin-bottom: var(--g);
+}
+.hoodwall.open {
+  height: 14.4rem;
+}
+.hoodwall .band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 12rem;
+  height: 2.4rem;
+  background: var(--trim);
+}
+.hoodwall .joints {
+  position: absolute;
+  inset: 0;
+  opacity: 0.5;
+  background:
+    repeating-linear-gradient(90deg, #8a867c 0 var(--g), transparent var(--g) 4.84rem) -0.05rem 0,
+    repeating-linear-gradient(0deg, #8a867c 0 var(--g), transparent var(--g) 2.4rem);
+}
+.hoodwall:not(.open) .joints {
+  background: repeating-linear-gradient(90deg, #8a867c 0 var(--g), transparent var(--g) 4.84rem) -0.05rem 0;
+}
+.hoodwall b {
+  position: absolute;
+  font: 400 2rem/0.7 'Six Station';
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: opacity 0.18s;
+}
+.hoodwall .small {
+  left: 50%;
+  top: 100%;
+  transform: translate(calc(-50% + 0.04em), -1.6rem) translateY(-50%);
+}
+.hoodwall .big {
+  left: 1.4rem;
+  bottom: 7.2rem;
+  opacity: 0;
+}
+.hoodwall .tag {
+  position: absolute;
+  left: 1.4rem;
+  right: 1rem;
+  top: calc(100% - 6.2rem);
+  font-size: 1.7rem;
+  line-height: 1.24;
+  opacity: 0;
+  transition: opacity 0.18s;
+  text-wrap: balance;
+}
+.hoodwall.open .small {
+  opacity: 0;
+}
+.hoodwall.open .big,
+.hoodwall.open .tag {
+  opacity: 1;
+  transition-delay: 0.12s;
+}
+.plate {
+  background: var(--blue);
+  color: #fff;
+  height: 3.9rem;
+  box-shadow: inset 0 0 0 0.15rem #fff;
+  margin-bottom: var(--g);
+}
+.plate .road {
+  margin: 0.15rem;
+  height: 3.6rem;
+}
+.plate .rolltx {
+  font-weight: 700;
+  font-size: 2.4rem;
+  line-height: 3.5rem;
+  padding: 0 0.8rem;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.frame {
+  border: 0.4rem solid var(--black);
+  border-top: 0;
+  background: var(--black);
+}
+.frame canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 25 / 19.8;
+}
+canvas.gauge {
+  display: block;
+  width: 24.4rem;
+  height: 18.6rem;
+}
+canvas.gmeter {
+  width: 11rem;
+  height: 11rem;
+  margin-bottom: 0.2rem;
+}
+canvas.chain {
+  width: 36rem;
+  height: 11.4rem;
+}
+.lamps {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-bottom: 5rem;
+}
+.lamps i {
+  visibility: hidden;
+  font: 700 1.5rem/2.6rem 'Six Text';
+  min-width: 4.4rem;
+  text-align: center;
+  color: #fff;
+}
+.lamps i.on {
+  visibility: visible;
+}
+.lamps .tc {
+  background: var(--yellow);
+  color: var(--black);
+}
+.lamps .abs {
+  background: var(--red);
+}
+.lamps .drs {
+  background: var(--green);
+}
+
+.hud.tight .rollsign {
+  flex-wrap: wrap;
+}
+.hud.tight .dest {
+  flex: 1 0 100%;
+  max-width: none;
+  padding: 0.7rem 1.3rem 0.6rem;
+}
+.hud.tight .goal {
+  flex: 1 1 0;
+}
+.hud.tight .se {
+  flex-direction: column;
+  align-items: flex-end;
+}
+.hud.tight .lamps {
+  flex-direction: row;
+  padding: 0;
+}
+.rollsign {
+  display: flex;
+  min-height: 5.6rem;
+  background: var(--plate);
+  align-items: stretch;
+  pointer-events: none;
+}
+.dest {
+  background: var(--red);
+  color: #fff;
+  font: 400 1.8rem/1.1 'Six Station';
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0 1.3rem;
+  max-width: 20rem;
+  flex: none;
+  display: flex;
+  align-items: center;
+  text-wrap: balance;
+}
+.goal {
+  flex: 0 1 auto;
+  min-width: 14rem;
+  max-width: 27rem;
+  display: grid;
+  align-items: center;
+}
+.goal .rolltx {
+  font-size: 2.1rem;
+  line-height: 1.16;
+  padding: 0.5rem 1.6rem;
+  white-space: normal;
+  text-wrap: balance;
+}
+.far {
+  flex: none;
+  font-weight: 700;
+  font-size: 2.1rem;
+  line-height: 5.6rem;
+  padding-right: 1.6rem;
+  color: var(--yellow);
+}
+.far:empty {
+  display: none;
+}
+.clock {
+  background: var(--plate);
+  height: 5.2rem;
+  font-size: 3.8rem;
+  line-height: 5.3rem;
+  padding: 0 1.5rem;
+  letter-spacing: 0.03em;
+  min-width: 13.4rem;
+  text-align: center;
+}
+.clock.warn {
+  background: var(--red);
+  color: #fff;
+}
+.meters {
+  display: grid;
+  gap: var(--g);
+}
+.meter {
+  display: grid;
+  grid-template-columns: 12.5rem 1fr 2.4rem;
+  align-items: center;
+  gap: 1.2rem;
+  background: var(--plate);
+  padding: 0 1.2rem 0 1.5rem;
+  height: 3.6rem;
+  width: min(36rem, var(--side));
+  font-size: 2rem;
+  line-height: 1;
+}
+.meter .track {
+  height: 1rem;
+  background: #4c4d51;
+  overflow: hidden;
+  box-shadow: 0 0 0 0.15rem #fff;
+}
+.meter .track i {
+  display: block;
+  height: 100%;
+  background: var(--yellow);
+  transform-origin: 0 50%;
+}
+.meter .sym {
+  width: 2.4rem;
+  height: 2.4rem;
+  visibility: hidden;
+}
+.meter.warn {
+  background: var(--red);
+}
+.meter.warn .track {
+  background: #7d1219;
+}
+.meter.warn .track i {
+  background: #fff;
+}
+.meter.warn .sym {
+  visibility: visible;
+}
+.meter b:empty {
+  display: none;
+}
+/* a stretch with a name and a reading: both above the bar */
+.meter.wide {
+  grid-template-columns: 1fr auto auto;
+  height: auto;
+  width: auto;
+  min-width: min(36rem, var(--side));
+  max-width: var(--side);
+  padding: 0.9rem 1.5rem 1.2rem;
+  row-gap: 0.8rem;
+  column-gap: 1.6rem;
+}
+.meter.wide span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  line-height: 1.15;
+}
+.meter.wide b {
+  white-space: nowrap;
+  line-height: 1.15;
+}
+.meter.wide .track {
+  grid-area: 2 / 1 / 3 / 4;
+}
+.meter.wide .sym {
+  grid-area: 1 / 3;
+  display: none;
+}
+.meter.wide.warn .sym {
+  display: block;
+}
+/* what a stunt was worth */
+.score {
+  background: rgba(10, 11, 12, 0.92);
+  padding: 1.5rem 2.2rem 1.5rem;
+  min-width: 38rem;
+}
+.score .num {
+  display: flex;
+  align-items: flex-end;
+  gap: 1.1rem;
+}
+.score b.st {
+  font-size: 6.4rem;
+  letter-spacing: 0.02em;
+  color: var(--yellow);
+}
+.score .num > span {
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 0.8;
+}
+.score .words {
+  align-items: center;
+}
+.score .words b.st {
+  font-size: 3.2rem;
+  letter-spacing: 0.05em;
+}
+.score .earned {
+  display: flex;
+  gap: 0.5rem;
+  margin-left: auto;
+  padding-left: 2.4rem;
+  align-self: center;
+}
+.score .earned i {
+  width: 3.6rem;
+  height: 3.6rem;
+  overflow: hidden;
+  color: #8d8e93;
+}
+.score .earned .sym {
+  width: 100%;
+  height: 100%;
+}
+.score .earned i[data-on='1'] {
+  color: var(--yellow);
+}
+.score .earned i[data-on='1'] .sym {
+  fill: currentColor;
+}
+.score p {
+  font-size: 2rem;
+  line-height: 1.25;
+  margin-top: 1.3rem;
+  max-width: 40rem;
+  text-wrap: balance;
+}
+
+.turn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(10, 11, 12, 0.88);
+  height: 5.8rem;
+  min-width: 26rem;
+  max-width: 44rem;
+  border: var(--g) solid #605d5c;
+}
+.turn > i {
+  width: 5.8rem;
+  height: 5.4rem;
+  padding: 1rem 1.2rem;
+}
+.turn svg {
+  width: 100%;
+  height: 100%;
+}
+.turn > div {
+  flex: 1;
+  padding-right: 2rem;
+  min-width: 0;
+}
+.turn b,
+.turn span {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.turn b {
+  font-size: 2.3rem;
+  line-height: 1.12;
+}
+.turn span {
+  font-size: 1.8rem;
+  line-height: 1.15;
+  color: #dedbd1;
+}
+.turn.right {
+  flex-direction: row-reverse;
+}
+.turn.right > div {
+  padding: 0 0 0 2rem;
+}
+.rank {
+  background: var(--plate);
+  padding: 0.9rem 1.4rem 0.8rem;
+  display: flex;
+  align-items: baseline;
+}
+.rank b {
+  font-size: 5.4rem;
+}
+.rank span {
+  font-size: 2.8rem;
+  margin-left: 0.5rem;
+}
+.notices {
+  position: relative;
+  min-height: 5.6rem;
+  width: min(38rem, var(--side));
+  overflow: hidden;
+  display: flex;
+  justify-content: flex-end;
+}
+.notice {
+  display: flex;
+  background: rgba(10, 11, 12, 0.92);
+  min-height: 5.6rem;
+  max-width: 100%;
+  align-items: center;
+}
+.notice.old {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+.notice .pict {
+  background: var(--white);
+  color: var(--black);
+  width: 4.8rem;
+  height: 4.8rem;
+  margin: 0.4rem;
+  padding: 0.6rem;
+  border-radius: 0.3rem;
+  flex: none;
+}
+.notice .sym {
+  width: 3.6rem;
+  height: 3.6rem;
+}
+.notice > div:last-child {
+  padding: 0.5rem 1.6rem 0.6rem 0.8rem;
+}
+.notice b,
+.notice span {
+  display: block;
+  line-height: 1.18;
+  text-wrap: balance;
+}
+.notice b {
+  font-size: 1.9rem;
+}
+.notice span {
+  font-size: 1.7rem;
+  color: #dedbd1;
+}
+.subtitle {
+  background: rgba(10, 11, 12, 0.84);
+  font-size: 2rem;
+  line-height: 1.32;
+  padding: 0.5rem 1.4rem 0.6rem;
+  text-align: center;
+  text-wrap: balance;
+  max-width: 100%;
+}
+.subtitle b {
+  color: var(--yellow);
+  margin-right: 0.9rem;
+}
+.hint {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: var(--plate);
+  font-size: 2rem;
+  line-height: 1;
+  padding: 0.7rem 1.5rem 0.7rem 0.7rem;
+  white-space: nowrap;
+}
+.key {
+  display: inline-grid;
+  place-items: center;
+  min-width: 3.2rem;
+  height: 3.2rem;
+  padding: 0 0.8rem;
+  background: var(--white);
+  color: var(--black);
+  font: 700 1.8rem/1 'Six Text';
+  white-space: nowrap;
+}
+.key.round {
+  border-radius: 50%;
+  padding: 0;
+  width: 3.2rem;
+}
+/* mission start: card at the ring, name on the wall, door lamps */
+.card {
+  display: flex;
+  gap: 1.6rem;
+  width: 46rem;
+  background: rgba(10, 11, 12, 0.92);
+  padding: 1.6rem 1.8rem 1.5rem 1.6rem;
+  margin-top: 1.2rem;
+  animation: drop 0.18s ease-out;
+}
+@keyframes drop {
+  from {
+    transform: translateY(-1.6rem);
+    opacity: 0;
+  }
+}
+.card .token {
+  width: 6.4rem;
+  height: 6.4rem;
+  flex: none;
+}
+.card b.st {
+  font-size: 2.6rem;
+  line-height: 1.05;
+  letter-spacing: 0.05em;
+  display: block;
+}
+.card p {
+  font-size: 1.75rem;
+  line-height: 1.28;
+  margin: 0.5rem 0 1.1rem;
+  text-wrap: pretty;
+}
+.card .go {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem 1rem;
+  font-size: 1.8rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+.card .go strong {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.card .go > span {
+  color: #dedbd1;
+  font-size: 1.7rem;
+}
+.holdkey {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.holdkey .fill {
+  position: absolute;
+  inset: 0;
+  background: var(--yellow);
+  transform: scaleY(0);
+  transform-origin: 50% 100%;
+  z-index: -1;
+}
+/* less motion: things change where they are instead of travelling there */
+.calm .card {
+  animation: none;
+}
+.calm .lines .tram,
+.calm .hoodwall {
+  transition: none;
+}
+.wall.banner {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: calc(var(--th) * 5);
+  --row: 3;
+  box-shadow: 0 -0.5rem 0 var(--black);
+}
+.banner .brief {
+  position: absolute;
+  left: calc(var(--tw) * 9);
+  right: calc(var(--tw) * 0.5);
+  top: calc(var(--th) * 1.5);
+  font-size: 2.1rem;
+  line-height: 1.3;
+  max-width: 58rem;
+  text-wrap: pretty;
+}
+.banner .targets {
+  position: absolute;
+  left: calc(var(--tw) * 9);
+  top: calc(var(--th) * 3.6);
+}
+.doorlamps {
+  position: relative;
+  display: flex;
+  gap: 1.6rem;
+  background: var(--black);
+  padding: 1.6rem 2rem;
+  margin-top: 1.2rem;
+}
+.doorlamps i {
+  width: 7.4rem;
+  height: 7.4rem;
+  border-radius: 50%;
+  border: 0.5rem solid var(--white);
+  background: #26272a;
+  display: grid;
+  place-items: center;
+  color: #8d8e93;
+}
+.doorlamps i b {
+  font-size: 3.6rem;
+}
+.doorlamps i.on {
+  background: var(--red);
+  color: #fff;
+}
+/* go: the lamps are out and the whole sign turns green, with the word on it for whoever cannot tell the colours apart */
+.doorlamps.go {
+  background: var(--green);
+}
+.doorlamps.go i {
+  visibility: hidden;
+}
+.goword {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-46%, -50%);
+  font-size: 7.4rem;
+  visibility: hidden;
+  letter-spacing: 0.1em;
+  color: #fff;
+}
+.doorlamps.go .goword {
+  visibility: visible;
+}
+.tape {
+  background: var(--plate);
+  padding: 1rem 2rem 1.6rem;
+  width: min(52rem, 100%);
+}
+.tape b {
+  display: block;
+  font-size: 2rem;
+  line-height: 1.2;
+  text-align: center;
+  margin-bottom: 1.2rem;
+}
+.tape .rail {
+  position: relative;
+  height: 0.8rem;
+  background: repeating-linear-gradient(90deg, var(--white) 0 0.5rem, transparent 0.5rem 2.3rem), #55565b;
+}
+.tape .tram {
+  position: absolute;
+  left: 0;
+  top: -0.7rem;
+  width: 2.2rem;
+  height: 2.2rem;
+  margin-left: -1.1rem;
+  border-radius: 50%;
+  background: var(--white);
+  border: 0.6rem solid var(--red);
+  transition: none;
+}
+
+/* ------------------------------------------------ photo mode: black tiles, so that the strip does not colour the eye */
+.photo {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.strip {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: calc(var(--th) * 3);
+  --joint: 0.55;
+  --grout: #5a5a60;
+  color: var(--white);
+}
+.strip > .grout {
+  left: calc(50% - var(--tw) * 20.5);
+  right: auto;
+  width: calc(var(--tw) * 41);
+}
+.dials {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  display: flex;
+}
+.dials .blank {
+  width: var(--tw);
+}
+.ptile {
+  position: relative;
+  width: var(--tw);
+  height: calc(var(--th) * 2);
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 0.9rem;
+  padding-left: var(--g);
+  cursor: ns-resize;
+  outline: none;
+  line-height: 1;
+  white-space: nowrap;
+}
+.ptile b {
+  font-size: 2rem;
+}
+.ptile span {
+  font-size: 1.6rem;
+  color: #d3d0c6;
+}
+.ptile .up,
+.ptile .dn {
+  position: absolute;
+  left: 50%;
+  margin-left: -0.8rem;
+  border: 0.8rem solid transparent;
+  visibility: hidden;
+}
+.ptile .up {
+  top: -0.1rem;
+  border-bottom-color: var(--black);
+}
+.ptile .dn {
+  bottom: -0.1rem;
+  border-top-color: var(--black);
+}
+.ptile:focus {
+  background: var(--white);
+  color: var(--black);
+}
+.ptile:focus span {
+  color: var(--black);
+}
+.ptile:focus i {
+  visibility: visible;
+}
+.six[data-device='keyboard'] .ptile:focus,
+.six[data-device='gamepad'] .ptile:focus {
+  box-shadow: inset 0 0 0 0.3rem var(--yellow);
+}
+.photobar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: var(--th);
+  background: var(--black);
+  display: flex;
+  align-items: center;
+  gap: 2.2rem;
+  padding: 0 calc(50% - var(--tw) * 7.5);
+}
+.photobar .where {
+  font-weight: 700;
+  font-size: 1.9rem;
+  white-space: nowrap;
+  line-height: 1;
+}
+.photobar .tell {
+  flex: 1;
+  min-width: 0;
+  font-size: 1.7rem;
+  line-height: 1.3;
+  color: #dedbd1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.photobar .prompts {
+  position: static;
+  color: var(--white);
+  gap: 1.8rem;
+}
+.photobar .key {
+  background: var(--white);
+  color: var(--black);
+}
+.photo .bar {
+  position: absolute;
+  background: #000;
+}
+.thirds {
+  position: absolute;
+}
+.thirds i {
+  position: absolute;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.45);
+  opacity: 0.8;
+}
+.thirds i:nth-child(-n + 2) {
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  left: 33.333%;
+}
+.thirds i:nth-child(2) {
+  left: 66.667%;
+}
+.thirds i:nth-child(n + 3) {
+  left: 0;
+  right: 0;
+  height: 1px;
+  top: 33.333%;
+}
+.thirds i:nth-child(4) {
+  top: 66.667%;
+}
+.focus {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transition: opacity 0.2s;
+}
+.focus svg {
+  position: absolute;
+  left: -3.2rem;
+  top: -3.2rem;
+  width: 6.4rem;
+  height: 6.4rem;
+  stroke-linejoin: miter;
+  stroke-linecap: butt;
+}
+.focus path {
+  stroke: #000;
+  stroke-width: 5;
+}
+.focus path + path {
+  stroke: #fff;
+  stroke-width: 2.4;
+}
+.focus.dim {
+  opacity: 0.45;
+}
+.focus span {
+  position: absolute;
+  left: 4.2rem;
+  top: -1.4rem;
+  background: rgba(10, 11, 12, 0.8);
+  padding: 0 0.8rem;
+  font-size: 1.8rem;
+  line-height: 2.8rem;
+  white-space: nowrap;
+}
+.focus span:empty {
+  display: none;
+}
+.blind {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 50.2%;
+  background: #000;
+  transform: scaleY(0);
+}
+.blind.a {
+  top: 0;
+  transform-origin: 0 0;
+}
+.blind.b {
+  bottom: 0;
+  transform-origin: 0 100%;
+}
+.print {
+  position: absolute;
+  right: 4rem;
+  top: 4rem;
+  width: 30rem;
+  background: #fdfcf8;
+  color: var(--black);
+  padding: 1rem 1rem 0;
+  box-shadow: 0 0 0 0.1rem var(--black);
+}
+.print img {
+  display: block;
+  width: 100%;
+  max-height: 36rem;
+  object-fit: contain;
+  background: #000;
+}
+.print span {
+  display: block;
+  font-size: 1.7rem;
+  line-height: 3.4rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.photo.bare > :not(.bar, .blind, .print) {
+  display: none;
+}
+.six[data-mode='photo'] > .banner,
+.six[data-mode='map'] > .banner {
+  display: none;
+}
