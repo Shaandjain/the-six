@@ -64,7 +64,6 @@ export class Rules {
   private lines = new Map<number, Omit<StopLine, 'dist' | 'state' | 'since'>>();
   private king: number[] = [];
   private kingAt = { i: -1, dir: 0 };
-  private kingZ = 0;
   private redM = 0;
   private told = new Set<number>();
   private cool: Record<Rule, number> = { 'red-lane': 0, king: 0, doors: 0 };

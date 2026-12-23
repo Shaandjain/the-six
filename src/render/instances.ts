@@ -1,5 +1,4 @@
 import type { Gpu } from '../gpu/device';
-import type { Globals } from '../gpu/globals';
 import { shader } from '../gpu/shader';
 import type { Profiler } from '../gpu/profiler';
 import type { Mat4, Quat, Vec3 } from '../core/math';
@@ -140,7 +139,6 @@ export class Instances {
 
   constructor(
     private gpu: Gpu,
-    private globals: Globals,
     private instLayout: GPUBindGroupLayout,
     readonly maxInstances = 420_000,
     readonly maxDynamic = 6000,

@@ -86,19 +86,14 @@ for (const [file, name] of Object.entries(books)) {
         all.push(x, y);
       }
       const f = new URL('../../src/audio/radio/mix.ts', import.meta.url),
-        head = fs.readFileSync(f, 'utf8').split('\n')[0],
-        now = Object.fromEntries(
-          [...fs.readFileSync(f, 'utf8').matchAll(/^  (".*?"): (\[.*\]),$/gm)].map(m => [
-            JSON.parse(m[1]),
-            JSON.parse(m[2]),
-          ]),
-        );
+        head = fs.readFileSync(f, 'utf8').split('export const MIX')[0],
+        now = { ...(await import(`${f}?${performance.now()}`)).MIX }; // read again: several of these may run at once
       now[key] = MIX[key];
       fs.writeFileSync(
         f,
-        `${head}\nexport const MIX: Record<string, [number, number[]]> = {\n${Object.entries(now)
+        `${head}export const MIX: Record<string, [number, number[]]> = {\n${Object.entries(now)
           .map(([k, v]) => `  ${JSON.stringify(k)}: ${JSON.stringify(v)},`)
-          .join('\n')}\n}\n`,
+          .join('\n')}\n};\n`,
       );
       console.log(
         id,

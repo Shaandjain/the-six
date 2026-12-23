@@ -21,7 +21,6 @@ export async function residentialStreet(
   plant: (add: (name: string, x: number, z: number, dbh: number) => void) => void;
 }> {
   const g = new WorldMeshBuilder(),
-    up = packOct(0, 1, 0),
     real = !!r.modules.materials,
     word = (edge: number, cls: number, wheel = 0, flags = 0) =>
       real

@@ -424,7 +424,6 @@ export class Car {
     const h = H / SUB,
       W = this.wheels,
       { p, q, v, w, R, acc, alpha, meanAcc } = this,
-      E = S.engine,
       I = S.inertia,
       f0 = this.v[0],
       f1 = this.v[1],

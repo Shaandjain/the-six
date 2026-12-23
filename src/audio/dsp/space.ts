@@ -16,7 +16,6 @@ export class Pan {
   private dl = 20;
   private dr = 20;
   private gL = 0;
-  private gR = 0;
   private hL = 1;
   private hR = 1;
   private xl = 0;

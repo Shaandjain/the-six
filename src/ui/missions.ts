@@ -48,7 +48,6 @@ const KINDS: Record<MissionMark['kind'], [name: string, about: string]> = {
 const PAGES: [string, string, MissionMark['kind'][]][] = [
   ['mission', 'Missions', ['mission']],
   ['race', 'Races', ['race', 'trial', 'showcase']],
-  ['errand', 'Errands', ['errand']],
   ['street', 'On the street', ['trap', 'zone', 'drift', 'jump']],
   ['find', 'Finds', ['find']],
 ];

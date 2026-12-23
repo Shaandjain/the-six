@@ -1,4 +1,4 @@
-"""Quick pictures of the lamps beside the photos, from the photographers' cameras (software renderer of eval.py, no Blender slot).
+"""Quick pictures of the lamps beside the photos, from the photographers' cameras (software renderer of eval.py, no Blender).
 .cache/venv/bin/python tools/car/parts/lights_view.py [view ...] [--look photo|clay|lines] [--bare]      writes .cache/car/parts/lights/view_<name>.jpg; without names all views; --bare leaves the guide body out"""
 
 import os, sys

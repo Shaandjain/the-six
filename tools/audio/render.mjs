@@ -614,10 +614,10 @@ if (args[0] === 'levels') {
         key = `(?:'${id}'|(?<![\\w-'])${id}): `,
         t =
           d.v === 'ui' && d.bus === 'ui'
-            ? s.replace(new RegExp(`(const UI.*?${key})[\\d.]+`), `$1${+g}`)
+            ? s.replace(new RegExp(`(const UI[^}]*?${key})[\\d.]+`), `$1${+g}`)
             : s.replace(
                 new RegExp(
-                  `(\\n.*?${key}(?:city\\('\\w+', |hit\\(\\d+, |\\{ v: '\\w+', p: \\[[^\\]]*\\], g: ))[\\d.]+`,
+                  `(\\n.*?${key}(?:city\\(\\s*'\\w+',\\s*|hit\\(\\d+, |\\{\\s*v: '\\w+',\\s*p: \\[[^\\]]*\\],\\s*g: ))[\\d.]+`,
                 ),
                 `$1${+g}`,
               );

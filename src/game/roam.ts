@@ -169,8 +169,7 @@ export class Roam {
 
   /** things may only appear or vanish where nobody looks, except behind a fade */
   update(dt: number) {
-    const { M, ctx } = this,
-      busy = !!M.active;
+    const busy = !!this.M.active;
     if (busy !== this.wasBusy) {
       this.wasBusy = busy;
       for (const p of this.parts) safely(() => p.pause?.(busy));

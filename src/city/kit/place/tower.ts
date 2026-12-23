@@ -2,7 +2,7 @@
  *  sections 3.3 and 6. */
 import { hash2, rng } from '../../../core/rng';
 import { balconyAt, doorBay } from '../../facades/layout';
-import { FAMILY, GUARD, KIND } from '../../facades/model';
+import { FAMILY, KIND } from '../../facades/model';
 import { TRADE } from '../../facades/shops';
 import { flagged, frameOf, solidAt, type Site, type Wall } from '../site';
 import { C, clamp, clutter, Frame, hex, ink, luma, opts, pick, shade, weighted, type Kit, type RGB } from './common';

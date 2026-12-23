@@ -283,7 +283,6 @@ export class Mixer {
   private level = 0.02;
   private hx = 0;
   private lift = 1;
-  private pitch = 1;
 
   constructor() {
     for (const k of Object.keys(POOLS) as VoiceName[]) {

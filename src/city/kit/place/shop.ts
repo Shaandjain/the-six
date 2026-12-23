@@ -62,7 +62,6 @@ export function storefront(s: Site, k: Kit, p: ShopPlace, n: number) {
   const r = rng(hash2(s.seed, n * 7 + 3)),
     f = new Frame(k.pen, p.pos[0], p.pos[2], p.dir[0], p.dir[1]),
     base = s.base,
-    top = s.plan.G,
     H = habit(k.street(s.b), k.hood(s.b)),
     hours = hoursOf(p),
     vacant = p.trade === TRADE.vacant,

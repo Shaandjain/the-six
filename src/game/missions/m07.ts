@@ -29,7 +29,7 @@ import {
   type Role,
 } from './parts_a';
 import { carton, copies, lathe, nest, of, parked, pillow, rgb, scene, sheet, things, tube } from './parts_b';
-import { around, chat, figure, onGround, readout, sign, words, type Draw } from './parts_c';
+import { around, chat, figure, readout, sign, words, type Draw } from './parts_c';
 import { bar as beam, board, dress, walk } from './parts_world';
 import type { Run } from './run';
 import { clamp, smoothstep } from './run_math';

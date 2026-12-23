@@ -220,8 +220,10 @@ def coarse(m, cell):
 def other(name):
     """(mesh, label of every face, label names, pivots) of a part file, or None"""
     f = path('.cache', 'car', 'parts', name + '.npz')
-    if '--own' in sys.argv or not os.path.exists(f):
+    if '--own' in sys.argv:
         return None
+    if not os.path.exists(f):
+        sys.exit(f'{f} is missing. Run tools/car/parts/{name}.py first, or pass --own for a car with a simpler {name}.')
     z = np.load(f, allow_pickle=True)
     k = 'obj' if 'obj' in z else 'group'
     return (

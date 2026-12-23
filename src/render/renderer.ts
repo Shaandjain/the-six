@@ -3,7 +3,7 @@ import { Globals } from '../gpu/globals';
 import { StructData } from '../gpu/layout';
 import { Profiler } from '../gpu/profiler';
 import { shader, type Defines } from '../gpu/shader';
-import { makeTex, mipCount, TU, type Tex } from '../gpu/textures';
+import { makeTex, mipCount, TU } from '../gpu/textures';
 import { blame } from '../core/blame';
 import { aabbInFrustum, clamp, frustumPlanes, mat4, v3, type Mat4, type Vec3 } from '../core/math';
 import { buildMaterialBuffer } from '../materials/table';
@@ -154,7 +154,7 @@ export class Renderer {
     this.prof = new Profiler(d);
     this.surfaces = new Surfaces(gpu, this.globals);
     this.statics = new Statics(gpu);
-    this.instances = new Instances(gpu, this.globals, this.surfaces.instLayout);
+    this.instances = new Instances(gpu, this.surfaces.instLayout);
     this.shadows = new Shadows(d);
     this.lights = new Lights(gpu, this.globals);
     this.frame = new StructData(FrameLayout);

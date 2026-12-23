@@ -43,14 +43,16 @@ def rgb(h):
 src = open(ROOT + '/src/props/finishes.ts').read()
 FINISHES = [
     (name, rgb(int(c, 16)), float(metal or 0))
-    for name, c, metal in re.findall(r'^  (\w+): \{ c: 0x([0-9a-f]+), rough: [\d.]+(?:, metal: ([\d.]+))?', src, re.M)
+    for name, c, metal in re.findall(
+        r'^  (\w+): \{\s*c: 0x([0-9a-f]+),\s*rough: [\d.]+(?:,\s*metal: ([\d.]+))?', src, re.M
+    )
 ]
 PALETTES = [
     [rgb(int(h, 16)) for h in re.findall(r'0x([0-9a-f]+)', row)]
     for row in re.findall(r'^  \w+: \[([^\]]+)\]', src[src.index('PALETTES') :], re.M)
 ]
 ART = [
-    np.asarray(Image.open(f'{ROOT}/.cache/stage/props/art{i}.png').convert('RGBA')).astype(np.float32) / 255
+    np.asarray(Image.open(f'{ROOT}/public/props/art{i}.webp').convert('RGBA')).astype(np.float32) / 255
     for i in range(meta['artLayers'])
 ]
 # what stands in for things that only the shader draws

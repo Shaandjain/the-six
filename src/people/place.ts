@@ -294,7 +294,7 @@ export class Places {
 
   constructor(
     private city: CityApi,
-    private chains: Chain[],
+    chains: Chain[],
   ) {
     this.kind = new Int8Array(chains.length).fill(-1);
     this.fix = new Float32Array(chains.length);

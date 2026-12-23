@@ -338,7 +338,6 @@ export class PhysicsWorld implements World {
   private lively = new Set<Vehicle>();
   private ctx: Ctx;
   private rayObj!: RAPIER.Ray;
-  private hitObj!: RAPIER.RayColliderIntersection;
   private cyl!: RAPIER.Cylinder;
   private ball!: RAPIER.Ball;
   private p0 = { x: 0, y: 0, z: 0 };

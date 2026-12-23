@@ -7,3 +7,4 @@ pillow==13.0.0
 mapbox_earcut==2.1.0
 pyogrio==0.13.0
 fonttools[woff]
+skia-pathops

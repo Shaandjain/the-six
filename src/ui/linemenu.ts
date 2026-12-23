@@ -30,7 +30,7 @@ export class LineMenu {
 
   constructor(
     readonly dir: 'h' | 'v',
-    private label: string,
+    label: string,
   ) {
     this.tram = h('div.tram', null, dir === 'h' ? tramSvg() : frontSvg());
     this.el = h(`nav.lines.${dir}` as 'nav', { aria: { label } });

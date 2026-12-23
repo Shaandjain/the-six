@@ -366,7 +366,6 @@ const M15: MissionDef = {
   async run(m) {
     honest(m);
     const { ctx } = m,
-      H = ctx.hud,
       M = core(m),
       small = M.streets.fitted,
       C = m.course(small ? ['queen-spadina', 'queen-dufferin'] : ['queen-spadina', 'queen-dufferin', [-4500, 0, 5]], {

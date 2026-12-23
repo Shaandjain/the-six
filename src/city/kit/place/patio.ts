@@ -4,22 +4,7 @@
 import { hash2, rng } from '../../../core/rng';
 import { TRADE, type ShopPlace } from '../../facades/shops';
 import type { Site } from '../site';
-import {
-  C,
-  clamp,
-  Frame,
-  hex,
-  hoursOf,
-  ink,
-  opts,
-  pick,
-  rail,
-  shade,
-  sideRail,
-  weighted,
-  type Kit,
-  type RGB,
-} from './common';
+import { C, Frame, hex, hoursOf, ink, opts, pick, rail, shade, sideRail, weighted, type Kit, type RGB } from './common';
 
 const CANVAS: RGB[] = [0x8d2f2a, 0x2c4a3a, 0x1d1e20, 0xcfc8b8, 0x2b3f5c, 0xb8642c].map(hex),
   CHAIR: RGB[] = [0x232425, 0x232425, 0x7a4e2c, 0x9a2f28, 0xc9c6bc, 0x3f6b57].map(hex);

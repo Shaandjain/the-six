@@ -722,7 +722,7 @@ const loop = () => {
   env.hour = S.hour;
   env.doy = S.doy;
   env.update(0);
-  for (const [id, l] of loops) l.set({ pos: at() });
+  for (const [, l] of loops) l.set({ pos: at() });
   audio.update?.(dt, real);
   draw();
   if (++n % 6 === 0) {
