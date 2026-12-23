@@ -4,7 +4,7 @@ This is the specification of the files in `public/city`, version 1: the contract
 
 Containers are T6PK (`tools/pack.py`, `src/core/pack.ts`), compressed with gzip. Units are metres, seconds, radians and km/h. World axes: x grid east, y up (elevation minus 75 m), z grid south. Yaw 0 faces -z and positive yaw turns left, so yaw `a` looks along `(-sin a, -cos a)` in (x, z). Arrays that would be empty are left out. "CSR" means that `x_at` has n+1 entries and item i owns rows `x_at[i]` to `x_at[i+1]` of `x`.
 
-The game loads `index.json`, `global.pack`, `buildings.pack` and `far.pack` once and the two files of a tile while driving; [Architecture, City data](../ARCHITECTURE.md#city-data) lists what each file is for. Hand-built [landmarks](landmarks.md) have a format of their own in `landmarks/`. `?city=x` reads `public/city_x/` instead. `?city=test` opens the small synthetic city of the tests with every kind of data, written by `tools/city/fake_city.py buildings` and then `tools/city/fake_city.py`.
+The game loads `index.json`, `global.pack`, `buildings.pack` and `far.pack` once and the two files of a tile while driving; [Architecture, City data](../ARCHITECTURE.md#city-data) lists what each file is for. Hand-built [landmarks](landmarks.md) have a format of their own in `landmarks/`. `?city=x` reads `public/city_x/` instead. `?city=test` opens the small synthetic city of the tests in `public/city_test`, which has every kind of data. `tools/city/fake_city.py buildings` and then `tools/city/fake_city.py` write it, from the output of `extract_massing.py` ([world-data](world-data.md#making-the-city-again)).
 
 ## index.json
 ```json
@@ -21,7 +21,7 @@ The game loads `index.json`, `global.pack`, `buildings.pack` and `far.pack` once
 |---|---|---|
 | `gv`, `gi` | u32 | ground, clipped to the tile box; every (x, z) inside the play area is covered exactly once. `extra`: [materials](materials.md#vertex-data-of-the-ground) |
 | `mv`, `mi` | u32 | markings, rails, covers: decals that lie on the ground or on a deck. `uv` and `extra` per material: [roads](roads.md#vertices). `rail_steel` and the two paints also decide what `ground().tag` says |
-| `dv`, `di` | u32 | decks, girders, bents, parapets, retaining walls, rail corridor. Deck surfaces that face up are clipped to the tile box. Triangles that carry a car or a person have a road class below 9 in `extra` (`pack_city.py` gives class 5 to sidewalks, medians and tram beds of bridges), all others class 255 |
+| `dv`, `di` | u32 | decks, girders, bents, parapets, retaining walls, rail corridor. Deck surfaces that face up are clipped to the tile box. Triangles that carry a car or a person have a road class below 9 in `extra` (`pack_city.py` gives class 5 to sidewalks, medians and tram beds of bridges); the sides of curbs have 9, all others 255 |
 | `bv`, `bi` | u32 | detailed buildings (LOD0): `mat` = building index, `extra` = [wall word](#wall-word) |
 | `sb`, `sp`, `sn` | u32 [n], f32 [n,8], u32 [n] | storefronts: building index; x y z of the lower left corner seen from the street, wall direction dx dz (unit, pointing right), width, height, storefront class; string id in `buildings.pack` |
 | `pt`, `pp`, `pv`, `pn` | u16 [n], f32 [n,4], u32 [n], u32 [n] | [props](#props) with a draw distance up to 450 m: type, place, seed, texts |
@@ -34,7 +34,7 @@ The game loads `index.json`, `global.pack`, `buildings.pack` and `far.pack` once
 | `lv`, `li` | u32 | simple ground without curb steps and gutters, boundaries within 0.4 m, heights within 0.3 m (`packing.ground_lod` makes it from `gv`, `gi`) |
 | `ev`, `ei` | u32 | decks for the distance: slabs, parapets and bents as boxes. Without them decks end at 450 m |
 | `wv`, `wi` | u32 | water, `mat` = 0 lake, 1 harbour and slips, 2 river, 3 pool |
-| `tt`, `tp` | u8 [n], f32 [n,5] | all trees: species index in `data/trees.json`; x y z, height, crown radius |
+| `tt`, `tp` | u8 [n], f32 [n,5] | all trees, shrubs and flower beds: species index in `data/trees.json`; x y z, height, crown radius |
 | `pt`, `pp`, `pv`, `pn` | | props with a draw distance above 450 m (`far` in `data/props.json`): lamps, poles, masts, gantries, boats |
 | `wl`, `wk` | f32 [n,8], u8 [n] | wires: x y z yaw of the first pole foot and of the second. Kind 0 hydro line from pole to pole, 1 streetcar span wire across the street, 2 streetcar contact wire (both points are the wire itself), 3 service drop (the second point is the hook on the wall). A wire belongs to the tile of its first point |
 
@@ -54,11 +54,11 @@ The game loads `index.json`, `global.pack`, `buildings.pack` and `far.pack` once
 | `levels`, `hood` | u8 | storeys; neighbourhood in `global.pack`, 255 none |
 | `seed`, `flags` | u32 | random seed; flag bits, see below |
 | `name`, `street`, `num`, `year` | u32, u32, u16, u16 | string ids of the building's name and of the street it faces; street number; year built, 0 unknown |
-| `row`, `cid` | u32 | buildings with the same `row` were put up together and share colour, style and trim (0xffffffff outside the play area); id in the City's 3D massing, 0 none, which the parts of a divided block share and by which landmarks hide buildings |
+| `row`, `cid` | u32 | buildings with the same `row` were put up together and share colour, style and trim (0xffffffff in the ring around the city); id in the City's 3D massing, 0 none, which the parts of a divided block share and by which landmarks hide buildings |
 
-Flag bits: 0 corner, 1 main street, 2 replaced by a landmark, 3 has storefronts, 4 under construction, 5 outside the play area, 6 attached (party wall), 7 heritage, 8 pitched roof, 9 front gable, 10 front bay, 11 chimney modelled, 12 parapet modelled, 13 mansard, 14 porch asked for (the kit places it), 15 front yard, 16 laneway, 17 balconies, 18 detailed source, 19 dormer modelled, 20 attached on the left, 21 attached on the right (seen from the street), 22 span: a footbridge or a roof on posts, whose `gf` is the height of its underside.
+Flag bits: 0 corner, 1 main street, 2 replaced by a landmark, 3 has storefronts, 4 under construction, 5 outside the play area (centre more than 30 m beyond its outline), 6 attached (party wall), 7 heritage, 8 pitched roof, 9 front gable, 10 front bay, 11 chimney modelled, 12 parapet modelled, 13 mansard, 14 porch asked for (the kit places it), 15 front yard, 16 laneway, 17 balconies, 18 detailed source, 19 dormer modelled, 20 attached on the left, 21 attached on the right (seen from the street), 22 span: a footbridge or a roof on posts, whose `gf` is the height of its underside.
 
-A building lives in the tile of its (`cx`, `cz`). Every record without bit 2 or 5 needs walls in `bv` and `cv` of that tile, because the distance is drawn from the records and a building without walls would vanish when the car gets near. Buildings outside the play area are ordinary records at the end of the table. No wall may stand across a car lane between 0.5 and 3.4 m above it, in LOD0 or in LOD1. Example: record 812 is 55 Russett Avenue with `base` 38.93, `height` 9.76, `cx` -3994.57, `cz` -2216.96, `ex` 4.42, `ez` 7.97, `cls` 9, `levels` 2 and `era` 2. The facades module turns the records into the GPU struct `Building` of `src/render/structs.ts`.
+A building lives in the tile of its (`cx`, `cz`). Every record without bit 2 or 5 needs walls in `bv` and `cv` of that tile, because the distance is drawn from the records and a building without walls would vanish when the car gets near. The buildings of the ring around the city are ordinary records at the end of the table, with bit 5 and without walls in any tile. No wall may stand across a car lane between 0.5 and 3.4 m above it, in LOD0 or in LOD1. Example: record 812 is 55 Russett Avenue with `base` 38.93, `height` 9.76, `cx` -3994.57, `cz` -2216.96, `ex` 4.42, `ez` 7.97, `cls` 9, `levels` 2 and `era` 2. The facades module turns the records into the GPU struct `Building` of `src/render/structs.ts`.
 
 ### Wall word
 This is `extra` of a wall vertex. `u` is metres along the wall from its left end seen from outside, `v` metres above `base`. A shop is a wall piece of its own (ground floor only, u from 0 to the width of the shop), and the wall above it is another one. On roofs u and v are metres in the plane of the roof, with v up the slope.
@@ -71,7 +71,7 @@ This is `extra` of a wall vertex. `u` is metres along the wall from its left end
 | 20 to 31 | id of the wall inside the building |
 
 ## far.pack
-`sv`, `si` (u32) hold the coarsest mesh of every building of 25 m or more inside the play area, sorted by tile, and `st` (i32 [m,4]) lists ix, iz, first index and index count per tile. A tile is hidden here while its LOD file is on screen. Lower buildings are drawn as boxes from their records. `fv`, `fi` are the buildings outside the play area, `lv`, `li` the land outside the grid `H` (islands, shore, hills to the horizon), `wv`, `wi` the lake outside the tiles that have water, out to 20 km.
+`sv`, `si` (u32) hold the coarsest mesh of every building of 25 m or more inside the play area that no landmark replaces, sorted by tile, and `st` (i32 [m,4]) lists ix, iz, first index and index count per tile. A tile is hidden here while its LOD file is on screen. Lower buildings are drawn as boxes from their records. `fv`, `fi` are the ring of buildings around the city, `lv`, `li` the land (islands, shore, hills to the horizon) and `wv`, `wi` the lake outside the tiles, out to 20 km.
 
 ## global.pack
 `meta = { version, strings, classes, H, map, pois, lines }`. `strings[0] = ""`, at most 65,535 entries. `classes` is `CLS` of `tools/city/config.py`. `H` f32 [h,w] with `meta.H = { x0, z0, step, w, h }` is the natural ground: `H[j,i]` lies at `(x0 + i*step, z0 + j*step)`, bridges are ignored, and under water it is 3 m below the surface. `landcls` u8 [h,w]: 0 water, 1 lawn, 2 road, 3 paved, 4 roof, 5 rail, 6 trees, 7 sand. The step is 8 m, and the grid reaches at least 256 m past the outermost tiles.
@@ -89,7 +89,7 @@ One edge between two real intersections, for every street, ramp, lane and servic
 | `edge_pts_at`, `edge_pts` | u32 [E+1], f32 [P,3] | CSR centreline a->b at road level, denser on curves; first and last point are the node positions |
 
 ### Lanes
-Polylines in driving direction. A lane on a street runs from the exit of one intersection to the entry of the next, and a connector carries traffic through the intersection. The end of a lane is the start of each successor within 5 cm, and their headings should agree within 10 degrees. Only at the edge of the map has a lane no successor.
+Polylines in driving direction. A lane on a street runs from the exit of one intersection to the entry of the next, and a connector carries traffic through the intersection. The end of a lane is the start of each successor within 5 cm, and their headings should agree within 10 degrees. A driving lane without a successor ends at the edge of the map or in front of a closure; parking lanes never have one.
 
 | Array | Type, shape | Content |
 |---|---|---|

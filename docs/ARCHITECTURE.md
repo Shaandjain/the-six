@@ -15,7 +15,7 @@ public/city/*.pack, tiles/, lod/                    public/car, veg, people, pro
           src/game + physics + traffic + people ──► src/render (WebGPU) ──► canvas, SDR or HDR
 ```
 
-`public/` holds the finished result, so playing or changing the game needs only Node. The Python side is needed to make the city, the car, the people or the textures again.
+`public/` holds the finished result, so playing or changing the game needs only Node. The Python side is needed to make the city, the car, the people or the textures again. It works on about 570 MB of open data that are not in this repository; [world data](modules/world-data.md) lists them, and [roads](modules/roads.md) and [buildings](modules/buildings.md) describe the steps. Paths under `.cache/` in these pages are its working files.
 
 ## World conventions
 
@@ -93,7 +93,7 @@ Bits of the wall word: 0 to 11 wall length in decimetres, 12 to 15 wall kind (pl
 
 `src/main.ts` decides which modules exist, in which order they start and when they run. It creates `Ctx` (`src/game/api.ts`, the contract between game modules) and then, per animation frame: input, N fixed steps at 120 Hz (`fixed(h)`), `update(dt, real)` in the order of registration (physics, player, traffic, people, missions, camera, effects, city streaming, audio), `r.render(dt)`, and `late()` for the HUD.
 
-Render modules export `install<Name>(r, ctx?)`, game modules export `create<Name>(ctx)`; both may be async. A module that is missing or fails to start leaves a stand-in in place, only the city and the player are essential. Game modules never import each other, they talk through `ctx`; the api of a render module is on `ctx.r.modules.<name>`. `?without=traffic,people` leaves modules out, which is the quickest way to isolate a fault.
+Render modules export `install<Name>(r, ctx?)`, game modules export `create<Name>(ctx)`; both may be async. A module that is missing or fails to start leaves a stand-in in place, only the city and the player are essential. Game modules talk to each other through `ctx`; only tables and small helpers (car data, vehicle models, signal timing, settings) are imported directly. The api of a render module is on `ctx.r.modules.<name>`. `?without=traffic,people` leaves modules out, which is the quickest way to isolate a fault.
 
 | Folder | Job | Page |
 |---|---|---|
@@ -128,6 +128,6 @@ For an M3 Pro with 14 GPU cores at quality `high`, about 1360 × 880 inside and 
 | `node tools/shot.mjs "lab/gi.html?hour=17" out.png` | a screenshot from headless Chrome; prints console errors and exits with 1 when there are any. `--perf` prints the frame time |
 | `node tools/play.mjs "at=-23,358,0" "bot=-23,60;182,51" --seconds 24` | a bot drives the real game; prints frame times, hitches, collisions and falls |
 | `node tools/photo.mjs docs/images/shots.json --only <name>` | takes the pictures of the README again |
-| `node tools/views/compare.mjs` | our render beside real photos of Toronto from the same spot, lens, date and hour, see [views](modules/views.md) |
+| `node tools/views/compare.mjs` | our render beside real photos of Toronto from the same spot, lens, date and hour. The photos are not in the repository, see [views](modules/views.md) |
 
-Tools that need the GPU or a lot of memory take turns (`tools/queue.mjs`), so several can be started at once.
+Tools that open a page need `npm run dev` in another terminal and an installed Google Chrome; `tools/photo.mjs` needs `npm start` instead. Tools that need the GPU or a lot of memory take turns (`tools/queue.mjs`), so several can be started at once.

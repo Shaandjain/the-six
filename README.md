@@ -24,11 +24,11 @@ Every picture on this page was taken inside the game. To drive it yourself, go t
 The map is 1:1 and covers 36 km², from Dufferin Street to Broadview Avenue and from the harbour up to Bloor Street, with a corner that reaches Casa Loma. Street widths, lanes, one-way rules, turn arrows, signals, streetcar tracks and stops come from City of Toronto open data and from OpenStreetMap. So do the buildings, the shops and the street trees with their species.
 
 <table>
-  <tr><td>Buildings</td><td>44,641 on the map and 6,562 beyond it for the skyline, with 23 landmarks modelled one by one</td></tr>
+  <tr><td>Buildings</td><td>44,389 on the map and 5,256 around it for the skyline, with 23 landmarks modelled one by one</td></tr>
   <tr><td>Streets</td><td>418 km, plus 114 km of laneways, and 456 junctions with signals</td></tr>
   <tr><td>Streetcars</td><td>501, 503, 504, 505, 506, 509, 510 and 511 on their real tracks</td></tr>
-  <tr><td>Trees</td><td>80,217 of 36 species</td></tr>
-  <tr><td>Shops</td><td>23,981 storefronts, with real names where OpenStreetMap has them</td></tr>
+  <tr><td>Trees</td><td>63,303 of 27 species, plus 16,914 shrubs and flower beds</td></tr>
+  <tr><td>Shops</td><td>13,041 shops and restaurants, 5,082 of them with their real names from OpenStreetMap</td></tr>
 </table>
 
 <p align="center">

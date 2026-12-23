@@ -37,4 +37,5 @@ In `tools/people`, with `.cache/venv/bin/python`: `build.py M hoodie`, then `lod
 ## Known gaps
 - A passer-by about 1 m in front of the lens can cover the car, as in the title shot of M01: `gpu.ts` hides people only within 0.6 m.
 - A moving car meets fewer people than `place.ts` asks for. Within 50 m on Bay Street it is 71 % while the car stands, 77 % at 63 km/h on a Sunday and 40 % at 63 km/h in the morning peak.
+- `check.mjs drive`, and so `all`, ends with exit code 1: on Bay Street at 100 km/h the crowd reaches 85 % of its target within 50 m ahead of the car and 77 % from 50 to 100 m.
 - People have no body in the collision world. Their cost on GPU and CPU has not been measured.

@@ -51,7 +51,7 @@ Inputs are `frame.weather` (wetness, rain, snow cover, fog) and `frame.weather2.
 - Cost: `node tools/shot.mjs "lab/ground.html?view=drive" out.png --size 1360x880 --perf --eval "gbufferCost()"`
 - Flicker while driving: `... "lab/ground.html?view=chase&with=sky,gi,post" out.png --eval "shimmer()"`, the second difference of the brightness of road points over 16 frames, in 8-bit steps, by distance, also painted as a map.
 - Finished albedo: `&with=post&dbg=albedo`, the pixels are the sRGB value of the surface.
-- Without a GPU slot, on the processor, while `npm run dev` runs: `node tools/tex/check.mjs` compiles the shaders of this module in every pass (5 s). `node tools/tex/preview.mjs views.json out.png 2 960x600` draws ground and markings of the real city alone, with one sun and a plain sky (15 to 60 s), and prints the finished albedo of a street. `views.json` is explained at the top of the file.
+- Without a GPU, while `npm run dev` runs: `node tools/tex/check.mjs` compiles the shaders of this module in every pass (5 s). `node tools/tex/preview.mjs views.json out.png 2 960x600` draws ground and markings of the real city alone, with one sun and a plain sky (15 to 60 s), and prints the finished albedo of a street. `views.json` is explained at the top of the file.
 
 ## Measured
 G-buffer cost of that street at 1360 × 880, best and median: dry 0.67 / 0.74 ms, rain 0.77 / 1.11, snow 1.06 / 1.44. Same triangles, cheapest shader: 0.26 / 0.40. Not included: crooked patch edges, torn-out stones, the slab brushed across the lane and finer broom strokes, which the shader draws now.
