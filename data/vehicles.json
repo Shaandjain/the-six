@@ -1,0 +1,23 @@
+{
+  "doc": "Single source of truth for vehicle dimensions, read by tools/vehicles/*.py and src/traffic/models.ts. Metres and kg. L W H overall (W without mirrors), wb wheelbase, fo front overhang, tf/tr track front/rear, r tyre radius, tw tyre width. Extra axles: axles = metres from the front. hinges and bogies: metres from the front. share: weight in the parked and moving mix.",
+  "models": {
+    "sedan_compact": { "kind": "sedan", "L": 4.66, "W": 1.80, "H": 1.42, "wb": 2.72, "fo": 0.90, "tf": 1.545, "tr": 1.565, "r": 0.322, "tw": 0.215, "mass": 1340, "seats": 5, "share": 0.15 },
+    "sedan_mid":     { "kind": "sedan", "L": 4.89, "W": 1.84, "H": 1.45, "wb": 2.825, "fo": 0.955, "tf": 1.58, "tr": 1.59, "r": 0.334, "tw": 0.225, "mass": 1560, "seats": 5, "share": 0.14 },
+    "suv_compact":   { "kind": "suv", "L": 4.61, "W": 1.855, "H": 1.70, "wb": 2.69, "fo": 0.925, "tf": 1.60, "tr": 1.62, "r": 0.362, "tw": 0.225, "mass": 1620, "seats": 5, "share": 0.24 },
+    "suv_large":     { "kind": "suv", "L": 5.05, "W": 2.00, "H": 1.79, "wb": 3.02, "fo": 0.93, "tf": 1.70, "tr": 1.70, "r": 0.392, "tw": 0.255, "mass": 2080, "seats": 7, "share": 0.13 },
+    "hatch":         { "kind": "hatch", "L": 4.28, "W": 1.79, "H": 1.46, "wb": 2.63, "fo": 0.88, "tf": 1.535, "tr": 1.51, "r": 0.317, "tw": 0.215, "mass": 1330, "seats": 5, "share": 0.12 },
+    "pickup":        { "kind": "pickup", "L": 5.89, "W": 2.03, "H": 1.96, "wb": 3.69, "fo": 0.95, "tf": 1.73, "tr": 1.73, "r": 0.407, "tw": 0.275, "mass": 2250, "seats": 5, "share": 0.08 },
+    "minivan":       { "kind": "van", "L": 5.17, "W": 1.99, "H": 1.75, "wb": 3.06, "fo": 0.97, "tf": 1.70, "tr": 1.71, "r": 0.358, "tw": 0.235, "mass": 2050, "seats": 7, "share": 0.06 },
+    "cargovan":      { "kind": "van", "L": 5.98, "W": 2.06, "H": 2.53, "wb": 3.75, "fo": 1.02, "tf": 1.74, "tr": 1.74, "r": 0.356, "tw": 0.235, "mass": 2700, "seats": 2, "share": 0.05 },
+    "taxi":          { "kind": "taxi", "L": 4.89, "W": 1.84, "H": 1.45, "wb": 2.825, "fo": 0.955, "tf": 1.58, "tr": 1.59, "r": 0.334, "tw": 0.225, "mass": 1620, "seats": 5, "share": 0 },
+    "police":        { "kind": "police", "L": 5.05, "W": 2.00, "H": 1.79, "wb": 3.02, "fo": 0.93, "tf": 1.70, "tr": 1.70, "r": 0.392, "tw": 0.255, "mass": 2200, "seats": 5, "share": 0 },
+    "boxtruck":      { "kind": "boxtruck", "L": 7.45, "W": 2.44, "H": 3.40, "wb": 3.81, "fo": 1.10, "tf": 1.68, "tr": 1.65, "r": 0.402, "tw": 0.225, "mass": 5200, "seats": 3, "share": 0.02 },
+    "garbage":       { "kind": "garbage", "L": 9.70, "W": 2.55, "H": 3.55, "wb": 5.10, "fo": 1.40, "tf": 2.06, "tr": 1.86, "r": 0.505, "tw": 0.295, "axles": [1.40, 5.82, 7.18], "mass": 16500, "seats": 3, "share": 0 },
+    "ambulance":     { "kind": "ambulance", "L": 6.60, "W": 2.30, "H": 2.85, "wb": 3.90, "fo": 1.02, "tf": 1.74, "tr": 1.74, "r": 0.356, "tw": 0.235, "mass": 4600, "seats": 4, "share": 0 },
+    "bus":           { "kind": "bus", "L": 12.4, "W": 2.59, "H": 3.30, "wb": 7.20, "fo": 2.20, "tf": 2.18, "tr": 1.90, "r": 0.490, "tw": 0.305, "mass": 13200, "seats": 38, "share": 0 },
+    "bus_artic":     { "kind": "bus", "L": 18.6, "W": 2.59, "H": 3.30, "wb": 6.20, "fo": 2.20, "tf": 2.18, "tr": 1.90, "r": 0.490, "tw": 0.305, "axles": [2.20, 8.40, 15.45], "hinges": [10.55], "mass": 19500, "seats": 52, "share": 0 },
+    "streetcar":     { "kind": "streetcar", "L": 30.2, "W": 2.54, "H": 3.84, "wb": 1.85, "fo": 2.20, "tf": 1.495, "tr": 1.495, "r": 0.300, "tw": 0.11, "hinges": [7.95, 13.25, 18.55, 23.85], "bogies": [5.35, 15.95, 26.50], "mass": 48200, "seats": 70, "share": 0 },
+    "cyclist":       { "kind": "cyclist", "L": 1.74, "W": 0.60, "H": 1.72, "wb": 1.03, "fo": 0.35, "tf": 0, "tr": 0, "r": 0.345, "tw": 0.035, "mass": 88, "seats": 1, "share": 0 },
+    "courier":       { "kind": "courier", "L": 1.82, "W": 0.68, "H": 1.76, "wb": 1.12, "fo": 0.35, "tf": 0, "tr": 0, "r": 0.335, "tw": 0.055, "mass": 128, "seats": 1, "share": 0 }
+  }
+}

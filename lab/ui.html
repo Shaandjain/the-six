@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><title>UI lab</title>
+  <body>
+    <script>
+      /* always starts like the first time, and never touches what a player has saved */ for (const f of [
+        'getItem',
+        'setItem',
+        'removeItem',
+      ])
+        Storage.prototype[f] = () => null;
+    </script>
+    <script type="module" src="/src/lab/ui.ts"></script>
+  </body>
+</html>

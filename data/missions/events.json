@@ -1,0 +1,125 @@
+{
+ "rivals": [
+  {"name": "PRIYA", "who": "PRIYA, night pharmacist", "car": "electric sedan", "style": "Best launch, brakes early", "line": "\"Did it start?\" \"Yes.\""},
+  {"name": "DEREK FROM OAKVILLE", "who": "DEREK FROM OAKVILLE", "car": "lifted pickup", "style": "Fast in a line, wide in corners, lost west of Bathurst", "line": "\"Is there parking?\""},
+  {"name": "TERESA AND MILO", "who": "TERESA AND MILO", "car": "hatchback, pizza bag on the roof", "style": "Finds every gap", "line": "\"He's on a delivery. We're just racing around it.\""},
+  {"name": "BIG STAV", "who": "BIG STAV, the Danforth", "car": "1980s coupe", "style": "Never gives up the inside", "line": "\"This car is older than your building.\""},
+  {"name": "MRS. ADEWALE", "who": "MRS. ADEWALE, retired crossing guard", "car": "station wagon", "style": "Obeys every light. Still finishes third", "line": "\"I stop for children and ducks.\""},
+  {"name": "COREY", "who": "COREY", "car": "leased SUV", "style": "Signals right, goes left", "line": "\"It's a lease.\""},
+  {"name": "THE GREY HATCHBACK", "who": "THE GREY HATCHBACK", "car": "dent, one hubcap", "style": "Always beside you, never ahead", "line": "(the window doesn't go down)"}
+ ],
+ "races": [
+  {"id": "R01", "name": "THE U", "streets": "Bloor E · Queen's Park · Queen's Park Cres W · University S · Front E · Yonge N · Bloor W", "medals": [277, 315, 385], "laps": 1, "when": [2, 0, ""], "note": "02:00. Line 1 without the delays"},
+  {"id": "R02", "name": "OPENING BELL", "streets": "Bay N, all of it", "medals": [135, 153, 186], "laps": 1, "when": [9.5, 109, "clear"], "note": "Sunday 09:30. The market is closed. Nobody told the bell"},
+  {
+   "id": "R03",
+   "name": "THE 510",
+   "streets": "Lower Spadina · Spadina · east side of the Crescent · Spadina Rd · Davenport · Walmer · Austin Terr",
+   "medals": [189, 214, 258],
+   "laps": 1,
+   "when": [23.5, 0, ""],
+   "note": "23:30. The 510 has a 60 s start and three stops"
+  },
+  {"id": "R04", "name": "LINE 2, EXPRESS", "streets": "Danforth · Bloor E · Bloor W", "medals": [216, 246, 292], "laps": 1, "when": [5, 0, ""], "note": "05:00. One of these is faster than the subway"},
+  {"id": "R05", "name": "PARKWAY, MOVING", "streets": "Bloor E · Bayview–Bloor ramp · DVP S · Gardiner W", "medals": [248, 292, 402], "laps": 1, "when": [3, 0, "clear"], "note": "03:00. From M07"},
+  {"id": "R06", "name": "RAVINE STRATEGY", "streets": "Rosedale Valley · Bayview · River · Lower River · Lawren Harris Sq · Bayview", "medals": [150, 172, 218], "laps": 1, "when": [6.5, 288, "fog"], "note": "06:30, fog. Deer have right of way"},
+  {"id": "R07", "name": "OLD SHORELINE", "streets": "Spadina Rd N · Davenport W · Bathurst S · Dupont E", "medals": [211, 244, 308], "laps": 3, "when": [19.6, 120, "clear"], "note": "Dusk. Along the old beach three times"},
+  {"id": "R08", "name": "PEDESTRIAN SUNDAY (IT'S TUESDAY)", "streets": "Augusta N · Oxford W · Bellevue S · Denison Ave S · Dundas E", "medals": [193, 217, 249], "laps": 3, "when": [6, 172, "clear"], "note": "06:00. Fruit crates; −2 s each"},
+  {"id": "R09", "name": "RIGHT TURN ONLY", "streets": "Adelaide E · Jarvis S · Front W · Wellington W · Blue Jays Way N · Peter N", "medals": [287, 326, 393], "laps": 2, "when": [22, 0, ""], "note": "22:00. Every turn is a right. A left is +10 s and a sigh"},
+  {"id": "R10", "name": "LAKE SHORE, WHEN IT'S OPEN", "streets": "Lake Shore W, under the Gardiner and out", "medals": [156, 192, 258], "laps": 1, "when": [15, 0, ""], "note": "Any day but Sunday"},
+  {"id": "R11", "name": "MOUTH OF THE DON", "streets": "Commissioners E · Don Roadway N · Lake Shore W · Cherry S", "medals": [266, 312, 396], "laps": 3, "when": [19.4, 196, "clear"], "note": "Golden hour. Four new bridges, one new river"},
+  {"id": "R12", "name": "CARLTON CAR, MOSTLY COLLEGE", "streets": "College · Carlton · Parliament · Gerrard", "medals": [230, 261, 316], "laps": 1, "when": [21, 0, "wet"], "note": "Wet rails. The 506 runs mostly on College"},
+  {
+   "id": "R13",
+   "name": "AMALGAMATION",
+   "streets": "Dovercourt N · Bloor E · Bayview–Bloor ramp · DVP S · Gardiner W · Lake Shore W · Ontario Dr · Princes' Blvd · Saskatchewan · Dufferin N · Queen E",
+   "medals": [615, 700, 905],
+   "laps": 1,
+   "when": [20.4, 172, "clear"],
+   "note": "Finale, dusk to dark. Six rivals, for the six that were merged in 1998"
+  }
+ ],
+ "trials": [
+  {"id": "T01", "name": "MOVED TO MARKHAM", "medals": [112, 128, 165], "laps": 1},
+  {"id": "T02", "name": "KING OF THE CASTLE", "medals": [34, 38, 46], "laps": 1},
+  {"id": "T03", "name": "POINT OF ORDER", "medals": [163, 192, 245], "laps": 3},
+  {"id": "T04", "name": "FRONT TO BACK", "medals": [90, 120, 160], "laps": 1},
+  {"id": "T05", "name": "UP THE VALLEY", "medals": [52, 67, 90], "laps": 1},
+  {"id": "T06", "name": "END TO END", "medals": [211, 245, 345], "laps": 1}
+ ],
+ "traps": [
+  {"name": "Bay & King", "x": -14.0, "z": 429.1, "dir": "S", "runup": 815, "stars": [115, 155, 195], "line": "Banker. Late for something he's early for."},
+  {"name": "University at Queen", "x": -451.3, "z": -7.0, "dir": "S", "runup": 1000, "stars": [120, 165, 205], "line": "Sir Adam Beck saw that from his plinth. He brought us the electricity and he's disappointed."},
+  {"name": "The Viaduct", "x": 2052.0, "z": -2029.7, "dir": "E", "runup": 1070, "stars": [120, 165, 205], "line": "Built it for trains in 1918. Not for this."},
+  {"name": "Lake Shore at Ontario Place", "x": -3395.9, "z": 1484.6, "dir": "W", "runup": 650, "stars": [105, 150, 185], "line": "Nothing's open down here. Where are you going?"},
+  {"name": "Gardiner, level with the Dome", "x": -966.9, "z": 1226.3, "dir": "W", "runup": 2000, "stars": [170, 215, 255], "line": "Fastest thing here since the '93 Series."},
+  {"name": "DVP at Riverdale Park", "x": 2420.3, "z": -1206.1, "dir": "N", "runup": 2000, "stars": [170, 215, 255], "line": "First car to move here since March."},
+  {"name": "Jarvis at Dundas", "x": 692.8, "z": -355.0, "dir": "N", "runup": 900, "stars": [115, 160, 200], "line": "The middle lane changes direction twice a day. So did you."},
+  {"name": "Avenue Rd underpass", "x": -457.1, "z": -3123.8, "dir": "N", "runup": 1100, "stars": [120, 165, 210], "line": "Avenue Road. They couldn't pick a name. You could've picked a gear."},
+  {"name": "Rosedale Valley Rd", "x": 1411.0, "z": -1944.3, "dir": "E", "runup": 1000, "stars": [100, 130, 160], "line": "A deer looked up. Went back to eating."},
+  {"name": "Mount Pleasant Rd", "x": 803.0, "z": -2215.4, "dir": "N", "runup": 430, "stars": [105, 145, 180], "line": "It was."},
+  {"name": "Commissioners St bridge", "x": 2602.6, "z": 1267.7, "dir": "E", "runup": 700, "stars": [110, 150, 190], "line": "New river, new bridge, same you."},
+  {"name": "Front St W at the rail lands", "x": -1399.7, "z": 757.9, "dir": "E", "runup": 500, "stars": [100, 140, 175], "line": "Nothing to hit but the view."},
+  {"name": "Richmond at John", "x": -763.3, "z": 140.7, "dir": "W", "runup": 1200, "stars": [125, 170, 210], "line": "The lights are timed for forty. You surfed it wrong."},
+  {"name": "Dundas St bridge", "x": 2291.6, "z": -399.6, "dir": "E", "runup": 825, "stars": [110, 155, 195], "line": "You could have said hello to the river."},
+  {"name": "Bayview Ave", "x": 2116.7, "z": -1605.1, "dir": "S", "runup": 700, "stars": [110, 155, 190], "line": "Bayview. No bay. No view. Explain the hurry."},
+  {"name": "Queens Quay & Lower Simcoe", "x": -492.8, "z": 1338.5, "dir": "W", "runup": 0, "stars": [30, 25, 20], "line": "Eighteen. Beautiful. I'm putting you in the good book.", "slow": 1}
+ ],
+ "zones": [
+  {"name": "THE VIADUCT", "a": [1714.3, -1974.1], "b": [2509.6, -2018.5], "m": 807, "stars": [90, 120, 150]},
+  {"name": "RAVINE", "a": [589.5, -2258.7], "b": [2214.4, -1411.7], "m": 1879, "stars": [75, 95, 115]},
+  {"name": "GARDINER, ELEVATED", "a": [496.3, 965.6], "b": [-2733.4, 913.3], "m": 3300, "stars": [140, 180, 220]},
+  {"name": "THE PARKING LOT", "a": [2358.6, -390.2], "b": [2285.1, -1987.5], "m": 1600, "stars": [140, 175, 210]},
+  {"name": "UNIVERSITY, ACCELERATED", "a": [-451.9, -996.5], "b": [-334.7, 706.3], "m": 1743, "stars": [80, 105, 130]},
+  {"name": "ONE WAY OUT", "a": [1429.7, 171.9], "b": [-1256.8, 157.2], "m": 2694, "stars": [80, 100, 125]},
+  {"name": "NEW LAND", "a": [2711.2, 1236.1], "b": [1925.3, 1447.7], "m": 813, "stars": [90, 115, 140]},
+  {"name": "EVERY DAY BUT SUNDAY", "a": [-1898.5, 1284.9], "b": [-3594.6, 1465.3], "m": 1807, "stars": [90, 120, 150]}
+ ],
+ "drifts": [
+  {"name": "KNOX COLLEGE", "where": "Spadina Crescent, west side, southbound", "at": [[-1317.2, -1225.3]], "turn": "120°", "m": 150, "r": 71},
+  {"name": "EYE BANK", "where": "Spadina Crescent, east side, northbound", "at": [[-1181.7, -1202.7]], "turn": "104°", "m": 125, "r": 69},
+  {"name": "QUESTION PERIOD", "where": "Queen's Park Cres E", "at": [[-358.9, -1661.8]], "turn": "60°", "m": 100, "r": 96},
+  {"name": "ROYAL ASSENT", "where": "Queen's Park Cres W", "at": [[-535.4, -1665.2]], "turn": "59°", "m": 130, "r": 127},
+  {"name": "LAST EXIT TO ROSEDALE", "where": "Church into Davenport", "at": [[445.6, -2164.5]], "turn": "87°", "m": 100, "r": 66},
+  {"name": "THE BEACH, FORMERLY", "where": "Davenport at Bay", "at": [[-54.1, -2409.4]], "turn": "85°", "m": 80, "r": 54},
+  {"name": "FORT YORK", "where": "Fort York Blvd", "at": [[-2408.2, 1056.8]], "turn": "87°", "m": 115, "r": 76},
+  {"name": "THE OTHER B.C.", "where": "British Columbia Rd", "at": [[-3988.9, 1179.7]], "turn": "107°", "m": 130, "r": 69},
+  {"name": "MANITOBA, BRIEFLY", "where": "Manitoba Dr", "at": [[-2878.3, 942.3]], "turn": "73°", "m": 90, "r": 71},
+  {"name": "EASTERN PROMISE", "where": "Eastern Ave loop up to the DVP N", "at": [[2552.0, 305.2]], "turn": "214°", "m": 260, "r": 69},
+  {"name": "ROYAL DRIVE", "where": "Danforth down to the DVP N", "at": [[2396.8, -1653.3]], "turn": "170°", "m": 180, "r": 61},
+  {"name": "OFF-LEASH", "where": "River St double bend", "at": [[2212.6, -764.7], [2100.5, -783.9]], "turn": "92° + 103°", "m": 170, "r": 65},
+  {"name": "THE S IN DUNDAS", "where": "Dundas E near Sherbourne", "at": [[892.3, -403.8]], "turn": "69°", "m": 165, "r": 137},
+  {"name": "KEATING", "where": "Lake Shore E at the channel", "at": [[1944.0, 1059.4]], "turn": "71°", "m": 145, "r": 117}
+ ],
+ "jumps": [
+  {"name": "BOTTOM OF THE NINTH", "where": "Blue Jays Way bridge over the tracks", "at": [[-1050.1, 890.1]], "what": "+9.6 % to −10.6 % hump beside the Dome", "kind": "crest"},
+  {"name": "KEATING LAUNCH", "where": "Cherry St bridge", "at": [[1836.7, 938.5]], "what": "Short steep hump, ±11 %", "kind": "crest"},
+  {"name": "MIND THE GAP", "where": "Strachan Ave bridge over the tracks", "at": [[-2677.0, 605.5]], "what": "Two humps of ±7 % over the trains", "kind": "crest"},
+  {"name": "SECOND-HAND BRIDGE", "where": "Bathurst St bridge over the tracks", "at": [[-1899.0, 867.7]], "what": "The old Humber span, ±9 %", "kind": "crest"},
+  {"name": "HOUSE IN RECESS", "where": "Queen's Park Cres W over Wellesley St, southbound", "at": [[-559.1, -1425.5]], "what": "3 m hump behind the Legislature", "kind": "crest"},
+  {"name": "PLEASE STAND CLEAR", "where": "Spadina Ave bridge over the tracks", "at": [[-1245.1, 795.5]], "what": "±8 % hump, 400 m of run-up", "kind": "crest"},
+  {"name": "SPOIL PILE", "where": "Villiers St works, built ramp 8 m × 1.6 m", "at": [[1985.9, 1233.9]], "what": "Over a parked excavator bucket", "kind": "ramp"},
+  {"name": "GRANDSTAND, LEFT BEHIND", "where": "Princes' Blvd, built ramp of old race bleachers", "at": [[-3252.4, 1277.9]], "what": "They moved the race and forgot this", "kind": "ramp"},
+  {"name": "PARALLEL PARKING, WITH AN AUDIENCE", "where": "College & Clinton, full patio", "at": [[-2407.6, -1036.4]], "what": "5.6 m gap, 4.57 m car. One move ★★★, two ★★, three ★. The patio applauds or looks at its drink", "kind": "park"},
+  {"name": "GREEN WAVE", "where": "Adelaide, Spadina to Church, 1,732 m", "at": [[-1257.1, 283.4], [478.5, 282.6]], "what": "Offset the lights for 40 km/h. Never pass 48. No stops ★★★, one ★★, two ★", "kind": "wave"}
+ ],
+ "errands": [
+  {"name": "THE DOORS CLOSED", "where": "Any streetcar stop on 501, 504, 505, 506, 510, 511", "job": "Somebody missed it by one door. Beat that car to its next two stops, 400–800 m", "target": "Arrive ≥ 10 s ahead"},
+  {"name": "FOR HIM", "where": "East Chinatown 43.66548,-79.35263 → Spadina & Dundas 43.65294,-79.39804", "job": "The second box from M09", "target": "0.6 g, 4:00"},
+  {"name": "PATIO SEASON", "where": "Queen & Spadina 43.64875,-79.39637 → Ossington & Argyle 43.64692,-79.41982", "job": "First day over 10 °C. Three other cars want the same table", "target": "Finish first"},
+  {"name": "COUNTER CLOSES AT 4:30", "where": "Random hood → City Hall 43.65277,-79.38384", "job": "Permit renewal. Bring the form, not the copy of the form", "target": "T at 80 km/h"},
+  {"name": "STARTER", "where": "Bloor & Dovercourt 43.66117,-79.42939 → Parliament & Carlton 43.66437,-79.36801 (Geary lies outside the map)", "job": "A sourdough starter called Clint. Heater on, windows up", "target": "0.45 g"},
+  {"name": "SOMEBODY'S CAT", "where": "Harbord & Spadina 43.66307,-79.40210 → Riverdale, Broadview & Withrow 43.66971,-79.35319", "job": "It is loud, then it is quiet. Quiet is worse", "target": "0.35 g"},
+  {"name": "GAME ON", "where": "Side streets: Grace, Crawford, Palmerston, Sumach, Logan", "job": "Road hockey. Stop, wait for \"CAR!\", let them move the net, wait for \"GAME ON!\"", "target": "8 s of patience, 250 XP"},
+  {"name": "BOOST", "where": "Random curb", "job": "Dead battery. Park nose to nose within 1.5 m", "target": "60 s"}
+ ],
+ "skills": {
+  "drift": ["Loose gravel", "Late for brunch", "That's a Kensington U-turn"],
+  "near-miss": ["Excuse me", "Sorry", "Sorry, sorry", "SORRY"],
+  "speed": ["Leaving early to beat traffic", "Parkway, moving", "Must be a long weekend"],
+  "air": ["Mind the gap", "The Dome's open", "Cleared for the island"],
+  "clean": ["Signalled", "Shoulder checked", "Let someone in"],
+  "smash": ["Cone of shame", "Community consultation (hoarding)", "Patio season's over"],
+  "streetcar-slalom": ["Please move back", "Short turn", "Nothing, then three"]
+ }
+}

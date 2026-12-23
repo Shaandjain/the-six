@@ -1,0 +1,5198 @@
+{
+ "about": "car space, metres; p is the right-hand point (x >= 0) of a left/right pair; sd: standard deviation mm; res: rms reading error at the car, mm; from: derived from a curve",
+ "points": {
+  "arch_ff": {
+   "p": [
+    0.9393,
+    0.5777,
+    -1.4984
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.2,
+    1.8,
+    2.7
+   ],
+   "res": 1.1,
+   "views": 5,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143"
+   ],
+   "note": "fender lip: lower front corner, where the bumper begins"
+  },
+  "arch_rf": {
+   "p": [
+    0.9422,
+    0.5984,
+    -0.9739
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.3,
+    1.7,
+    2.6
+   ],
+   "res": 2.4,
+   "views": 5,
+   "photos": [
+    "141",
+    "142",
+    "143",
+    "144",
+    "146"
+   ],
+   "note": "front arch: rear end of the lip on the side crease"
+  },
+  "arch_rr": {
+   "p": [
+    0.9531,
+    0.6221,
+    1.5161
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    1.9,
+    1.8,
+    2.6
+   ],
+   "res": 6.8,
+   "views": 9,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "173"
+   ],
+   "note": "rear arch: rear end of the lip on the rear crease"
+  },
+  "bp_bot": {
+   "p": [
+    0.7077,
+    0.8975,
+    0.499
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.4,
+    2.1,
+    2.5
+   ],
+   "res": 5.6,
+   "views": 6,
+   "photos": [
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "gap between door glass and rear side window, lower end on the belt line"
+  },
+  "bp_top": {
+   "p": [
+    0.5866,
+    1.1554,
+    0.5803
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.6,
+    2.1,
+    2.6
+   ],
+   "res": 5.8,
+   "views": 6,
+   "photos": [
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "the same gap, upper end"
+  },
+  "crest": {
+   "p": [
+    0.0,
+    0.5798,
+    -2.0597
+   ],
+   "side": "C",
+   "group": "front",
+   "sd": [
+    0.0,
+    2.1,
+    3.1
+   ],
+   "res": 4.2,
+   "views": 7,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "168"
+   ],
+   "note": "centre of the emblem on the nose"
+  },
+  "dlo_f": {
+   "p": [
+    0.7428,
+    0.8548,
+    -0.542
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.1,
+    1.7,
+    2.9
+   ],
+   "res": 1.5,
+   "views": 5,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143"
+   ],
+   "note": "front corner of the side windows, behind the mirror"
+  },
+  "door_fb": {
+   "p": [
+    0.8486,
+    0.231,
+    -0.6758
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.0,
+    1.8,
+    2.4
+   ],
+   "res": 2.5,
+   "views": 5,
+   "photos": [
+    "142",
+    "143",
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "door: lower front corner"
+  },
+  "door_fc": {
+   "p": [
+    0.8982,
+    0.6142,
+    -0.7075
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.1,
+    1.8,
+    2.7
+   ],
+   "res": 1.7,
+   "views": 8,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "door front edge where it crosses the side crease"
+  },
+  "door_ft": {
+   "p": [
+    0.7685,
+    0.8501,
+    -0.6194
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.4,
+    1.9,
+    2.8
+   ],
+   "res": 3.0,
+   "views": 6,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "146"
+   ],
+   "note": "door: upper front corner on the belt line"
+  },
+  "door_rt": {
+   "p": [
+    0.7302,
+    0.8947,
+    0.5248
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.9,
+    2.1,
+    3.0
+   ],
+   "res": 2.0,
+   "views": 4,
+   "photos": [
+    "142",
+    "143",
+    "144",
+    "145"
+   ],
+   "note": "door: upper rear corner on the belt line"
+  },
+  "drl_in": {
+   "p": [
+    0.4661,
+    0.3657,
+    -2.1678
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    1.1,
+    2.0,
+    2.8
+   ],
+   "res": 1.9,
+   "views": 6,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141"
+   ],
+   "note": "bumper light slot: inner tip"
+  },
+  "duck_tip": {
+   "p": [
+    0.4256,
+    0.9057,
+    2.1152
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    13.3,
+    2.9,
+    8.8
+   ],
+   "res": 1.8,
+   "views": 3,
+   "photos": [
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "spoiler lip: outer rear corner"
+  },
+  "ep_bf": {
+   "p": [
+    0.8564,
+    1.1303,
+    1.7526
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    1.7,
+    1.9,
+    2.1
+   ],
+   "res": 4.8,
+   "views": 11,
+   "photos": [
+    "069",
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "168"
+   ],
+   "note": "end plate: lower front corner"
+  },
+  "ep_br": {
+   "p": [
+    0.8251,
+    1.2815,
+    2.2257
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    7.0,
+    3.0,
+    3.2
+   ],
+   "res": 5.4,
+   "views": 3,
+   "photos": [
+    "142",
+    "143",
+    "146"
+   ],
+   "note": "end plate: lower rear corner"
+  },
+  "ep_tr": {
+   "p": [
+    0.8241,
+    1.3238,
+    2.2262
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    2.0,
+    2.3,
+    2.4
+   ],
+   "res": 7.1,
+   "views": 11,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "168",
+    "173"
+   ],
+   "note": "end plate: upper rear corner"
+  },
+  "exh": {
+   "p": [
+    0.0596,
+    0.2938,
+    2.276
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    0.9,
+    2.2,
+    2.5
+   ],
+   "res": 4.4,
+   "views": 7,
+   "photos": [
+    "049",
+    "069",
+    "144",
+    "145",
+    "146",
+    "147",
+    "173"
+   ],
+   "note": "centre of an exhaust tip, outer ring"
+  },
+  "fbl_arch": {
+   "p": [
+    0.9206,
+    0.5552,
+    -1.5446
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    2.2,
+    1.9,
+    2.8
+   ],
+   "res": 2.6,
+   "views": 5,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143"
+   ],
+   "note": "bumper seam where it meets the wheel opening"
+  },
+  "fblade_tr": {
+   "p": [
+    0.9395,
+    0.4887,
+    -1.5667
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    2.3,
+    2.0,
+    2.7
+   ],
+   "res": 2.2,
+   "views": 6,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "146"
+   ],
+   "note": "black corner piece: upper corner on the wheel opening"
+  },
+  "fin_f": {
+   "p": [
+    0.4983,
+    1.2548,
+    0.4116
+   ],
+   "side": "S",
+   "group": "roof",
+   "sd": [
+    3.9,
+    2.2,
+    3.5
+   ],
+   "res": 6.3,
+   "views": 4,
+   "photos": [
+    "142",
+    "143",
+    "145",
+    "146"
+   ],
+   "note": "roof fin: front foot"
+  },
+  "fin_rb": {
+   "p": [
+    0.4502,
+    1.1939,
+    0.8704
+   ],
+   "side": "S",
+   "group": "roof",
+   "sd": [
+    3.1,
+    2.0,
+    3.0
+   ],
+   "res": 3.1,
+   "views": 6,
+   "photos": [
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "roof fin: rear lower corner"
+  },
+  "fin_rt": {
+   "p": [
+    0.4502,
+    1.2318,
+    0.8649
+   ],
+   "side": "S",
+   "group": "roof",
+   "sd": [
+    2.9,
+    2.0,
+    2.9
+   ],
+   "res": 2.6,
+   "views": 6,
+   "photos": [
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "roof fin: rear upper corner"
+  },
+  "flap_te_o": {
+   "p": [
+    0.7119,
+    1.2695,
+    2.2176
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    7.5,
+    2.7,
+    3.4
+   ],
+   "res": 23.5,
+   "views": 3,
+   "photos": [
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "flap: trailing edge, outer end before the fillet, flap flat"
+  },
+  "handle_f": {
+   "p": [
+    0.8574,
+    0.6879,
+    0.2509
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.0,
+    1.8,
+    2.7
+   ],
+   "res": 3.5,
+   "views": 9,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147"
+   ],
+   "note": "door handle recess: front end"
+  },
+  "handle_r": {
+   "p": [
+    0.8424,
+    0.719,
+    0.4962
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.5,
+    2.0,
+    3.2
+   ],
+   "res": 5.8,
+   "views": 7,
+   "photos": [
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147"
+   ],
+   "note": "door handle recess: rear end"
+  },
+  "hoodcorner_f": {
+   "p": [
+    0.386,
+    0.5378,
+    -2.0902
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    1.1,
+    1.8,
+    2.6
+   ],
+   "res": 5.4,
+   "views": 9,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143",
+    "168"
+   ],
+   "note": "front lid: front corner, where bumper seam and lid gap meet"
+  },
+  "hub_f": {
+   "p": [
+    0.908,
+    0.3409,
+    -1.2288
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.1,
+    1.2,
+    1.0
+   ],
+   "res": 7.8,
+   "views": 8,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "front wheel: centre of the hub face"
+  },
+  "hub_r": {
+   "p": [
+    0.8731,
+    0.3622,
+    1.2286
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.3,
+    1.3,
+    0.9
+   ],
+   "res": 4.4,
+   "views": 6,
+   "photos": [
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "rear wheel: centre of the hub face"
+  },
+  "intake_bot": {
+   "p": [
+    0.8857,
+    0.5641,
+    0.726
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.2,
+    1.9,
+    2.7
+   ],
+   "res": 4.4,
+   "views": 8,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "side air intake: lowest point"
+  },
+  "intake_top": {
+   "p": [
+    0.8553,
+    0.8225,
+    0.9059
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.4,
+    2.0,
+    2.8
+   ],
+   "res": 3.2,
+   "views": 7,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "146"
+   ],
+   "note": "side air intake: upper tip"
+  },
+  "lamp_step": {
+   "p": [
+    0.4615,
+    0.7464,
+    2.0668
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    2.3,
+    3.6,
+    6.9
+   ],
+   "res": 6.4,
+   "views": 2,
+   "photos": [
+    "069",
+    "173"
+   ],
+   "note": "painted bumper edge at the step beside the light bar lettering"
+  },
+  "lidseam_low": {
+   "p": [
+    0.7112,
+    0.7928,
+    1.8789
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    1.3,
+    1.9,
+    2.1
+   ],
+   "res": 7.7,
+   "views": 9,
+   "photos": [
+    "069",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "168",
+    "173"
+   ],
+   "note": "engine lid seam: lower end at the lamp"
+  },
+  "lidseam_up": {
+   "p": [
+    0.4758,
+    0.9147,
+    1.8227
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    1.2,
+    1.9,
+    2.2
+   ],
+   "res": 5.1,
+   "views": 7,
+   "photos": [
+    "069",
+    "144",
+    "145",
+    "146",
+    "147",
+    "168",
+    "173"
+   ],
+   "note": "engine lid seam: upper end at the black cover"
+  },
+  "louv_f": {
+   "p": [
+    0.9209,
+    0.7159,
+    -1.3678
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    1.8,
+    1.8,
+    2.6
+   ],
+   "res": 3.5,
+   "views": 7,
+   "photos": [
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143",
+    "168"
+   ],
+   "note": "fender louvre: front tip"
+  },
+  "louv_rl": {
+   "p": [
+    0.9231,
+    0.6371,
+    -0.9167
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.4,
+    2.0,
+    2.7
+   ],
+   "res": 5.6,
+   "views": 9,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "168"
+   ],
+   "note": "fender louvre: lower rear tip"
+  },
+  "louv_ru": {
+   "p": [
+    0.7785,
+    0.8273,
+    -1.0116
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.2,
+    2.0,
+    2.8
+   ],
+   "res": 2.9,
+   "views": 8,
+   "photos": [
+    "130",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "168"
+   ],
+   "note": "fender louvre: upper rear corner"
+  },
+  "notch_r": {
+   "p": [
+    0.8756,
+    0.1591,
+    1.6543
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    2.4,
+    2.1,
+    3.2
+   ],
+   "res": 2.5,
+   "views": 6,
+   "photos": [
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "173"
+   ],
+   "note": "black rear bumper: lower front corner behind the wheel"
+  },
+  "pc_bot_f": {
+   "p": [
+    0.7744,
+    0.146,
+    -1.9554
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    1.5,
+    1.8,
+    2.5
+   ],
+   "res": 3.7,
+   "views": 9,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143",
+    "168"
+   ],
+   "note": "painted front corner: lower inner tip"
+  },
+  "pc_bot_r": {
+   "p": [
+    0.9019,
+    0.1568,
+    -1.7866
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    2.0,
+    2.0,
+    2.6
+   ],
+   "res": 4.1,
+   "views": 5,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143"
+   ],
+   "note": "painted front corner: lower outer tip"
+  },
+  "plate_low": {
+   "p": [
+    0.2987,
+    0.4018,
+    2.2594
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    1.5,
+    3.5,
+    4.4
+   ],
+   "res": 4.2,
+   "views": 2,
+   "photos": [
+    "069",
+    "173"
+   ],
+   "note": "number plate recess: lower corner"
+  },
+  "pr_bot_f": {
+   "p": [
+    0.873,
+    0.2888,
+    1.7998
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    3.0,
+    2.1,
+    2.7
+   ],
+   "res": 2.0,
+   "views": 5,
+   "photos": [
+    "142",
+    "143",
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "painted rear corner: lowest point at the blade"
+  },
+  "pr_bot_r": {
+   "p": [
+    0.8055,
+    0.3013,
+    1.9067
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    1.9,
+    2.1,
+    2.6
+   ],
+   "res": 2.5,
+   "views": 7,
+   "photos": [
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "173"
+   ],
+   "note": "painted rear corner: lower rear tip"
+  },
+  "refl_f": {
+   "p": [
+    0.7786,
+    0.4106,
+    1.9529
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    2.0,
+    2.2,
+    2.6
+   ],
+   "res": 6.7,
+   "views": 6,
+   "photos": [
+    "049",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "reflector: outer tip"
+  },
+  "refl_r": {
+   "p": [
+    0.5688,
+    0.4569,
+    2.1923
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    1.5,
+    2.3,
+    2.7
+   ],
+   "res": 5.1,
+   "views": 5,
+   "photos": [
+    "069",
+    "144",
+    "145",
+    "146",
+    "173"
+   ],
+   "note": "reflector: inner tip"
+  },
+  "rwin_uc": {
+   "p": [
+    0.4921,
+    1.1754,
+    0.9032
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    9.8,
+    2.7,
+    11.4
+   ],
+   "res": 5.5,
+   "views": 3,
+   "photos": [
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "rear glass: upper corner"
+  },
+  "seam_arch": {
+   "p": [
+    0.9473,
+    0.7308,
+    1.3251
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    2.6,
+    2.0,
+    2.6
+   ],
+   "res": 2.6,
+   "views": 6,
+   "photos": [
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "rear bumper seam where it meets the rear arch"
+  },
+  "sensor_i": {
+   "p": [
+    0.3207,
+    0.5254,
+    2.2529
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    1.4,
+    3.0,
+    4.2
+   ],
+   "res": 0.8,
+   "views": 2,
+   "photos": [
+    "069",
+    "173"
+   ],
+   "note": "rear bumper: inner parking sensor"
+  },
+  "sensor_o": {
+   "p": [
+    0.6123,
+    0.5117,
+    2.1558
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    2.0,
+    3.0,
+    4.3
+   ],
+   "res": 2.0,
+   "views": 2,
+   "photos": [
+    "069",
+    "173"
+   ],
+   "note": "rear bumper: outer parking sensor"
+  },
+  "sill_r": {
+   "p": [
+    0.9232,
+    0.1865,
+    0.8318
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.4,
+    2.0,
+    2.7
+   ],
+   "res": 2.2,
+   "views": 7,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "146"
+   ],
+   "note": "lower rear end of the painted sill at the rear wheel"
+  },
+  "smk_fl": {
+   "p": [
+    0.8481,
+    0.3871,
+    -1.8908
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    2.0,
+    2.1,
+    2.8
+   ],
+   "res": 1.9,
+   "views": 6,
+   "photos": [
+    "130",
+    "138",
+    "140",
+    "141",
+    "142",
+    "143"
+   ],
+   "note": "side marker lamp: lower front corner"
+  },
+  "smk_ru": {
+   "p": [
+    0.8953,
+    0.4265,
+    -1.729
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    2.1,
+    2.0,
+    2.7
+   ],
+   "res": 0.9,
+   "views": 6,
+   "photos": [
+    "130",
+    "138",
+    "140",
+    "141",
+    "142",
+    "143"
+   ],
+   "note": "side marker lamp: upper rear corner"
+  },
+  "split_end": {
+   "p": [
+    0.9366,
+    0.1045,
+    -1.5963
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    2.4,
+    2.0,
+    2.7
+   ],
+   "res": 1.9,
+   "views": 5,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143"
+   ],
+   "note": "black corner piece: lower rear corner ahead of the wheel"
+  },
+  "strake1_low": {
+   "p": [
+    0.4462,
+    0.1867,
+    2.1618
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    2.9,
+    6.3,
+    7.3
+   ],
+   "res": 6.6,
+   "views": 2,
+   "photos": [
+    "069",
+    "173"
+   ],
+   "note": "outer diffuser fin: lower rear corner"
+  },
+  "strake2_low": {
+   "p": [
+    0.2943,
+    0.1851,
+    2.1783
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    2.4,
+    5.9,
+    7.0
+   ],
+   "res": 5.8,
+   "views": 2,
+   "photos": [
+    "069",
+    "173"
+   ],
+   "note": "middle diffuser fin: lower rear corner"
+  },
+  "strake3_low": {
+   "p": [
+    0.1464,
+    0.1799,
+    2.1858
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    2.2,
+    6.8,
+    7.6
+   ],
+   "res": 7.0,
+   "views": 2,
+   "photos": [
+    "069",
+    "173"
+   ],
+   "note": "inner diffuser fin: lower rear corner"
+  },
+  "tl_f": {
+   "p": [
+    0.8242,
+    0.7734,
+    1.6416
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    1.7,
+    1.8,
+    2.2
+   ],
+   "res": 1.9,
+   "views": 7,
+   "photos": [
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147"
+   ],
+   "note": "tail lamp: front tip"
+  },
+  "tl_in": {
+   "p": [
+    0.4606,
+    0.7381,
+    2.1496
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    9.3,
+    3.0,
+    8.2
+   ],
+   "res": 5.3,
+   "views": 3,
+   "photos": [
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "tail lamp: inner end of the red lens"
+  },
+  "tow_f": {
+   "p": [
+    0.3331,
+    0.4247,
+    -2.2345
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    1.5,
+    3.8,
+    4.4
+   ],
+   "res": 0.6,
+   "views": 2,
+   "photos": [
+    "070",
+    "130"
+   ],
+   "note": "centre of the round tow eye cover, front bumper"
+  },
+  "tow_r": {
+   "p": [
+    0.3934,
+    0.4916,
+    2.2475
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    2.1,
+    3.7,
+    5.2
+   ],
+   "res": 0.1,
+   "views": 2,
+   "photos": [
+    "069",
+    "173"
+   ],
+   "note": "centre of the round tow eye cover, rear bumper"
+  },
+  "up_apex": {
+   "p": [
+    0.31,
+    1.0853,
+    1.796
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    2.6,
+    2.2,
+    2.3
+   ],
+   "res": 4.1,
+   "views": 5,
+   "photos": [
+    "142",
+    "143",
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "swan neck: top of the opening between the legs"
+  },
+  "up_ff": {
+   "p": [
+    0.3179,
+    0.9947,
+    1.6512
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    2.8,
+    2.2,
+    2.6
+   ],
+   "res": 2.8,
+   "views": 4,
+   "photos": [
+    "143",
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "swan neck: front leg, front foot on the engine cover"
+  },
+  "up_fr": {
+   "p": [
+    0.304,
+    0.9737,
+    1.7526
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    2.6,
+    2.2,
+    2.5
+   ],
+   "res": 5.4,
+   "views": 5,
+   "photos": [
+    "142",
+    "143",
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "swan neck: front leg, rear foot"
+  },
+  "up_rr": {
+   "p": [
+    0.3059,
+    0.895,
+    1.8681
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    2.4,
+    2.3,
+    2.5
+   ],
+   "res": 2.4,
+   "views": 3,
+   "photos": [
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "swan neck: rear leg, rear foot at the spoiler lip"
+  },
+  "vent_fi": {
+   "p": [
+    0.087,
+    0.6631,
+    -1.8981
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    1.7,
+    3.7,
+    7.0
+   ],
+   "res": 2.7,
+   "views": 2,
+   "photos": [
+    "070",
+    "168"
+   ],
+   "note": "hood outlet: inner front corner"
+  },
+  "vent_ri": {
+   "p": [
+    0.1174,
+    0.8094,
+    -1.4125
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    2.1,
+    3.1,
+    6.9
+   ],
+   "res": 2.3,
+   "views": 2,
+   "photos": [
+    "070",
+    "168"
+   ],
+   "note": "hood outlet: inner rear corner"
+  },
+  "wing_te_o": {
+   "p": [
+    0.8299,
+    1.2153,
+    2.1183
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    11.2,
+    2.5,
+    6.4
+   ],
+   "res": 3.2,
+   "views": 3,
+   "photos": [
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "main plane: trailing edge at the end plate"
+  },
+  "ws_low": {
+   "p": [
+    0.7211,
+    0.8488,
+    -0.6301
+   ],
+   "side": "S",
+   "group": "glass",
+   "sd": [
+    1.8,
+    1.9,
+    3.9
+   ],
+   "res": 7.3,
+   "views": 7,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "168"
+   ],
+   "note": "windscreen: lower corner of the glass at the side"
+  },
+  "ws_top": {
+   "p": [
+    0.5308,
+    1.1852,
+    -0.1451
+   ],
+   "side": "S",
+   "group": "glass",
+   "sd": [
+    1.5,
+    1.7,
+    3.1
+   ],
+   "res": 4.6,
+   "views": 9,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143",
+    "168"
+   ],
+   "note": "windscreen: upper corner of the glass"
+  },
+  "lamp_top": {
+   "p": [
+    0.7075,
+    0.7979,
+    -1.5558
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    11.9,
+    1.6,
+    4.1
+   ],
+   "res": 1.2,
+   "views": 7,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "168"
+   ],
+   "note": "headlamp: highest point",
+   "from": "head:+y"
+  },
+  "lamp_bot": {
+   "p": [
+    0.6967,
+    0.5566,
+    -1.8667
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    12.1,
+    1.6,
+    6.5
+   ],
+   "res": 1.1,
+   "views": 7,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "168"
+   ],
+   "note": "headlamp: lowest point",
+   "from": "head:-y"
+  },
+  "lamp_in": {
+   "p": [
+    0.5706,
+    0.6663,
+    -1.7834
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    1.0,
+    10.6,
+    12.4
+   ],
+   "res": 1.1,
+   "views": 7,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "168"
+   ],
+   "note": "headlamp: innermost point",
+   "from": "head:-x"
+  },
+  "lamp_out": {
+   "p": [
+    0.8251,
+    0.6795,
+    -1.64
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    1.3,
+    10.4,
+    12.3
+   ],
+   "res": 1.2,
+   "views": 7,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "168"
+   ],
+   "note": "headlamp: outermost point",
+   "from": "head:+x"
+  },
+  "lamp_front": {
+   "p": [
+    0.6468,
+    0.5641,
+    -1.8797
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    11.0,
+    3.9,
+    2.4
+   ],
+   "res": 1.1,
+   "views": 7,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "168"
+   ],
+   "note": "headlamp: foremost point",
+   "from": "head:-z"
+  },
+  "lamp_rear": {
+   "p": [
+    0.7383,
+    0.7938,
+    -1.5518
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    11.7,
+    3.6,
+    2.5
+   ],
+   "res": 1.2,
+   "views": 7,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "168"
+   ],
+   "note": "headlamp: rearmost point",
+   "from": "head:+z"
+  },
+  "drl_out": {
+   "p": [
+    0.7078,
+    0.4044,
+    -2.0354
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    3.0,
+    2.0,
+    2.9
+   ],
+   "res": 0.8,
+   "views": 6,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141"
+   ],
+   "note": "bumper light slot: outer end",
+   "from": "drl:start"
+  },
+  "hood_front_c": {
+   "p": [
+    -0.0,
+    0.5302,
+    -2.1562
+   ],
+   "side": "C",
+   "group": "front",
+   "sd": [
+    0.1,
+    1.8,
+    2.8
+   ],
+   "res": 0.8,
+   "views": 7,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "168"
+   ],
+   "note": "front lid: front edge on the centre line",
+   "from": "hood_front:start"
+  },
+  "hood_front_o": {
+   "p": [
+    0.3632,
+    0.5318,
+    -2.1139
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    3.0,
+    1.8,
+    2.9
+   ],
+   "res": 0.9,
+   "views": 7,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "168"
+   ],
+   "note": "front lid: front edge at the start of the corner rounding",
+   "from": "hood_front:end"
+  },
+  "hood_side_f": {
+   "p": [
+    0.3958,
+    0.5498,
+    -2.0637
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    1.4,
+    2.2,
+    2.8
+   ],
+   "res": 0.6,
+   "views": 7,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "168"
+   ],
+   "note": "front lid: side gap at the start of the front corner rounding",
+   "from": "hood_side:start"
+  },
+  "hoodcorner_r": {
+   "p": [
+    0.6889,
+    0.851,
+    -0.8804
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    1.9,
+    1.9,
+    3.0
+   ],
+   "res": 0.8,
+   "views": 7,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "168"
+   ],
+   "note": "front lid: rear corner at the windscreen",
+   "from": "hood_side:end"
+  },
+  "cowl_c": {
+   "p": [
+    -0.0,
+    0.8836,
+    -1.0287
+   ],
+   "side": "C",
+   "group": "front",
+   "sd": [
+    0.1,
+    1.4,
+    3.8
+   ],
+   "res": 0.6,
+   "views": 6,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "168"
+   ],
+   "note": "front lid: rear edge on the centre line",
+   "from": "cowl:start"
+  },
+  "cowl_o": {
+   "p": [
+    0.5666,
+    0.8669,
+    -0.8621
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    3.2,
+    1.6,
+    3.3
+   ],
+   "res": 0.7,
+   "views": 6,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "168"
+   ],
+   "note": "front lid: rear edge, outer end",
+   "from": "cowl:end"
+  },
+  "stripe_in_r": {
+   "p": [
+    0.5807,
+    0.8665,
+    -0.8473
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    2.0,
+    2.0,
+    3.0
+   ],
+   "res": 1.0,
+   "views": 6,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "168"
+   ],
+   "note": "side band of the lid: inner edge, rear end",
+   "from": "stripe_in:start"
+  },
+  "stripe_in_f": {
+   "p": [
+    0.381,
+    0.6852,
+    -1.789
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    1.4,
+    2.2,
+    2.8
+   ],
+   "res": 0.8,
+   "views": 6,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "168"
+   ],
+   "note": "side band of the lid: inner edge, front end",
+   "from": "stripe_in:end"
+  },
+  "ctr_stripe_r": {
+   "p": [
+    0.1387,
+    0.8814,
+    -1.0299
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    1.2,
+    1.7,
+    3.0
+   ],
+   "res": 1.1,
+   "views": 6,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "168"
+   ],
+   "note": "centre band of the lid, rear end",
+   "from": "ctr_stripe:start"
+  },
+  "ctr_stripe_f": {
+   "p": [
+    0.0864,
+    0.6765,
+    -1.8559
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    0.8,
+    2.2,
+    2.9
+   ],
+   "res": 1.0,
+   "views": 6,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "168"
+   ],
+   "note": "centre band of the lid, front end",
+   "from": "ctr_stripe:end"
+  },
+  "vent_rear_i": {
+   "p": [
+    0.2209,
+    0.7362,
+    -1.527
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    3.0,
+    1.7,
+    3.8
+   ],
+   "res": 0.6,
+   "views": 6,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "168"
+   ],
+   "note": "hood outlet: painted edge above the mesh, inner end",
+   "from": "vent_rear:start"
+  },
+  "vent_rear_o": {
+   "p": [
+    0.3926,
+    0.7307,
+    -1.5192
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    2.2,
+    3.1,
+    2.9
+   ],
+   "res": 0.6,
+   "views": 6,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "168"
+   ],
+   "note": "hood outlet: painted edge above the mesh, outer end",
+   "from": "vent_rear:end"
+  },
+  "vent_front_i": {
+   "p": [
+    0.0925,
+    0.6584,
+    -1.8951
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    3.0,
+    1.9,
+    4.7
+   ],
+   "res": 1.1,
+   "views": 6,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "168"
+   ],
+   "note": "hood outlet: front edge, inner end",
+   "from": "vent_front:start"
+  },
+  "vent_front_o": {
+   "p": [
+    0.3487,
+    0.6557,
+    -1.8688
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    3.1,
+    2.0,
+    4.4
+   ],
+   "res": 1.2,
+   "views": 6,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "168"
+   ],
+   "note": "hood outlet: outermost point",
+   "from": "vent_front:+x"
+  },
+  "seam_front_mid": {
+   "p": [
+    0.743,
+    0.5363,
+    -1.9022
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    11.8,
+    1.6,
+    10.2
+   ],
+   "res": 0.8,
+   "views": 9,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143",
+    "168"
+   ],
+   "note": "bumper seam below the headlamp",
+   "from": "seam_front:mid"
+  },
+  "pillar_in_top": {
+   "p": [
+    0.7097,
+    0.3921,
+    -2.0332
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    2.2,
+    2.6,
+    2.9
+   ],
+   "res": 1.5,
+   "views": 8,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143"
+   ],
+   "note": "painted front corner: upper end of the inner edge",
+   "from": "pillar_in:end"
+  },
+  "pillar_out_top": {
+   "p": [
+    0.9192,
+    0.4826,
+    -1.5863
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    4.7,
+    2.1,
+    3.0
+   ],
+   "res": 1.7,
+   "views": 7,
+   "photos": [
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143",
+    "168"
+   ],
+   "note": "painted front corner: edge above the black piece, rear end",
+   "from": "pillar_out:end"
+  },
+  "pillar_out_mid": {
+   "p": [
+    0.9219,
+    0.3657,
+    -1.7304
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    1.5,
+    12.7,
+    4.1
+   ],
+   "res": 1.7,
+   "views": 7,
+   "photos": [
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143",
+    "168"
+   ],
+   "note": "painted front corner: outer edge, half height",
+   "from": "pillar_out:mid"
+  },
+  "band_low_c": {
+   "p": [
+    0.0,
+    0.3368,
+    -2.2332
+   ],
+   "side": "C",
+   "group": "front",
+   "sd": [
+    0.1,
+    2.4,
+    10.8
+   ],
+   "res": 0.8,
+   "views": 5,
+   "photos": [
+    "070",
+    "138",
+    "139",
+    "140",
+    "141"
+   ],
+   "note": "painted nose: lower edge on the centre line",
+   "from": "band_low:start"
+  },
+  "band_low_o": {
+   "p": [
+    0.5808,
+    0.3477,
+    -2.0385
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    3.0,
+    1.9,
+    3.0
+   ],
+   "res": 0.7,
+   "views": 5,
+   "photos": [
+    "070",
+    "138",
+    "139",
+    "140",
+    "141"
+   ],
+   "note": "painted nose: lower edge, outer end",
+   "from": "band_low:end"
+  },
+  "mesh_top_c": {
+   "p": [
+    -0.0,
+    0.3198,
+    -2.2554
+   ],
+   "side": "C",
+   "group": "front",
+   "sd": [
+    0.1,
+    1.8,
+    3.4
+   ],
+   "res": 0.7,
+   "views": 4,
+   "photos": [
+    "070",
+    "138",
+    "139",
+    "140"
+   ],
+   "note": "grille opening: upper edge on the centre line",
+   "from": "mesh:start"
+  },
+  "mesh_low_c": {
+   "p": [
+    0.0,
+    0.1436,
+    -2.2576
+   ],
+   "side": "C",
+   "group": "front",
+   "sd": [
+    0.1,
+    1.9,
+    3.3
+   ],
+   "res": 0.7,
+   "views": 4,
+   "photos": [
+    "070",
+    "138",
+    "139",
+    "140"
+   ],
+   "note": "grille opening: lower edge on the centre line",
+   "from": "mesh:end"
+  },
+  "mesh_out": {
+   "p": [
+    0.5094,
+    0.1919,
+    -2.153
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    2.3,
+    14.8,
+    4.2
+   ],
+   "res": 0.7,
+   "views": 4,
+   "photos": [
+    "070",
+    "138",
+    "139",
+    "140"
+   ],
+   "note": "grille opening: outermost point",
+   "from": "mesh:+x"
+  },
+  "split_top_c": {
+   "p": [
+    0.0,
+    0.1274,
+    -2.2582
+   ],
+   "side": "C",
+   "group": "front",
+   "sd": [
+    0.1,
+    1.9,
+    2.9
+   ],
+   "res": 1.3,
+   "views": 5,
+   "photos": [
+    "070",
+    "138",
+    "139",
+    "140",
+    "143"
+   ],
+   "note": "joint of bumper and splitter on the centre line",
+   "from": "split_top:start"
+  },
+  "split_top_o": {
+   "p": [
+    0.7649,
+    0.1446,
+    -1.955
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    3.0,
+    2.2,
+    3.0
+   ],
+   "res": 1.5,
+   "views": 5,
+   "photos": [
+    "070",
+    "138",
+    "139",
+    "140",
+    "143"
+   ],
+   "note": "joint of bumper and splitter, outer end",
+   "from": "split_top:end"
+  },
+  "splitter_c": {
+   "p": [
+    -0.0,
+    0.1074,
+    -2.2712
+   ],
+   "side": "C",
+   "group": "front",
+   "sd": [
+    0.1,
+    3.3,
+    4.3
+   ],
+   "res": 2.5,
+   "views": 3,
+   "photos": [
+    "070",
+    "130",
+    "168"
+   ],
+   "note": "splitter: foremost point on the centre line",
+   "from": "splitter:start"
+  },
+  "splitter_o": {
+   "p": [
+    0.9434,
+    0.1062,
+    -1.7481
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    4.7,
+    4.0,
+    3.5
+   ],
+   "res": 3.1,
+   "views": 3,
+   "photos": [
+    "070",
+    "130",
+    "168"
+   ],
+   "note": "splitter: outermost point",
+   "from": "splitter:+x"
+  },
+  "split_edge_c": {
+   "p": [
+    -0.0,
+    0.1119,
+    -2.2706
+   ],
+   "side": "C",
+   "group": "front",
+   "sd": [
+    0.1,
+    11.5,
+    2.0
+   ],
+   "res": 1.8,
+   "views": 4,
+   "photos": [
+    "138",
+    "140",
+    "142",
+    "143"
+   ],
+   "note": "splitter: upper edge of the front face, centre",
+   "from": "split_edge:start"
+  },
+  "split_edge_o": {
+   "p": [
+    0.9023,
+    0.1401,
+    -1.866
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    2.9,
+    2.7,
+    3.0
+   ],
+   "res": 1.9,
+   "views": 4,
+   "photos": [
+    "138",
+    "140",
+    "142",
+    "143"
+   ],
+   "note": "splitter: upper edge of the front face, outer end",
+   "from": "split_edge:end"
+  },
+  "split_low_c": {
+   "p": [
+    -0.0,
+    0.1065,
+    -2.2658
+   ],
+   "side": "C",
+   "group": "front",
+   "sd": [
+    0.1,
+    2.3,
+    3.5
+   ],
+   "res": 2.3,
+   "views": 6,
+   "photos": [
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143"
+   ],
+   "note": "splitter: lower edge of the front face, centre",
+   "from": "split_low:start"
+  },
+  "corner_low_f": {
+   "p": [
+    0.9051,
+    0.1122,
+    -1.8349
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    8.8,
+    3.6,
+    9.0
+   ],
+   "res": 1.3,
+   "views": 5,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143"
+   ],
+   "note": "black corner piece: where its lower edge leaves the splitter",
+   "from": "corner_low:start"
+  },
+  "corner_rear_mid": {
+   "p": [
+    0.9379,
+    0.2995,
+    -1.6094
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.0,
+    18.5,
+    2.5
+   ],
+   "res": 1.6,
+   "views": 5,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143"
+   ],
+   "note": "black corner piece: rear edge, half height",
+   "from": "corner_rear:mid"
+  },
+  "slot_f_top": {
+   "p": [
+    0.9132,
+    0.4457,
+    -1.6345
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    12.0,
+    3.8,
+    6.2
+   ],
+   "res": 1.8,
+   "views": 3,
+   "photos": [
+    "138",
+    "140",
+    "143"
+   ],
+   "note": "air slot ahead of the front wheel: front edge, upper end",
+   "from": "blade_nose:start"
+  },
+  "slot_f_low": {
+   "p": [
+    0.9308,
+    0.1813,
+    -1.6529
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    3.7,
+    3.1,
+    5.1
+   ],
+   "res": 1.8,
+   "views": 3,
+   "photos": [
+    "138",
+    "140",
+    "143"
+   ],
+   "note": "air slot ahead of the front wheel: front edge, lower end",
+   "from": "blade_nose:end"
+  },
+  "marker_top": {
+   "p": [
+    0.893,
+    0.4261,
+    -1.736
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    3.7,
+    2.3,
+    10.0
+   ],
+   "res": 0.7,
+   "views": 6,
+   "photos": [
+    "130",
+    "138",
+    "140",
+    "141",
+    "142",
+    "143"
+   ],
+   "note": "side marker lamp: highest point",
+   "from": "marker:+y"
+  },
+  "marker_low": {
+   "p": [
+    0.8517,
+    0.387,
+    -1.8844
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    4.9,
+    2.3,
+    9.5
+   ],
+   "res": 0.7,
+   "views": 6,
+   "photos": [
+    "130",
+    "138",
+    "140",
+    "141",
+    "142",
+    "143"
+   ],
+   "note": "side marker lamp: lowest point",
+   "from": "marker:-y"
+  },
+  "marker_f": {
+   "p": [
+    0.8484,
+    0.389,
+    -1.8893
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    2.5,
+    5.5,
+    3.6
+   ],
+   "res": 0.7,
+   "views": 6,
+   "photos": [
+    "130",
+    "138",
+    "140",
+    "141",
+    "142",
+    "143"
+   ],
+   "note": "side marker lamp: foremost point",
+   "from": "marker:-z"
+  },
+  "marker_r": {
+   "p": [
+    0.895,
+    0.4241,
+    -1.7319
+   ],
+   "side": "S",
+   "group": "front",
+   "sd": [
+    2.8,
+    5.5,
+    4.6
+   ],
+   "res": 0.7,
+   "views": 6,
+   "photos": [
+    "130",
+    "138",
+    "140",
+    "141",
+    "142",
+    "143"
+   ],
+   "note": "side marker lamp: rearmost point",
+   "from": "marker:+z"
+  },
+  "arch_f_top": {
+   "p": [
+    0.942,
+    0.6874,
+    -1.2223
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    3.8,
+    1.5,
+    16.5
+   ],
+   "res": 0.8,
+   "views": 6,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "146"
+   ],
+   "note": "front arch: highest point of the opening",
+   "from": "arch_f:+y"
+  },
+  "arch_f_out": {
+   "p": [
+    0.9432,
+    0.6473,
+    -1.0491
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.0,
+    5.5,
+    10.7
+   ],
+   "res": 0.8,
+   "views": 6,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "146"
+   ],
+   "note": "front arch: outermost point of the lip",
+   "from": "arch_f:+x"
+  },
+  "arch_lip_f_top": {
+   "p": [
+    0.9275,
+    0.7357,
+    -1.2157
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    3.6,
+    1.5,
+    16.3
+   ],
+   "res": 1.0,
+   "views": 5,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143"
+   ],
+   "note": "front arch: highest point of the crease above the lip",
+   "from": "arch_lip_f:+y"
+  },
+  "arch_r_top": {
+   "p": [
+    0.9479,
+    0.7404,
+    1.229
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    1.9,
+    1.5,
+    16.0
+   ],
+   "res": 0.7,
+   "views": 9,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147"
+   ],
+   "note": "rear arch: highest point of the opening",
+   "from": "arch_r:+y"
+  },
+  "arch_r_out": {
+   "p": [
+    0.9486,
+    0.7286,
+    1.1305
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    1.9,
+    4.1,
+    15.7
+   ],
+   "res": 0.7,
+   "views": 9,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147"
+   ],
+   "note": "rear arch: outermost point of the lip",
+   "from": "arch_r:+x"
+  },
+  "arch_r_low": {
+   "p": [
+    0.9278,
+    0.1978,
+    0.8333
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    1.7,
+    3.0,
+    2.3
+   ],
+   "res": 0.7,
+   "views": 9,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147"
+   ],
+   "note": "rear arch: lower front end at the sill",
+   "from": "arch_r:start"
+  },
+  "arch_lip_r_top": {
+   "p": [
+    0.9469,
+    0.7844,
+    1.2296
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    4.2,
+    1.6,
+    16.7
+   ],
+   "res": 0.8,
+   "views": 5,
+   "photos": [
+    "141",
+    "142",
+    "143",
+    "144",
+    "146"
+   ],
+   "note": "rear arch: highest point of the crease above the lip",
+   "from": "arch_lip_r:+y"
+  },
+  "arch_lip_r_f": {
+   "p": [
+    0.9463,
+    0.565,
+    0.8459
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    4.3,
+    3.1,
+    3.3
+   ],
+   "res": 0.8,
+   "views": 5,
+   "photos": [
+    "141",
+    "142",
+    "143",
+    "144",
+    "146"
+   ],
+   "note": "rear arch: crease above the lip, front end",
+   "from": "arch_lip_r:start"
+  },
+  "louv_top": {
+   "p": [
+    0.7812,
+    0.8375,
+    -1.0499
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    9.0,
+    3.3,
+    12.9
+   ],
+   "res": 0.8,
+   "views": 9,
+   "photos": [
+    "130",
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "145",
+    "146",
+    "168"
+   ],
+   "note": "fender louvre: highest point",
+   "from": "louvre:+y"
+  },
+  "crease_side_r": {
+   "p": [
+    0.9106,
+    0.6572,
+    -0.0569
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    24.1,
+    18.7,
+    7.6
+   ],
+   "res": 0.5,
+   "views": 7,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "145",
+    "146"
+   ],
+   "note": "side crease: where it fades out in the door",
+   "from": "crease_side:end"
+  },
+  "dlo_top": {
+   "p": [
+    0.5725,
+    1.2041,
+    0.2444
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.3,
+    1.3,
+    21.2
+   ],
+   "res": 1.2,
+   "views": 9,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "168"
+   ],
+   "note": "side windows: highest point",
+   "from": "dlo:+y"
+  },
+  "dlo_r": {
+   "p": [
+    0.6233,
+    0.9765,
+    1.2016
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    4.2,
+    6.3,
+    2.2
+   ],
+   "res": 1.3,
+   "views": 9,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "168"
+   ],
+   "note": "side windows: rear tip",
+   "from": "dlo:+z"
+  },
+  "sill_f": {
+   "p": [
+    0.8341,
+    0.1507,
+    -0.6738
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    10.8,
+    3.1,
+    3.0
+   ],
+   "res": 0.7,
+   "views": 7,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "146"
+   ],
+   "note": "painted sill: lower edge, front end",
+   "from": "sill_paint:start"
+  },
+  "sill_mid": {
+   "p": [
+    0.8333,
+    0.1681,
+    0.0862
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    5.0,
+    1.8,
+    20.9
+   ],
+   "res": 0.7,
+   "views": 7,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "146"
+   ],
+   "note": "painted sill: lower edge, middle",
+   "from": "sill_paint:mid"
+  },
+  "intake_f": {
+   "p": [
+    0.8769,
+    0.5734,
+    0.709
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    4.4,
+    12.8,
+    2.7
+   ],
+   "res": 1.1,
+   "views": 9,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "168"
+   ],
+   "note": "side air intake: foremost point",
+   "from": "intake:-z"
+  },
+  "intake_r": {
+   "p": [
+    0.8799,
+    0.8041,
+    0.9427
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    9.8,
+    12.9,
+    2.4
+   ],
+   "res": 1.1,
+   "views": 9,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "168"
+   ],
+   "note": "side air intake: rearmost point",
+   "from": "intake:+z"
+  },
+  "blade_f_top": {
+   "p": [
+    0.9269,
+    0.5161,
+    -0.7682
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    3.2,
+    3.3,
+    3.2
+   ],
+   "res": 1.6,
+   "views": 7,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "145",
+    "146"
+   ],
+   "note": "blade behind the front wheel: upper front corner",
+   "from": "blade_f:start"
+  },
+  "blade_f_low": {
+   "p": [
+    0.9102,
+    0.1151,
+    -0.6557
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.5,
+    3.0,
+    3.4
+   ],
+   "res": 1.6,
+   "views": 7,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "145",
+    "146"
+   ],
+   "note": "blade behind the front wheel: lower rear corner",
+   "from": "blade_f:end"
+  },
+  "blade_f_front_low": {
+   "p": [
+    0.9222,
+    0.1243,
+    -0.8453
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    2.9,
+    3.0,
+    3.1
+   ],
+   "res": 0.8,
+   "views": 6,
+   "photos": [
+    "138",
+    "140",
+    "141",
+    "142",
+    "143",
+    "146"
+   ],
+   "note": "blade behind the front wheel: lower front corner",
+   "from": "blade_f_front:end"
+  },
+  "blade_r_top": {
+   "p": [
+    0.9097,
+    0.5638,
+    1.6914
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    2.4,
+    2.9,
+    2.8
+   ],
+   "res": 0.7,
+   "views": 8,
+   "photos": [
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "173"
+   ],
+   "note": "blade behind the rear wheel: upper front corner",
+   "from": "blade_r:start"
+  },
+  "blade_r_low": {
+   "p": [
+    0.869,
+    0.2634,
+    1.8082
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    1.9,
+    3.0,
+    3.1
+   ],
+   "res": 0.7,
+   "views": 8,
+   "photos": [
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "173"
+   ],
+   "note": "blade behind the rear wheel: lower rear corner",
+   "from": "blade_r:end"
+  },
+  "blade_r_front_top": {
+   "p": [
+    0.924,
+    0.5478,
+    1.5485
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    8.5,
+    7.2,
+    7.9
+   ],
+   "res": 1.5,
+   "views": 5,
+   "photos": [
+    "142",
+    "143",
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "blade behind the rear wheel: front edge, upper end",
+   "from": "blade_r_front:start"
+  },
+  "blade_r_front_low": {
+   "p": [
+    0.9202,
+    0.2022,
+    1.6361
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    5.7,
+    3.1,
+    6.2
+   ],
+   "res": 1.6,
+   "views": 5,
+   "photos": [
+    "142",
+    "143",
+    "144",
+    "145",
+    "146"
+   ],
+   "note": "blade behind the rear wheel: front edge, lower end",
+   "from": "blade_r_front:end"
+  },
+  "crease_r_mid": {
+   "p": [
+    0.6679,
+    0.67,
+    2.1407
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    12.7,
+    2.0,
+    11.3
+   ],
+   "res": 1.9,
+   "views": 10,
+   "photos": [
+    "049",
+    "069",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "173"
+   ],
+   "note": "rear crease at the rear corner",
+   "from": "crease_r:.5"
+  },
+  "crease_r_c": {
+   "p": [
+    -0.0,
+    0.6745,
+    2.276
+   ],
+   "side": "C",
+   "group": "rear",
+   "sd": [
+    0.1,
+    2.1,
+    3.8
+   ],
+   "res": 1.6,
+   "views": 10,
+   "photos": [
+    "049",
+    "069",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "173"
+   ],
+   "note": "rear crease on the centre line",
+   "from": "crease_r:start"
+  },
+  "refl_top": {
+   "p": [
+    0.5882,
+    0.4635,
+    2.1767
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    7.4,
+    2.1,
+    4.3
+   ],
+   "res": 1.2,
+   "views": 8,
+   "photos": [
+    "049",
+    "069",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "173"
+   ],
+   "note": "reflector: highest point",
+   "from": "reflector:+y"
+  },
+  "refl_low": {
+   "p": [
+    0.7753,
+    0.4122,
+    1.9565
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    3.1,
+    2.5,
+    7.2
+   ],
+   "res": 1.3,
+   "views": 8,
+   "photos": [
+    "049",
+    "069",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "173"
+   ],
+   "note": "reflector: lowest point",
+   "from": "reflector:-y"
+  },
+  "lamp_low_c": {
+   "p": [
+    -0.0,
+    0.7436,
+    2.1475
+   ],
+   "side": "C",
+   "group": "rear",
+   "sd": [
+    0.1,
+    2.5,
+    9.6
+   ],
+   "res": 0.9,
+   "views": 9,
+   "photos": [
+    "049",
+    "069",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "173"
+   ],
+   "note": "painted bumper edge below the light bar, centre",
+   "from": "lamp_low:start"
+  },
+  "tl_low": {
+   "p": [
+    0.7813,
+    0.708,
+    1.818
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    5.3,
+    1.7,
+    13.4
+   ],
+   "res": 1.1,
+   "views": 9,
+   "photos": [
+    "049",
+    "069",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "173"
+   ],
+   "note": "painted bumper edge: lowest point below the lamp",
+   "from": "lamp_low:-y"
+  },
+  "lamp_up_c": {
+   "p": [
+    0.0,
+    0.8103,
+    2.1573
+   ],
+   "side": "C",
+   "group": "rear",
+   "sd": [
+    0.1,
+    1.9,
+    2.3
+   ],
+   "res": 0.7,
+   "views": 9,
+   "photos": [
+    "049",
+    "069",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "173"
+   ],
+   "note": "painted lid edge above the light bar, centre",
+   "from": "lamp_up:start"
+  },
+  "rwin_side_top": {
+   "p": [
+    0.5162,
+    1.1254,
+    1.0917
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    3.4,
+    2.0,
+    2.9
+   ],
+   "res": 1.1,
+   "views": 7,
+   "photos": [
+    "069",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "168"
+   ],
+   "note": "rear glass: side edge, upper end",
+   "from": "rwin_side:start"
+  },
+  "rwin_side_low": {
+   "p": [
+    0.4723,
+    0.9061,
+    1.8498
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    1.6,
+    2.2,
+    2.9
+   ],
+   "res": 0.9,
+   "views": 7,
+   "photos": [
+    "069",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "168"
+   ],
+   "note": "rear glass: side edge, lower end",
+   "from": "rwin_side:end"
+  },
+  "rglass_low_c": {
+   "p": [
+    0.0,
+    1.0145,
+    1.6336
+   ],
+   "side": "C",
+   "group": "rear",
+   "sd": [
+    0.1,
+    3.0,
+    4.5
+   ],
+   "res": 1.5,
+   "views": 2,
+   "photos": [
+    "147",
+    "168"
+   ],
+   "note": "rear glass: lower edge, centre",
+   "from": "rglass_low:start"
+  },
+  "rglass_low_o": {
+   "p": [
+    0.4773,
+    0.9853,
+    1.5925
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    3.7,
+    4.4,
+    8.4
+   ],
+   "res": 1.5,
+   "views": 2,
+   "photos": [
+    "147",
+    "168"
+   ],
+   "note": "rear glass: lower edge, outer end",
+   "from": "rglass_low:end"
+  },
+  "roof_rear_c": {
+   "p": [
+    -0.0,
+    1.2213,
+    0.8898
+   ],
+   "side": "C",
+   "group": "roof",
+   "sd": [
+    0.1,
+    2.9,
+    5.3
+   ],
+   "res": 0.6,
+   "views": 3,
+   "photos": [
+    "145",
+    "146",
+    "168"
+   ],
+   "note": "rear edge of the roof panel, centre",
+   "from": "roof_rear:start"
+  },
+  "roof_rear_o": {
+   "p": [
+    0.4701,
+    1.189,
+    0.8851
+   ],
+   "side": "S",
+   "group": "roof",
+   "sd": [
+    3.0,
+    4.1,
+    10.4
+   ],
+   "res": 0.7,
+   "views": 3,
+   "photos": [
+    "145",
+    "146",
+    "168"
+   ],
+   "note": "rear edge of the roof panel, outer end",
+   "from": "roof_rear:end"
+  },
+  "roof_rail_f": {
+   "p": [
+    0.5284,
+    1.2019,
+    -0.1203
+   ],
+   "side": "S",
+   "group": "roof",
+   "sd": [
+    3.3,
+    4.7,
+    3.2
+   ],
+   "res": 1.0,
+   "views": 2,
+   "photos": [
+    "138",
+    "168"
+   ],
+   "note": "roof joint: front end",
+   "from": "roof_rail:start"
+  },
+  "roof_rail_mid": {
+   "p": [
+    0.4928,
+    1.2548,
+    0.4097
+   ],
+   "side": "S",
+   "group": "roof",
+   "sd": [
+    2.2,
+    2.9,
+    20.3
+   ],
+   "res": 1.0,
+   "views": 2,
+   "photos": [
+    "138",
+    "168"
+   ],
+   "note": "roof joint: middle",
+   "from": "roof_rail:mid"
+  },
+  "roof_rail_r": {
+   "p": [
+    0.4715,
+    1.1907,
+    0.9413
+   ],
+   "side": "S",
+   "group": "roof",
+   "sd": [
+    6.7,
+    7.4,
+    3.2
+   ],
+   "res": 1.1,
+   "views": 2,
+   "photos": [
+    "138",
+    "168"
+   ],
+   "note": "roof joint: rear end",
+   "from": "roof_rail:end"
+  },
+  "fin_top_max": {
+   "p": [
+    0.497,
+    1.2746,
+    0.5019
+   ],
+   "side": "S",
+   "group": "roof",
+   "sd": [
+    5.8,
+    2.4,
+    21.3
+   ],
+   "res": 2.5,
+   "views": 5,
+   "photos": [
+    "142",
+    "143",
+    "145",
+    "146",
+    "168"
+   ],
+   "note": "roof fin: highest point",
+   "from": "fin_top:+y"
+  },
+  "ep_top": {
+   "p": [
+    0.8139,
+    1.3242,
+    2.1984
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    4.7,
+    2.4,
+    19.5
+   ],
+   "res": 2.9,
+   "views": 6,
+   "photos": [
+    "141",
+    "142",
+    "143",
+    "144",
+    "146",
+    "168"
+   ],
+   "note": "end plate: highest point (overall height of the car)",
+   "from": "endplate:+y"
+  },
+  "ep_front": {
+   "p": [
+    0.8569,
+    1.1362,
+    1.7525
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    4.2,
+    9.6,
+    3.1
+   ],
+   "res": 2.9,
+   "views": 6,
+   "photos": [
+    "141",
+    "142",
+    "143",
+    "144",
+    "146",
+    "168"
+   ],
+   "note": "end plate: foremost point",
+   "from": "endplate:-z"
+  },
+  "ep_low": {
+   "p": [
+    0.8592,
+    1.128,
+    1.7741
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    4.8,
+    2.1,
+    18.8
+   ],
+   "res": 2.9,
+   "views": 6,
+   "photos": [
+    "141",
+    "142",
+    "143",
+    "144",
+    "146",
+    "168"
+   ],
+   "note": "end plate: lowest point",
+   "from": "endplate:-y"
+  },
+  "ep_rear": {
+   "p": [
+    0.8241,
+    1.2964,
+    2.231
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    6.0,
+    16.0,
+    2.9
+   ],
+   "res": 2.9,
+   "views": 6,
+   "photos": [
+    "141",
+    "142",
+    "143",
+    "144",
+    "146",
+    "168"
+   ],
+   "note": "end plate: rearmost point",
+   "from": "endplate:+z"
+  },
+  "wing_le_c": {
+   "p": [
+    0.0,
+    1.2207,
+    1.8924
+   ],
+   "side": "C",
+   "group": "wing",
+   "sd": [
+    0.1,
+    3.2,
+    7.2
+   ],
+   "res": 2.8,
+   "views": 1,
+   "photos": [
+    "168"
+   ],
+   "note": "main plane: leading edge, centre",
+   "from": "wing_main_le:start"
+  },
+  "wing_te_c": {
+   "p": [
+    0.0,
+    1.2158,
+    2.0789
+   ],
+   "side": "C",
+   "group": "wing",
+   "sd": [
+    0.1,
+    2.1,
+    5.2
+   ],
+   "res": 1.3,
+   "views": 5,
+   "photos": [
+    "049",
+    "144",
+    "145",
+    "146",
+    "173"
+   ],
+   "note": "main plane: trailing edge, centre",
+   "from": "wing_main_te:start"
+  },
+  "wing_top_c": {
+   "p": [
+    -0.0,
+    1.2394,
+    1.9302
+   ],
+   "side": "C",
+   "group": "wing",
+   "sd": [
+    0.1,
+    2.4,
+    9.6
+   ],
+   "res": 1.3,
+   "views": 4,
+   "photos": [
+    "138",
+    "139",
+    "140",
+    "145"
+   ],
+   "note": "main plane: highest line, centre",
+   "from": "wing_top:start"
+  },
+  "wing_top_o": {
+   "p": [
+    0.82,
+    1.2442,
+    1.9296
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    3.0,
+    3.5,
+    10.0
+   ],
+   "res": 1.4,
+   "views": 4,
+   "photos": [
+    "138",
+    "139",
+    "140",
+    "145"
+   ],
+   "note": "main plane: highest line, outer end",
+   "from": "wing_top:end"
+  },
+  "wing_belly_c": {
+   "p": [
+    -0.0,
+    1.1841,
+    1.9266
+   ],
+   "side": "C",
+   "group": "wing",
+   "sd": [
+    0.1,
+    2.4,
+    9.2
+   ],
+   "res": 1.4,
+   "views": 7,
+   "photos": [
+    "138",
+    "139",
+    "140",
+    "144",
+    "145",
+    "146",
+    "173"
+   ],
+   "note": "main plane: lowest line, centre",
+   "from": "wing_belly:start"
+  },
+  "wing_belly_o": {
+   "p": [
+    0.7803,
+    1.1763,
+    1.9139
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    3.1,
+    2.5,
+    9.5
+   ],
+   "res": 1.6,
+   "views": 7,
+   "photos": [
+    "138",
+    "139",
+    "140",
+    "144",
+    "145",
+    "146",
+    "173"
+   ],
+   "note": "main plane: lowest line, outer end",
+   "from": "wing_belly:end"
+  },
+  "flap_le_c": {
+   "p": [
+    0.0,
+    1.2551,
+    2.0562
+   ],
+   "side": "C",
+   "group": "wing",
+   "sd": [
+    0.1,
+    5.2,
+    9.0
+   ],
+   "res": 4.7,
+   "views": 1,
+   "photos": [
+    "168"
+   ],
+   "note": "flap: leading edge, centre",
+   "from": "wing_flap_le:start"
+  },
+  "flap_le_o": {
+   "p": [
+    0.82,
+    1.2549,
+    2.0577
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    3.0,
+    5.3,
+    12.3
+   ],
+   "res": 4.8,
+   "views": 1,
+   "photos": [
+    "168"
+   ],
+   "note": "flap: leading edge at the end plate",
+   "from": "wing_flap_le:end"
+  },
+  "flap_te_c": {
+   "p": [
+    0.0,
+    1.2707,
+    2.2114
+   ],
+   "side": "C",
+   "group": "wing",
+   "sd": [
+    0.1,
+    2.3,
+    2.3
+   ],
+   "res": 1.4,
+   "views": 4,
+   "photos": [
+    "144",
+    "145",
+    "146",
+    "147"
+   ],
+   "note": "flap: trailing edge, centre, flap flat",
+   "from": "wing_flap_te:start"
+  },
+  "flap_up_te_c": {
+   "p": [
+    -0.0,
+    1.3175,
+    2.1973
+   ],
+   "side": "C",
+   "group": "wing",
+   "sd": [
+    0.1,
+    2.4,
+    5.0
+   ],
+   "res": 0.7,
+   "views": 3,
+   "photos": [
+    "049",
+    "168",
+    "173"
+   ],
+   "note": "flap: trailing edge, centre, flap raised",
+   "from": "wing_flap_te_up:start"
+  },
+  "flap_up_te_o": {
+   "p": [
+    0.8201,
+    1.3052,
+    2.2152
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    3.0,
+    3.1,
+    8.6
+   ],
+   "res": 0.7,
+   "views": 3,
+   "photos": [
+    "049",
+    "168",
+    "173"
+   ],
+   "note": "flap: trailing edge, outer end, flap raised",
+   "from": "wing_flap_te_up:end"
+  },
+  "neck_tip": {
+   "p": [
+    0.3093,
+    1.322,
+    2.1342
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    9.7,
+    4.7,
+    3.0
+   ],
+   "res": 2.2,
+   "views": 5,
+   "photos": [
+    "138",
+    "141",
+    "143",
+    "145",
+    "146"
+   ],
+   "note": "swan neck: rear tip on top of the wing",
+   "from": "neck_front:end"
+  },
+  "neck_top": {
+   "p": [
+    0.3096,
+    1.3244,
+    2.0516
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    7.8,
+    2.8,
+    9.9
+   ],
+   "res": 2.2,
+   "views": 5,
+   "photos": [
+    "138",
+    "141",
+    "143",
+    "145",
+    "146"
+   ],
+   "note": "swan neck: highest point",
+   "from": "neck_front:+y"
+  },
+  "neck_bend": {
+   "p": [
+    0.3096,
+    1.2831,
+    1.812
+   ],
+   "side": "S",
+   "group": "wing",
+   "sd": [
+    4.1,
+    8.2,
+    11.2
+   ],
+   "res": 2.2,
+   "views": 5,
+   "photos": [
+    "138",
+    "141",
+    "143",
+    "145",
+    "146"
+   ],
+   "note": "swan neck: front edge, middle",
+   "from": "neck_front:.5"
+  },
+  "mirror_top": {
+   "p": [
+    0.8664,
+    0.982,
+    -0.2716
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    19.7,
+    2.9,
+    14.5
+   ],
+   "res": 1.7,
+   "views": 4,
+   "photos": [
+    "144",
+    "145",
+    "146",
+    "173"
+   ],
+   "note": "mirror rim: highest point",
+   "from": "mirror_rim:+y"
+  },
+  "mirror_low": {
+   "p": [
+    0.8843,
+    0.8452,
+    -0.2521
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    19.2,
+    2.8,
+    13.9
+   ],
+   "res": 1.7,
+   "views": 4,
+   "photos": [
+    "144",
+    "145",
+    "146",
+    "173"
+   ],
+   "note": "mirror rim: lowest point",
+   "from": "mirror_rim:-y"
+  },
+  "mirror_out": {
+   "p": [
+    1.0141,
+    0.9219,
+    -0.2157
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    3.5,
+    17.2,
+    7.6
+   ],
+   "res": 1.7,
+   "views": 4,
+   "photos": [
+    "144",
+    "145",
+    "146",
+    "173"
+   ],
+   "note": "mirror rim: outermost point",
+   "from": "mirror_rim:+x"
+  },
+  "mirror_in": {
+   "p": [
+    0.8224,
+    0.9434,
+    -0.2863
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    3.4,
+    19.1,
+    6.8
+   ],
+   "res": 1.7,
+   "views": 4,
+   "photos": [
+    "144",
+    "145",
+    "146",
+    "173"
+   ],
+   "note": "mirror rim: innermost point",
+   "from": "mirror_rim:-x"
+  },
+  "mirror_split_o": {
+   "p": [
+    0.987,
+    0.9042,
+    -0.3092
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    9.8,
+    3.3,
+    6.5
+   ],
+   "res": 0.6,
+   "views": 4,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139"
+   ],
+   "note": "mirror: cap joint, outer end",
+   "from": "mirror_split:start"
+  },
+  "mirror_split_i": {
+   "p": [
+    0.8181,
+    0.8948,
+    -0.4554
+   ],
+   "side": "S",
+   "group": "side",
+   "sd": [
+    4.5,
+    2.9,
+    14.3
+   ],
+   "res": 0.5,
+   "views": 4,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139"
+   ],
+   "note": "mirror: cap joint, inner end",
+   "from": "mirror_split:end"
+  },
+  "ws_side_mid": {
+   "p": [
+    0.6583,
+    1.0086,
+    -0.3962
+   ],
+   "side": "S",
+   "group": "glass",
+   "sd": [
+    4.8,
+    11.0,
+    16.5
+   ],
+   "res": 0.8,
+   "views": 9,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143",
+    "168"
+   ],
+   "note": "windscreen: side edge, middle",
+   "from": "ws_side:mid"
+  },
+  "ws_top_c": {
+   "p": [
+    0.0,
+    1.2245,
+    -0.201
+   ],
+   "side": "C",
+   "group": "glass",
+   "sd": [
+    0.1,
+    1.8,
+    3.4
+   ],
+   "res": 1.6,
+   "views": 5,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "168"
+   ],
+   "note": "windscreen: upper edge, centre",
+   "from": "ws_top:start"
+  },
+  "ws_top_o": {
+   "p": [
+    0.5652,
+    1.1812,
+    -0.1423
+   ],
+   "side": "S",
+   "group": "glass",
+   "sd": [
+    3.2,
+    3.7,
+    5.0
+   ],
+   "res": 1.6,
+   "views": 5,
+   "photos": [
+    "070",
+    "130",
+    "138",
+    "139",
+    "168"
+   ],
+   "note": "windscreen: upper edge, outer end",
+   "from": "ws_top:end"
+  },
+  "ws_base_c": {
+   "p": [
+    0.0,
+    0.8021,
+    -0.9523
+   ],
+   "side": "C",
+   "group": "glass",
+   "sd": [
+    0.1,
+    18.1,
+    13.2
+   ],
+   "res": 2.9,
+   "views": 1,
+   "photos": [
+    "168"
+   ],
+   "note": "windscreen: lower visible edge, centre",
+   "from": "ws_base:start"
+  },
+  "ws_base_o": {
+   "p": [
+    0.7022,
+    0.8342,
+    -0.6866
+   ],
+   "side": "S",
+   "group": "glass",
+   "sd": [
+    4.5,
+    8.4,
+    5.5
+   ],
+   "res": 3.1,
+   "views": 1,
+   "photos": [
+    "168"
+   ],
+   "note": "windscreen: lower visible edge, outer end",
+   "from": "ws_base:end"
+  },
+  "flap_fuel_top": {
+   "p": [
+    0.798,
+    0.8141,
+    -0.9036
+   ],
+   "side": "R",
+   "group": "side",
+   "sd": [
+    10.6,
+    2.0,
+    22.8
+   ],
+   "res": 0.4,
+   "views": 2,
+   "photos": [
+    "140",
+    "141"
+   ],
+   "note": "fuel flap: highest point, right side only",
+   "from": "fuelflap:+y"
+  },
+  "flap_fuel_low": {
+   "p": [
+    0.8658,
+    0.702,
+    -0.8985
+   ],
+   "side": "R",
+   "group": "side",
+   "sd": [
+    8.7,
+    2.2,
+    21.2
+   ],
+   "res": 0.4,
+   "views": 2,
+   "photos": [
+    "140",
+    "141"
+   ],
+   "note": "fuel flap: lowest point",
+   "from": "fuelflap:-y"
+  },
+  "flap_fuel_f": {
+   "p": [
+    0.8385,
+    0.7728,
+    -1.0155
+   ],
+   "side": "R",
+   "group": "side",
+   "sd": [
+    8.7,
+    12.9,
+    6.3
+   ],
+   "res": 0.4,
+   "views": 2,
+   "photos": [
+    "140",
+    "141"
+   ],
+   "note": "fuel flap: foremost point",
+   "from": "fuelflap:-z"
+  },
+  "flap_fuel_r": {
+   "p": [
+    0.8427,
+    0.7653,
+    -0.8166
+   ],
+   "side": "R",
+   "group": "side",
+   "sd": [
+    15.4,
+    16.0,
+    11.0
+   ],
+   "res": 0.4,
+   "views": 2,
+   "photos": [
+    "140",
+    "141"
+   ],
+   "note": "fuel flap: rearmost point",
+   "from": "fuelflap:+z"
+  },
+  "duck_c": {
+   "p": [
+    0.0,
+    0.9175,
+    2.1665
+   ],
+   "side": "C",
+   "group": "rear",
+   "sd": [
+    0.1,
+    1.9,
+    2.4
+   ],
+   "res": 0.7,
+   "views": 6,
+   "photos": [
+    "049",
+    "069",
+    "145",
+    "146",
+    "147",
+    "173"
+   ],
+   "note": "spoiler lip: trailing edge, centre",
+   "from": "duck_edge:start"
+  },
+  "duck_o": {
+   "p": [
+    0.4359,
+    0.9027,
+    2.1072
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    3.0,
+    2.0,
+    3.1
+   ],
+   "res": 0.8,
+   "views": 6,
+   "photos": [
+    "049",
+    "069",
+    "145",
+    "146",
+    "147",
+    "173"
+   ],
+   "note": "spoiler lip: trailing edge, outer end",
+   "from": "duck_edge:end"
+  },
+  "duck_low_c": {
+   "p": [
+    -0.0,
+    0.8285,
+    2.1157
+   ],
+   "side": "C",
+   "group": "rear",
+   "sd": [
+    0.1,
+    1.9,
+    2.7
+   ],
+   "res": 0.7,
+   "views": 3,
+   "photos": [
+    "049",
+    "069",
+    "173"
+   ],
+   "note": "crease under the spoiler lip, centre",
+   "from": "duck_low:start"
+  },
+  "duck_low_o": {
+   "p": [
+    0.4122,
+    0.8262,
+    2.0632
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    3.0,
+    1.9,
+    3.0
+   ],
+   "res": 0.7,
+   "views": 3,
+   "photos": [
+    "049",
+    "069",
+    "173"
+   ],
+   "note": "crease under the spoiler lip, outer end",
+   "from": "duck_low:end"
+  },
+  "band_rear_c": {
+   "p": [
+    0.0,
+    0.588,
+    2.2898
+   ],
+   "side": "C",
+   "group": "rear",
+   "sd": [
+    0.1,
+    2.0,
+    2.6
+   ],
+   "res": 1.1,
+   "views": 10,
+   "photos": [
+    "049",
+    "069",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "173"
+   ],
+   "note": "painted rear bumper: lower edge, centre",
+   "from": "band_rear:start"
+  },
+  "band_rear_corner": {
+   "p": [
+    0.6175,
+    0.5776,
+    2.1838
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    14.2,
+    2.1,
+    9.2
+   ],
+   "res": 1.2,
+   "views": 10,
+   "photos": [
+    "049",
+    "069",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "173"
+   ],
+   "note": "painted rear bumper: lower edge near the outer corner",
+   "from": "band_rear:.5"
+  },
+  "panel_rear_c": {
+   "p": [
+    -0.0,
+    0.9033,
+    1.9619
+   ],
+   "side": "C",
+   "group": "rear",
+   "sd": [
+    0.1,
+    1.9,
+    2.6
+   ],
+   "res": 0.6,
+   "views": 7,
+   "photos": [
+    "069",
+    "144",
+    "145",
+    "146",
+    "147",
+    "168",
+    "173"
+   ],
+   "note": "black engine cover: rear edge, centre",
+   "from": "panel_rear:start"
+  },
+  "plate_top": {
+   "p": [
+    0.2998,
+    0.5812,
+    2.2515
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    1.3,
+    3.0,
+    4.5
+   ],
+   "res": 1.0,
+   "views": 4,
+   "photos": [
+    "049",
+    "069",
+    "145",
+    "173"
+   ],
+   "note": "number plate recess: upper corner",
+   "from": "plate_side:start"
+  },
+  "valance_c": {
+   "p": [
+    -0.0,
+    0.3876,
+    2.2946
+   ],
+   "side": "C",
+   "group": "rear",
+   "sd": [
+    0.1,
+    2.0,
+    2.4
+   ],
+   "res": 0.4,
+   "views": 5,
+   "photos": [
+    "049",
+    "069",
+    "144",
+    "145",
+    "173"
+   ],
+   "note": "black rear bumper: lower edge, centre",
+   "from": "valance:start"
+  },
+  "valance_o": {
+   "p": [
+    0.6237,
+    0.3639,
+    2.2104
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    3.1,
+    2.2,
+    3.2
+   ],
+   "res": 0.5,
+   "views": 5,
+   "photos": [
+    "049",
+    "069",
+    "144",
+    "145",
+    "173"
+   ],
+   "note": "black rear bumper: lower edge, outer end",
+   "from": "valance:end"
+  },
+  "diff_edge_c": {
+   "p": [
+    0.0,
+    0.3342,
+    2.2975
+   ],
+   "side": "C",
+   "group": "rear",
+   "sd": [
+    0.1,
+    4.0,
+    4.2
+   ],
+   "res": 1.1,
+   "views": 4,
+   "photos": [
+    "049",
+    "069",
+    "145",
+    "173"
+   ],
+   "note": "diffuser: trailing edge, centre",
+   "from": "diff_edge:start"
+  },
+  "diff_edge_o": {
+   "p": [
+    0.3877,
+    0.3208,
+    2.2345
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    3.0,
+    2.2,
+    2.9
+   ],
+   "res": 1.2,
+   "views": 4,
+   "photos": [
+    "049",
+    "069",
+    "145",
+    "173"
+   ],
+   "note": "diffuser: trailing edge, outer end",
+   "from": "diff_edge:end"
+  },
+  "exh_frame_top": {
+   "p": [
+    0.0,
+    0.3592,
+    2.2674
+   ],
+   "side": "C",
+   "group": "rear",
+   "sd": [
+    0.1,
+    2.3,
+    5.2
+   ],
+   "res": 0.6,
+   "views": 2,
+   "photos": [
+    "049",
+    "173"
+   ],
+   "note": "exhaust surround: upper edge, centre",
+   "from": "exh_frame:start"
+  },
+  "exh_frame_low": {
+   "p": [
+    0.0,
+    0.2346,
+    2.2698
+   ],
+   "side": "C",
+   "group": "rear",
+   "sd": [
+    0.1,
+    2.5,
+    5.7
+   ],
+   "res": 0.6,
+   "views": 2,
+   "photos": [
+    "049",
+    "173"
+   ],
+   "note": "exhaust surround: lower edge, centre",
+   "from": "exh_frame:end"
+  },
+  "exh_frame_o": {
+   "p": [
+    0.1492,
+    0.3047,
+    2.27
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    2.4,
+    13.7,
+    5.4
+   ],
+   "res": 0.6,
+   "views": 2,
+   "photos": [
+    "049",
+    "173"
+   ],
+   "note": "exhaust surround: outermost point",
+   "from": "exh_frame:+x"
+  },
+  "exh_top": {
+   "p": [
+    0.058,
+    0.339,
+    2.2712
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    13.3,
+    2.4,
+    5.5
+   ],
+   "res": 1.7,
+   "views": 3,
+   "photos": [
+    "049",
+    "145",
+    "173"
+   ],
+   "note": "exhaust tip: highest point",
+   "from": "exh_ring:+y"
+  },
+  "exh_low": {
+   "p": [
+    0.0577,
+    0.2492,
+    2.2617
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    12.8,
+    2.4,
+    5.2
+   ],
+   "res": 1.7,
+   "views": 3,
+   "photos": [
+    "049",
+    "145",
+    "173"
+   ],
+   "note": "exhaust tip: lowest point",
+   "from": "exh_ring:-y"
+  },
+  "exh_out": {
+   "p": [
+    0.1052,
+    0.2955,
+    2.2714
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    1.0,
+    12.7,
+    3.2
+   ],
+   "res": 1.7,
+   "views": 3,
+   "photos": [
+    "049",
+    "145",
+    "173"
+   ],
+   "note": "exhaust tip: outermost point",
+   "from": "exh_ring:+x"
+  },
+  "bar_up_c": {
+   "p": [
+    -0.0,
+    0.7922,
+    2.1468
+   ],
+   "side": "C",
+   "group": "rear",
+   "sd": [
+    0.1,
+    1.9,
+    2.4
+   ],
+   "res": 1.2,
+   "views": 3,
+   "photos": [
+    "049",
+    "069",
+    "173"
+   ],
+   "note": "red strip: upper edge, centre",
+   "from": "bar_red_up:start"
+  },
+  "bar_low_c": {
+   "p": [
+    0.0,
+    0.7833,
+    2.1728
+   ],
+   "side": "C",
+   "group": "rear",
+   "sd": [
+    0.1,
+    1.9,
+    2.3
+   ],
+   "res": 0.6,
+   "views": 3,
+   "photos": [
+    "049",
+    "069",
+    "173"
+   ],
+   "note": "red strip: lower edge, centre",
+   "from": "bar_red_low:start"
+  },
+  "bar_low_o": {
+   "p": [
+    0.6196,
+    0.7755,
+    2.0088
+   ],
+   "side": "S",
+   "group": "rear",
+   "sd": [
+    2.8,
+    2.1,
+    2.7
+   ],
+   "res": 0.6,
+   "views": 3,
+   "photos": [
+    "049",
+    "069",
+    "173"
+   ],
+   "note": "red strip: lower edge, outer end",
+   "from": "bar_red_low:end"
+  }
+ }
+}

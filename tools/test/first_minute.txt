@@ -1,0 +1,32 @@
+# the first minutes as a new player has them: title, Drive, opening, road, pause, map, free driving
+goto
+ready
+wait 2500
+shot 01_title
+pace title
+key Enter
+wait 3500
+shot 02_opening
+wait 6000
+shot 03_wheel
+pace opening
+hold w 6000
+shot 04_road
+wait 9000
+state
+hold w 4000
+shot 05_later
+pace road
+key m
+wait 1500
+shot 06_map
+key Escape
+wait 900
+key Escape
+wait 1200
+shot 07_pause
+key Escape
+wait 700
+hold w 3000
+shot 08_on
+pace end

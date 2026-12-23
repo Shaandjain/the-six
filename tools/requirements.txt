@@ -1,0 +1,9 @@
+# Python 3.12, for the programs that make public/. The game itself does not need them.
+numpy==2.5.5
+scipy==1.18.1
+shapely==2.2.0
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+mapbox_earcut==2.1.0
+pyogrio==0.13.0
+fonttools[woff]

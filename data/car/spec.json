@@ -1,0 +1,220 @@
+{
+ "about": "sizes of the 992.1 GT3 RS in metres. published: Porsche technical data 911 GT3 RS (S22_3515_en.pdf) and tyre sizes; read: from photographs, docs/research/car-shape.md; measured: written by 'cal.py check' from the points and curves of this kit",
+ "published": {
+  "length": 4.572,
+  "width": 1.9,
+  "width_mirrors": 2.027,
+  "height": 1.322,
+  "wheelbase": 2.457,
+  "track_front": 1.63,
+  "track_rear": 1.582,
+  "note": "height is the top of the wing end plates, the roof is about 1.28; the tracks are measured where the tyres stand on the ground"
+ },
+ "wheels": {
+  "front": {
+   "rim": "10J x 20 ET45",
+   "tyre": "275/35 ZR20",
+   "tyre_diameter": 0.7005,
+   "tyre_width": 0.275,
+   "bead_seat": 0.508,
+   "flange": 0.543,
+   "between_flanges": 0.254,
+   "disc": 0.408,
+   "disc_thickness": 0.036,
+   "disc_ceramic": 0.41
+  },
+  "rear": {
+   "rim": "13J x 21 ET31",
+   "tyre": "335/30 ZR21",
+   "tyre_diameter": 0.7344,
+   "tyre_width": 0.335,
+   "bead_seat": 0.533,
+   "flange": 0.568,
+   "between_flanges": 0.33,
+   "disc": 0.38,
+   "disc_thickness": 0.03,
+   "disc_ceramic": 0.39
+  }
+ },
+ "read": {
+  "camber_front_deg": -1.8,
+  "camber_rear_deg": -1.6,
+  "front_wheel_centre_x": 0.803,
+  "rear_wheel_centre_x": 0.779,
+  "spokes": "10 blades in 5 pairs: arms 72 degrees apart, tips 20.4 degrees to both sides of the arm, so the gaps are 41 and 31 degrees",
+  "steering_wheel": {
+   "diameter": 0.36,
+   "centre": [
+    -0.343,
+    0.794,
+    -0.27
+   ],
+   "tilt_deg": 24.8
+  },
+  "eye": [
+   -0.36,
+   1.02,
+   0.22
+  ],
+  "flap_deg": {
+   "flat": 7,
+   "up": 22
+  },
+  "shut_line_gap": 0.0035
+ },
+ "measured": {
+  "length": 4.5658,
+  "width": 1.9062,
+  "width_mirrors": 2.0278,
+  "height": 1.3242,
+  "wheelbase": 2.4574,
+  "roof_height": 1.2878,
+  "note": "the wheelbase was given to the solver and sets the scale; length, width and height come out of the photos",
+  "photos": {
+   "138": {
+    "points": 27,
+    "rms_px": 2.8,
+    "rms_percent": 0.104,
+    "worst_px": 7.6,
+    "worst": "louv_rl.L",
+    "curves": 50,
+    "curve_mm": 1.2
+   },
+   "139": {
+    "points": 15,
+    "rms_px": 2.68,
+    "rms_percent": 0.14,
+    "worst_px": 6.7,
+    "worst": "ws_low.R",
+    "curves": 33,
+    "curve_mm": 0.7
+   },
+   "140": {
+    "points": 27,
+    "rms_px": 3.26,
+    "rms_percent": 0.121,
+    "worst_px": 7.9,
+    "worst": "hoodcorner_f.L",
+    "curves": 47,
+    "curve_mm": 0.9
+   },
+   "141": {
+    "points": 37,
+    "rms_px": 2.39,
+    "rms_percent": 0.124,
+    "worst_px": 6.7,
+    "worst": "hoodcorner_f.L",
+    "curves": 43,
+    "curve_mm": 1.6
+   },
+   "142": {
+    "points": 45,
+    "rms_px": 2.31,
+    "rms_percent": 0.071,
+    "worst_px": 5.8,
+    "worst": "refl_f.R",
+    "curves": 42,
+    "curve_mm": 1.6
+   },
+   "143": {
+    "points": 46,
+    "rms_px": 2.55,
+    "rms_percent": 0.079,
+    "worst_px": 7.1,
+    "worst": "refl_f.L",
+    "curves": 50,
+    "curve_mm": 1.7
+   },
+   "144": {
+    "points": 46,
+    "rms_px": 2.06,
+    "rms_percent": 0.107,
+    "worst_px": 7.5,
+    "worst": "flap_te_o.L",
+    "curves": 29,
+    "curve_mm": 2.3
+   },
+   "145": {
+    "points": 43,
+    "rms_px": 2.16,
+    "rms_percent": 0.112,
+    "worst_px": 5.8,
+    "worst": "bp_bot.L",
+    "curves": 47,
+    "curve_mm": 1.6
+   },
+   "146": {
+    "points": 48,
+    "rms_px": 2.9,
+    "rms_percent": 0.151,
+    "worst_px": 16.4,
+    "worst": "flap_te_o.R",
+    "curves": 44,
+    "curve_mm": 2.1
+   },
+   "049": {
+    "points": 4,
+    "rms_px": 4.05,
+    "rms_percent": 0.211,
+    "worst_px": 5.3,
+    "worst": "exh.R",
+    "curves": 24,
+    "curve_mm": 1.2
+   },
+   "168": {
+    "points": 19,
+    "rms_px": 3.43,
+    "rms_percent": 0.179,
+    "worst_px": 8.3,
+    "worst": "lidseam_low.L",
+    "curves": 46,
+    "curve_mm": 2.4
+   },
+   "173": {
+    "points": 27,
+    "rms_px": 3.46,
+    "rms_percent": 0.18,
+    "worst_px": 7.9,
+    "worst": "ep_tr.L",
+    "curves": 32,
+    "curve_mm": 1.5
+   },
+   "069": {
+    "points": 22,
+    "rms_px": 1.81,
+    "rms_percent": 0.095,
+    "worst_px": 4.0,
+    "worst": "refl_r.L",
+    "curves": 22,
+    "curve_mm": 0.9
+   },
+   "070": {
+    "points": 16,
+    "rms_px": 1.57,
+    "rms_percent": 0.082,
+    "worst_px": 2.9,
+    "worst": "ws_low.L",
+    "curves": 36,
+    "curve_mm": 1.2
+   },
+   "130": {
+    "points": 11,
+    "rms_px": 3.15,
+    "rms_percent": 0.164,
+    "worst_px": 7.0,
+    "worst": "hoodcorner_f.R",
+    "curves": 26,
+    "curve_mm": 1.1
+   },
+   "147": {
+    "points": 11,
+    "rms_px": 3.16,
+    "rms_percent": 0.165,
+    "worst_px": 5.7,
+    "worst": "exh.L",
+    "curves": 13,
+    "curve_mm": 1.5
+   }
+  }
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "drive-01-gardiner-east": {
+  "title": "Gardiner Expressway eastbound, just before the elevated deck",
+  "at": [43.63461, -79.42220], "heading": 68.7, "date": "10-20", "clock": "17:40", "weather": "clear",
+  "marks": [["The Well", -1.4], ["TD Terrace", 0], ["CIBC Square II", 2.5], ["CN Tower", 3.9, 10], ["Concord Canada House", 4.4], ["SkyTower", 6.9]],
+  "see": "the CN Tower rising from behind the two Concord Canada House towers; tan median barrier and tall lamp masts running to one point; the domes of Exhibition Place and its LED board on the right; cranes.",
+  "photos": ["gardiner-dufferin-east-skyline-overcast", "gardiner-deck-eastbound-bathurst-day"],
+  "tags": ["drive", "gardiner", "skyline", "low-sun", "day", "fall"]
+ },
+ "drive-02-front-jarvis-west": {
+  "title": "Front Street East at Jarvis, westbound",
+  "at": [43.64958, -79.37110], "heading": 244, "date": "09-28", "clock": "10:30", "weather": "clear",
+  "marks": [["L Tower", -14], ["CN Tower", -5.3, 20], ["TD Canada Trust Tower", -2.9], ["Flatiron", 0], ["Bay Wellington Tower", 3.3]],
+  "see": "the Flatiron straight ahead at 280 m, its prow and the towers behind it in the sun; St Lawrence Market at the left edge; brick median with trees; black lanterns with flower baskets.",
+  "photos": ["front-e-gooderham-flatiron-day"],
+  "tags": ["drive", "front-street", "st-lawrence", "landmark", "day", "fall"]
+ },
+ "drive-03-spadina-college-south": {
+  "title": "Spadina Avenue at College, southbound",
+  "at": [43.65828, -79.40029], "heading": 163, "date": "10-12", "clock": "15:09", "weather": "clear",
+  "marks": [["CN Tower", -14.5, 14], ["Concord Canada House", -1], ["The Well", 2.4]],
+  "see": "the raised streetcar reserve with green poles on the left, yellow locusts, brick houses of three and four storeys on the right; the street in shade, the view ahead in the sun.",
+  "photos": ["college-spadina-cn-tower-south-day"],
+  "tags": ["drive", "spadina", "college-street", "day", "fall"]
+ },
+ "drive-04-queen-euclid-east": {
+  "title": "Queen Street West at Euclid, eastbound",
+  "at": [43.64644, -79.40768], "heading": 75, "date": "10-12", "clock": "18:00", "weather": "clear",
+  "marks": [["Shangri-La", 5]],
+  "see": "a red streetcar on the pale concrete slab, darker curb lanes, parked cars; unbroken three-storey Victorian brick on both sides; about twenty wires and leaning wooden poles; long shadows down the road. The CN Tower must not be visible.",
+  "photos": ["queen-w-501-streetcar-victorian-row-day", "queen-w-shaw-poles-wires-day"],
+  "tags": ["drive", "queen-west", "low-sun", "day", "fall"]
+ },
+ "drive-05-yonge-dundas-north": {
+  "title": "Yonge Street south of Dundas, northbound",
+  "at": [43.65503, -79.38033], "heading": 343, "date": "08-04", "clock": "21:00", "weather": "clear", "wet": 0.8,
+  "marks": [["8 Elm", -5, 26], ["One Bloor West", -0.8, 11], ["Concord Sky", 3.6, 19]],
+  "see": "LED walls on all corners lighting wet asphalt and a crowd; the white Eaton Centre on the left; low brick houses with blade signs beyond Dundas; two towers framing the end of the street; lamps with flat disc heads, no wires.",
+  "photos": ["yonge-dundas-screens-overcast", "yonge-zanzibar-blue-hour"],
+  "tags": ["drive", "yonge-street", "yonge-dundas", "dusk", "wet", "summer"]
+ },
+ "drive-06-front-bathurst-east": {
+  "title": "Front Street West at Bathurst, eastbound",
+  "at": [43.64072, -79.40141], "heading": 71, "pitch": 5, "date": "10-18", "clock": "17:30", "weather": "clear",
+  "marks": [["CN Tower", 8.9, 25], ["Concord Canada House", 16.4]],
+  "see": "the yellow Puente de Luz bridge; glass towers of CityPlace on the right, the arches of The Well on the left; cracked asphalt; no row of houses on the south side.",
+  "photos": ["front-w-bathurst-cn-tower-day", "front-w-the-well-cn-tower-blue-hour"],
+  "tags": ["drive", "front-street", "bathurst-street", "low-sun", "day", "fall"]
+ },
+ "drive-07-lake-shore-bay-west": {
+  "title": "Lake Shore Boulevard under the Gardiner at Bay, westbound",
+  "at": [43.64345, -79.37745], "heading": 234.6, "date": "06-20", "clock": "14:07", "weather": "clear",
+  "marks": [],
+  "see": "concrete caps one behind the other with spalls and rust streaks, signals hung from the deck, green and blue guide signs, slots of light between the columns, bright exits; sun only on the edges of the deck. The deck hides the CN Tower.",
+  "photos": ["lake-shore-under-gardiner-bay-day"],
+  "tags": ["drive", "lake-shore", "gardiner", "underpass", "day", "summer"]
+ },
+ "drive-08-queens-quay-rees-east": {
+  "title": "Queens Quay West at Rees, eastbound",
+  "at": [43.63874, -79.38741], "heading": 73, "date": "07-20", "clock": "17:25", "weather": "clear",
+  "marks": [["CN Tower", -69, 52]],
+  "see": "from the left: condo podiums, two car lanes, the beige tram slab with poles and red diamond blocks, a double row of trees, the busy trail, the granite promenade, masts and the lake.",
+  "photos": ["queens-quay-w-rees-tram-row-day"],
+  "tags": ["drive", "queens-quay", "harbourfront", "day", "summer"]
+ },
+ "drive-09-king-bay-west": {
+  "title": "King Street West at Bay, westbound, sun on the axis",
+  "at": [43.64896, -79.37890], "heading": 253, "date": "10-18", "clock": "18:05", "weather": "clear",
+  "marks": [["Sun", 0, 3.6]],
+  "see": "the sun at the end of the canyon, rails and slab glowing, black silhouettes of poles and a streetcar, bank stone with bright rims, long shadows toward the camera, haze.",
+  "photos": ["king-w-peter-golden-hour-sun-on-axis", "king-w-yonge-financial-canyon-day"],
+  "tags": ["drive", "king-west", "financial-district", "canyon", "low-sun", "fall"]
+ },
+ "drive-10-spadina-chinatown-south": {
+  "title": "Spadina Avenue in Chinatown, southbound, wet night",
+  "at": [43.65478, -79.39888], "heading": 164, "date": "10-12", "clock": "20:30", "weather": "wet",
+  "marks": [["CN Tower", -19.2, 18]],
+  "see": "upright Chinese signs on both sides, greenish-white street lamps every 22 m, a lit streetcar in the reserve, the green glass shelter, a road like a mirror, the CN Tower in its LED colours.",
+  "photos": ["spadina-chinatown-row-wet", "spadina-king-streetcar-night"],
+  "tags": ["drive", "spadina", "chinatown", "night", "wet", "fall"]
+ },
+ "drive-11-riverdale-skyline": {
+  "title": "Broadview at Riverdale Park, looking south-west",
+  "at": [43.66964, -79.35320], "heading": 230, "date": "07-23", "clock": "19:51", "weather": "clear",
+  "marks": [["CIBC Square II", -12.9], ["TD Canada Trust Tower", -11.3], ["Commerce Court West", -8.5], ["CN Tower", -7.8, 7.4], ["Scotia Plaza", -6.7], ["First Canadian Place", -5], ["Bay Adelaide", -4.4], ["Aura", 14.4], ["One Bloor West", 40]],
+  "see": "the grass bowl with people, a belt of trees over the Don Valley, the skyline three to four kilometres away with red Scotia Plaza and white First Canadian Place, then a gap before Aura.",
+  "photos": ["riverdale-park-skyline-golden-hour"],
+  "tags": ["drive", "broadview", "riverdale", "skyline", "low-sun", "summer"]
+ },
+ "drive-12-university-north": {
+  "title": "University Avenue north of Queen, northbound",
+  "at": [43.65352, -79.38761], "heading": 343, "date": "10-12", "clock": "13:40", "weather": "clear",
+  "marks": [["Legislature", 0]],
+  "see": "the planted median with granite curbs, crabapples and flagpoles on the left; the cycle track with white posts on the right; hospitals; the pink Legislature closing the street a kilometre ahead; the widest sky downtown; acorn lamps on scroll arms.",
+  "photos": ["university-cycle-track-rain", "university-median-south-autumn"],
+  "tags": ["drive", "university-avenue", "discovery-district", "day", "fall"]
+ },
+ "drive-r1-mccaul-south": {
+  "title": "McCaul Street southbound", "at": [43.65879, -79.39336], "heading": 163, "date": "06-21", "clock": "16:30", "weather": "clear",
+  "marks": [["CN Tower", 1.2, 16]], "see": "the CN Tower on the axis, the only main street where that happens.", "photos": [],
+  "tags": ["reserve", "mccaul-street", "day", "summer"]
+ },
+ "drive-r2-palmerston-north": {
+  "title": "Palmerston Boulevard northbound", "at": [43.65960, -79.41160], "heading": 343.6, "date": "10-12", "clock": "15:53", "weather": "clear",
+  "marks": [], "see": "a tunnel of tall maples, globe lamps on both sides, brick houses with porches behind lawns.", "photos": ["annex-palmerston-blvd-autumn"],
+  "tags": ["reserve", "annex", "side-street", "day", "fall"]
+ },
+ "drive-r3-metcalfe-north": {
+  "title": "Metcalfe Street in Cabbagetown, northbound", "at": [43.6655, -79.36695], "heading": 341, "date": "06-05", "clock": "13:00", "weather": "cloudy",
+  "marks": [], "see": "a closed canopy over the street, brick houses with steep gables and iron fences.", "photos": ["cabbagetown-metcalfe-canopy-day"],
+  "tags": ["reserve", "cabbagetown", "side-street", "day", "summer"]
+ },
+ "drive-r4-gardiner-cherry-west": {
+  "title": "Gardiner Expressway at Cherry, westbound", "at": [43.64904, -79.35781], "heading": 252, "deck": true, "date": "06-20", "clock": "10:00", "weather": "clear",
+  "marks": [["CN Tower", 0.8, 12]], "see": "the whole core between 4 and 22 degrees right of the road, the CN Tower almost on the axis.", "photos": [],
+  "tags": ["reserve", "gardiner", "skyline", "day", "summer"]
+ },
+ "drive-r5-dvp-viaduct-south": {
+  "title": "Don Valley Parkway north of the viaduct, southbound", "at": [43.67901, -79.36240], "heading": 174, "date": "07-23", "clock": "10:00", "weather": "clear",
+  "marks": [], "see": "the steel arches of the Prince Edward Viaduct across the valley, the skyline 20 to 43 degrees right.", "photos": ["dvp-from-bloor-viaduct-golden-hour"],
+  "tags": ["reserve", "don-valley", "skyline", "day", "summer"]
+ },
+ "drive-r6-queen-don-west": {
+  "title": "Queen Street bridge over the Don, westbound", "at": [43.65800, -79.35380], "heading": 254, "deck": true, "date": "10-18", "clock": "09:30", "weather": "clear",
+  "marks": [["CN Tower", -16, 10]], "see": "the steel truss overhead, the CN Tower left of the street.", "photos": [],
+  "tags": ["reserve", "queen-east", "bridge", "day", "fall"]
+ },
+ "drive-r7-front-york-west": {
+  "title": "Front Street at York, westbound", "at": [43.64572, -79.38055], "heading": 254, "date": "09-28", "clock": "10:30", "weather": "clear",
+  "marks": [["CN Tower", -18, 41]], "see": "the columns of Union Station on the left, the Royal York on the right.", "photos": ["front-w-union-royal-york-day"],
+  "tags": ["reserve", "front-street", "union", "day", "fall"]
+ },
+ "drive-r8-bathurst-bridge-north": {
+  "title": "Bathurst Street bridge, northbound", "at": [43.63929, -79.40077], "heading": 343, "deck": true, "date": "05-13", "clock": "12:00", "weather": "clear",
+  "marks": [], "see": "the steel truss overhead and the red transit lanes.", "photos": ["bathurst-bridge-truss-red-lanes-day"],
+  "tags": ["reserve", "bathurst-street", "bridge", "day", "spring"]
+ },
+ "drive-r9-yonge-underpass-north": {
+  "title": "Yonge Street under the railway, northbound", "at": [43.64431, -79.37583], "heading": 344, "date": "02-28", "clock": "13:30", "weather": "cloudy",
+  "marks": [], "see": "the concrete portal with two openings, dark inside, the bright exit on Front Street.", "photos": ["yonge-rail-underpass-portal-winter"],
+  "tags": ["reserve", "yonge-street", "underpass", "day", "winter"]
+ },
+ "drive-r10-church-esplanade-north": {
+  "title": "Church Street at The Esplanade, northbound", "at": [43.64739, -79.37330], "heading": 343, "date": "09-30", "clock": "12:00", "weather": "overcast",
+  "marks": [], "see": "the green spire of St James above red brick warehouses, the street rising to Front.", "photos": ["church-esplanade-st-lawrence-overcast"],
+  "tags": ["reserve", "church-street", "st-lawrence", "overcast", "day", "fall"]
+ },
+ "drive-r11-bloor-bedford-east": {
+  "title": "Bloor Street West at Bedford, eastbound", "at": [43.66765, -79.39906], "heading": 74, "date": "05-22", "clock": "12:00", "weather": "clear",
+  "marks": [], "see": "the crystal of the Royal Ontario Museum on the right, One Bloor West at the end of the street.", "photos": ["bloor-w-mink-mile-bedford-day"],
+  "tags": ["reserve", "bloor-street", "yorkville", "day", "spring"]
+ },
+ "drive-r12-kensington-south": {
+  "title": "Kensington Avenue, southbound", "at": [43.65460, -79.40065], "heading": 164, "date": "10-12", "clock": "15:30", "weather": "clear",
+  "marks": [], "see": "a narrow street of painted houses with awnings, parked cars on one side, wires across.", "photos": ["kensington-ave-shopfronts-day"],
+  "tags": ["reserve", "kensington", "day", "fall"]
+ },
+ "drive-r13-queens-quay-stadium-east": {
+  "title": "Queens Quay West at Stadium Road, eastbound", "at": [43.63475, -79.40011], "heading": 54, "date": "07-20", "clock": "17:25", "weather": "clear",
+  "marks": [["CN Tower", -3.6, 22]], "see": "the CN Tower just left of the street.", "photos": [],
+  "tags": ["reserve", "queens-quay", "harbourfront", "day", "summer"]
+ },
+ "drive-r14-distillery-south": {
+  "title": "Trinity Street in the Distillery District, on foot", "at": [43.65003, -79.35945], "heading": 163, "eye": 1.6, "date": "10-12", "clock": "18:45", "weather": "clear",
+  "marks": [], "see": "a red brick lane under strings of lamps, brick mills on both sides, the green Gooderham and Worts bridge across.", "photos": ["distillery-brick-lane-day"],
+  "tags": ["reserve", "distillery", "dusk", "fall"]
+ }
+}

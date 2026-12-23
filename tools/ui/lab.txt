@@ -1,0 +1,41 @@
+# Every screen of the interface in the lab, over a bright and a dark street where the street shows:
+# node tools/ui/shoot.mjs .cache/shots/ui/lab --size 1280x720,1512x982,2560x1440 --from tools/ui/lab.txt [--only map,pause1]
+boot|screen=boot
+title1|screen=title&bg=golden|wait 1200
+title2|screen=title&bg=night|wait 1200; Press ArrowRight; wait 500
+drive1|screen=drive&bg=snow&scene=chain:4,snow|wait 2200
+drive2|screen=drive&bg=night&scene=chain:6,rush|wait 2200
+mission1|screen=drive&bg=snow&scene=mission,snow|wait 2200
+mission2|screen=drive&bg=night&scene=mission:one-plus-den,drs|wait 2200
+race|screen=drive&bg=day&scene=mission:bloor-shuttle,race|wait 2200
+offer1|screen=drive&bg=snow&scene=offer|wait 1200
+offer2|screen=drive&bg=night&scene=offer:one-plus-den|wait 1200
+brief1|screen=drive&bg=day&scene=brief|wait 1500
+brief2|screen=drive&bg=night&scene=brief:one-plus-den|wait 1500
+count1|screen=drive&bg=day&scene=mission,count:2|wait 900
+count2|screen=drive&bg=night&scene=mission,count:0|wait 900
+win1|screen=drive&bg=day&scene=win:gold|wait 2500
+win2|screen=drive&bg=night&scene=win:bronze|wait 2500
+fail|screen=drive&bg=golden&scene=fail|wait 2500
+tape|screen=drive&bg=golden&scene=tape|wait 900
+hood1|screen=drive&bg=snow&scene=hood,snow|wait 2400
+hood2|screen=drive&bg=night&from=king-station&to=union-station&scene=hood|wait 2400
+stunt1|screen=drive&bg=snow&scene=stunt,zone,snow|wait 2400
+stunt2|screen=drive&bg=night&scene=stunt:words,zone:warn|wait 2400
+pause1|screen=pause&bg=snow|wait 900
+pause2|screen=pause&bg=night|wait 900; Press ArrowDown; wait 500
+settings|screen=settings&bg=day|wait 900
+light|screen=settings&bg=day|wait 900; Press KeyE; wait 300
+keys|screen=settings&bg=night|wait 900; Press KeyE; Press KeyE; Press KeyE; wait 300
+sky|screen=sky&bg=golden|wait 900
+garage|screen=garage&bg=day|wait 900
+shelf1|screen=garage&bg=day|wait 900; Press Shift+Tab; Press Enter; wait 400
+shelf2|screen=garage&bg=night&all=1|wait 900; Press Shift+Tab; Press Enter; wait 400; Press ArrowRight; wait 200
+missions|screen=missions&bg=night|wait 900; Press ArrowDown; wait 400
+map1|screen=map|wait 900
+map2|screen=map&hour=23|wait 900; move 748 380; wait 400
+howto|screen=howto&bg=day|wait 900
+credits|screen=credits&bg=day|wait 900; shot credits1; js document.querySelector('.credits .rows').scrollTop = 560; wait 300
+photo1|screen=photo&bg=snow|wait 900
+photo2|screen=photo&bg=night|wait 900; Press ArrowRight; Press ArrowUp; wait 400
+ride|screen=map&ride=bay-station|wait 700

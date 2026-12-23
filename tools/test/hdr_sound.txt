@@ -1,0 +1,14 @@
+# HDR output and sound in the packaged game, on a street by day and by night
+goto ?drive=1&at=-12,415,0&hour=16&hdr=on
+ready
+key w
+wait 1500
+js (() => { const c = window.__ctx, a = c.audio; return { hdr: c.gpu.hdr, format: c.gpu.format ?? c.gpu.canvasFormat, keys: Object.keys(c.gpu).slice(0, 40), audio: a && Object.keys(a).slice(0, 60), state: a?.ac?.state ?? a?.ctx?.state ?? a?.context?.state } })()
+hold w 4000
+shot 01_day
+pace day
+js window.__ctx.weather.setHour(21)
+wait 2500
+hold w 2500
+shot 02_night
+pace night

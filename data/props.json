@@ -1,0 +1,698 @@
+{
+ "doc": "Prop registry shared by placement (tools/city/props.py), models (src/props) and physics. breakSpeed in m/s: 0 no collision, -1 immovable. far = draw distance in metres.",
+ "props": [
+  {
+   "name": "lamp_cobra",
+   "radius": 0.12,
+   "height": 9.2,
+   "mass": 220,
+   "breakSpeed": 9,
+   "far": 900,
+   "note": "LED cobra-head on a galvanised or concrete pole, arm over the road; light: true"
+  },
+  {
+   "name": "lamp_cobra_double",
+   "radius": 0.14,
+   "height": 10,
+   "mass": 300,
+   "breakSpeed": 10,
+   "far": 900,
+   "note": "two arms, medians and wide streets"
+  },
+  {
+   "name": "lamp_acorn",
+   "radius": 0.1,
+   "height": 4.6,
+   "mass": 120,
+   "breakSpeed": 7,
+   "far": 600,
+   "note": "heritage acorn luminaire on fluted dark-green pole: Cabbagetown, Yorkville, side streets"
+  },
+  {
+   "name": "lamp_globe",
+   "radius": 0.1,
+   "height": 4.2,
+   "mass": 110,
+   "breakSpeed": 7,
+   "far": 600,
+   "note": "globe cluster, downtown plazas and University Avenue"
+  },
+  {
+   "name": "lamp_ped",
+   "radius": 0.08,
+   "height": 5,
+   "mass": 80,
+   "breakSpeed": 7,
+   "far": 600,
+   "note": "modern pedestrian-scale LED, waterfront and new streets"
+  },
+  {
+   "name": "lamp_highway",
+   "radius": 0.16,
+   "height": 12,
+   "mass": 350,
+   "breakSpeed": 12,
+   "far": 1200,
+   "note": "Gardiner and DVP median lamp"
+  },
+  {
+   "name": "hydro_pole",
+   "radius": 0.16,
+   "height": 11,
+   "mass": 500,
+   "breakSpeed": -1,
+   "far": 900,
+   "note": "wood utility pole with crossarms, transformer can, sagging wires; light: some"
+  },
+  {
+   "name": "catenary_pole",
+   "radius": 0.13,
+   "height": 8.5,
+   "mass": 400,
+   "breakSpeed": -1,
+   "far": 800,
+   "note": "steel pole carrying streetcar span wires"
+  },
+  {
+   "name": "signal_mast",
+   "radius": 0.13,
+   "height": 7.3,
+   "mass": 450,
+   "breakSpeed": -1,
+   "far": 700,
+   "note": "traffic signal on a mast arm, yellow housings, street-name sign on the arm"
+  },
+  {
+   "name": "signal_pole",
+   "radius": 0.09,
+   "height": 6.1,
+   "mass": 150,
+   "breakSpeed": 9,
+   "far": 500,
+   "note": "pole-mounted signal heads plus pedestrian head and push button"
+  },
+  {
+   "name": "sign_street",
+   "radius": 0.03,
+   "height": 3.1,
+   "mass": 25,
+   "breakSpeed": 5,
+   "far": 250,
+   "note": "street-name blades on a post, text from the atlas"
+  },
+  {
+   "name": "sign_stop",
+   "radius": 0.03,
+   "height": 2.6,
+   "mass": 20,
+   "breakSpeed": 5,
+   "far": 220,
+   "note": "stop sign"
+  },
+  {
+   "name": "sign_parking",
+   "radius": 0.03,
+   "height": 2.5,
+   "mass": 18,
+   "breakSpeed": 5,
+   "far": 160,
+   "note": "parking regulation signs"
+  },
+  {
+   "name": "sign_speed",
+   "radius": 0.03,
+   "height": 2.5,
+   "mass": 18,
+   "breakSpeed": 5,
+   "far": 160,
+   "note": "40 / 50 km/h maximum"
+  },
+  {
+   "name": "sign_oneway",
+   "radius": 0.03,
+   "height": 2.6,
+   "mass": 18,
+   "breakSpeed": 5,
+   "far": 180,
+   "note": "one way arrow"
+  },
+  {
+   "name": "sign_ttc",
+   "radius": 0.04,
+   "height": 2.9,
+   "mass": 30,
+   "breakSpeed": 5,
+   "far": 220,
+   "note": "red and white transit stop pole"
+  },
+  {
+   "name": "shelter",
+   "radius": 1.9,
+   "height": 2.6,
+   "mass": 600,
+   "breakSpeed": -1,
+   "far": 400,
+   "note": "glass transit shelter with ad panel (lit at night), bench"
+  },
+  {
+   "name": "bench",
+   "radius": 0.8,
+   "height": 0.9,
+   "mass": 120,
+   "breakSpeed": 6,
+   "far": 160,
+   "note": "street bench"
+  },
+  {
+   "name": "bin",
+   "radius": 0.35,
+   "height": 1.2,
+   "mass": 90,
+   "breakSpeed": 5,
+   "far": 200,
+   "note": "grey-green litter and recycling bin"
+  },
+  {
+   "name": "bike_ring",
+   "radius": 0.06,
+   "height": 0.9,
+   "mass": 25,
+   "breakSpeed": 5,
+   "far": 120,
+   "note": "ring-and-post bike rack"
+  },
+  {
+   "name": "bike_parked",
+   "radius": 0.35,
+   "height": 1.05,
+   "mass": 14,
+   "breakSpeed": 3,
+   "far": 120,
+   "note": "locked bicycle"
+  },
+  {
+   "name": "bikeshare_station",
+   "radius": 3,
+   "height": 1.4,
+   "mass": 900,
+   "breakSpeed": -1,
+   "far": 250,
+   "note": "bike share dock row with bikes and pay kiosk, length by variant"
+  },
+  {
+   "name": "mailbox",
+   "radius": 0.35,
+   "height": 1.3,
+   "mass": 110,
+   "breakSpeed": 6,
+   "far": 180,
+   "note": "red letter box"
+  },
+  {
+   "name": "relay_box",
+   "radius": 0.4,
+   "height": 1.4,
+   "mass": 160,
+   "breakSpeed": 7,
+   "far": 160,
+   "note": "grey relay mail box"
+  },
+  {
+   "name": "news_box",
+   "radius": 0.3,
+   "height": 1.1,
+   "mass": 45,
+   "breakSpeed": 4,
+   "far": 140,
+   "note": "newspaper and flyer boxes in clusters"
+  },
+  {
+   "name": "hydrant",
+   "radius": 0.2,
+   "height": 0.8,
+   "mass": 120,
+   "breakSpeed": 9,
+   "far": 160,
+   "note": "fire hydrant"
+  },
+  {
+   "name": "bollard",
+   "radius": 0.09,
+   "height": 1,
+   "mass": 80,
+   "breakSpeed": 8,
+   "far": 140,
+   "note": "steel bollard"
+  },
+  {
+   "name": "planter",
+   "radius": 0.7,
+   "height": 0.9,
+   "mass": 500,
+   "breakSpeed": -1,
+   "far": 200,
+   "note": "concrete planter with flowers or shrubs"
+  },
+  {
+   "name": "tree_guard",
+   "radius": 0.5,
+   "height": 0.1,
+   "mass": 40,
+   "breakSpeed": 0,
+   "far": 100,
+   "note": "tree pit cover or guard"
+  },
+  {
+   "name": "signal_cabinet",
+   "radius": 0.45,
+   "height": 1.6,
+   "mass": 250,
+   "breakSpeed": 9,
+   "far": 160,
+   "note": "traffic signal controller cabinet, often painted"
+  },
+  {
+   "name": "hydro_box",
+   "radius": 0.6,
+   "height": 1.4,
+   "mass": 400,
+   "breakSpeed": -1,
+   "far": 160,
+   "note": "green pad-mounted transformer"
+  },
+  {
+   "name": "pay_station",
+   "radius": 0.18,
+   "height": 1.6,
+   "mass": 70,
+   "breakSpeed": 6,
+   "far": 140,
+   "note": "parking pay machine"
+  },
+  {
+   "name": "phone_booth",
+   "radius": 0.45,
+   "height": 2.2,
+   "mass": 150,
+   "breakSpeed": 7,
+   "far": 160,
+   "note": "old phone booth"
+  },
+  {
+   "name": "hotdog_cart",
+   "radius": 1.1,
+   "height": 2.4,
+   "mass": 280,
+   "breakSpeed": 5,
+   "far": 220,
+   "note": "hot dog cart with umbrella"
+  },
+  {
+   "name": "food_truck",
+   "radius": 3.2,
+   "height": 3,
+   "mass": 3500,
+   "breakSpeed": -1,
+   "far": 300,
+   "note": "food truck at the curb"
+  },
+  {
+   "name": "patio",
+   "radius": 3,
+   "height": 1.1,
+   "mass": 300,
+   "breakSpeed": 4,
+   "far": 250,
+   "note": "curb-lane cafe patio: railing, tables, umbrellas, planters"
+  },
+  {
+   "name": "cone",
+   "radius": 0.2,
+   "height": 0.75,
+   "mass": 4,
+   "breakSpeed": 1,
+   "far": 160,
+   "note": "orange traffic cone"
+  },
+  {
+   "name": "barrel",
+   "radius": 0.25,
+   "height": 1,
+   "mass": 18,
+   "breakSpeed": 2,
+   "far": 220,
+   "note": "orange and black construction barrel"
+  },
+  {
+   "name": "barrier_jersey",
+   "radius": 1.5,
+   "height": 0.85,
+   "mass": 1800,
+   "breakSpeed": -1,
+   "far": 300,
+   "note": "concrete barrier"
+  },
+  {
+   "name": "barrier_wood",
+   "radius": 1.2,
+   "height": 1.1,
+   "mass": 30,
+   "breakSpeed": 3,
+   "far": 220,
+   "note": "orange and black board barricade with flasher"
+  },
+  {
+   "name": "fence_construction",
+   "radius": 1.5,
+   "height": 1.9,
+   "mass": 40,
+   "breakSpeed": 4,
+   "far": 250,
+   "note": "mesh fence panel"
+  },
+  {
+   "name": "hoarding",
+   "radius": 2.4,
+   "height": 3.2,
+   "mass": 300,
+   "breakSpeed": -1,
+   "far": 300,
+   "note": "plywood hoarding with covered walkway"
+  },
+  {
+   "name": "bags",
+   "radius": 0.6,
+   "height": 0.6,
+   "mass": 25,
+   "breakSpeed": 1,
+   "far": 120,
+   "note": "garbage bags at the curb"
+  },
+  {
+   "name": "bin_res",
+   "radius": 0.35,
+   "height": 1.1,
+   "mass": 20,
+   "breakSpeed": 2,
+   "far": 140,
+   "note": "residential blue, green and black carts"
+  },
+  {
+   "name": "steam_vent",
+   "radius": 0.4,
+   "height": 0.05,
+   "mass": 0,
+   "breakSpeed": 0,
+   "far": 250,
+   "note": "manhole or grate that steams in cold weather"
+  },
+  {
+   "name": "raccoon",
+   "radius": 0.2,
+   "height": 0.35,
+   "mass": 9,
+   "breakSpeed": 0,
+   "far": 80,
+   "note": "raccoon, animated"
+  },
+  {
+   "name": "pigeons",
+   "radius": 1,
+   "height": 0.2,
+   "mass": 0,
+   "breakSpeed": 0,
+   "far": 80,
+   "note": "pigeon group that scatters"
+  },
+  {
+   "name": "squirrel",
+   "radius": 0.1,
+   "height": 0.2,
+   "mass": 1,
+   "breakSpeed": 0,
+   "far": 50,
+   "note": "black squirrel"
+  },
+  {
+   "name": "muskoka_chair",
+   "radius": 0.5,
+   "height": 1,
+   "mass": 20,
+   "breakSpeed": 3,
+   "far": 150,
+   "note": "wide wooden chair, HTO Park and Sugar Beach"
+  },
+  {
+   "name": "umbrella_beach",
+   "radius": 1.4,
+   "height": 2.6,
+   "mass": 80,
+   "breakSpeed": 4,
+   "far": 250,
+   "note": "pink umbrella, Sugar Beach"
+  },
+  {
+   "name": "guardrail",
+   "radius": 2,
+   "height": 0.75,
+   "mass": 60,
+   "breakSpeed": -1,
+   "far": 300,
+   "note": "steel guardrail segment"
+  },
+  {
+   "name": "gantry",
+   "radius": 0.4,
+   "height": 7.5,
+   "mass": 3000,
+   "breakSpeed": -1,
+   "far": 900,
+   "note": "expressway overhead sign, text from the atlas"
+  },
+  {
+   "name": "fence_iron",
+   "radius": 1.5,
+   "height": 1.1,
+   "mass": 60,
+   "breakSpeed": 6,
+   "far": 140,
+   "note": "wrought-iron fence segment"
+  },
+  {
+   "name": "fence_wood",
+   "radius": 1.5,
+   "height": 1.5,
+   "mass": 40,
+   "breakSpeed": 4,
+   "far": 140,
+   "note": "backyard wood fence segment"
+  },
+  {
+   "name": "hedge",
+   "radius": 1,
+   "height": 1.1,
+   "mass": 60,
+   "breakSpeed": 3,
+   "far": 160,
+   "note": "clipped hedge segment"
+  },
+  {
+   "name": "flag_pole",
+   "radius": 0.07,
+   "height": 9,
+   "mass": 90,
+   "breakSpeed": 8,
+   "far": 300,
+   "note": "flag"
+  },
+  {
+   "name": "statue",
+   "radius": 1,
+   "height": 4,
+   "mass": 5000,
+   "breakSpeed": -1,
+   "far": 250,
+   "note": "generic bronze on granite plinth"
+  },
+  {
+   "name": "fountain",
+   "radius": 3,
+   "height": 1.5,
+   "mass": 9000,
+   "breakSpeed": -1,
+   "far": 300,
+   "note": "plaza fountain"
+  },
+  {
+   "name": "billboard",
+   "radius": 0.4,
+   "height": 9,
+   "mass": 2500,
+   "breakSpeed": -1,
+   "far": 700,
+   "note": "roof or wall billboard, lit"
+  },
+  {
+   "name": "picnic_table",
+   "radius": 1,
+   "height": 0.8,
+   "mass": 90,
+   "breakSpeed": 4,
+   "far": 120,
+   "note": "park table"
+  },
+  {
+   "name": "playground",
+   "radius": 4,
+   "height": 3.5,
+   "mass": 2000,
+   "breakSpeed": -1,
+   "far": 250,
+   "note": "climbing frame"
+  },
+  {
+   "name": "boat",
+   "radius": 3,
+   "height": 8,
+   "mass": 4000,
+   "breakSpeed": -1,
+   "far": 600,
+   "note": "moored sailboat"
+  },
+  {
+   "name": "ferry",
+   "radius": 10,
+   "height": 14,
+   "mass": 90000,
+   "breakSpeed": -1,
+   "far": 1500,
+   "note": "island ferry"
+  },
+  {
+   "name": "delineator",
+   "radius": 0.05,
+   "height": 0.9,
+   "mass": 2,
+   "breakSpeed": 1,
+   "far": 160,
+   "note": "white flexible post along bike lanes and platforms"
+  },
+  {
+   "name": "crossover",
+   "radius": 0.12,
+   "height": 6.4,
+   "mass": 420,
+   "breakSpeed": -1,
+   "far": 500,
+   "note": "pedestrian crossover: lit yellow box with a black X on an arm over the road, amber beacons; one per direction of travel"
+  },
+  {
+   "name": "crane",
+   "radius": 1.2,
+   "height": 95,
+   "mass": 90000,
+   "breakSpeed": -1,
+   "far": 4500,
+   "note": "tower crane, foot inside a construction site; variants from 62 to 118 m, red lights at night"
+  },
+  {
+   "name": "pylon_to360",
+   "radius": 0.25,
+   "height": 2.6,
+   "mass": 180,
+   "breakSpeed": 10,
+   "far": 250,
+   "note": "slim wayfinding pylon with map: financial district, waterfront, near stations"
+  },
+  {
+   "name": "info_pillar",
+   "radius": 0.6,
+   "height": 3.1,
+   "mass": 700,
+   "breakSpeed": -1,
+   "far": 300,
+   "note": "curbside pillar with lit poster and map"
+  },
+  {
+   "name": "poster_column",
+   "radius": 0.5,
+   "height": 2.6,
+   "mass": 500,
+   "breakSpeed": -1,
+   "far": 220,
+   "note": "round green column pasted with posters: Spadina, Kensington, U of T"
+  },
+  {
+   "name": "sandwich_board",
+   "radius": 0.35,
+   "height": 1,
+   "mass": 9,
+   "breakSpeed": 2,
+   "far": 110,
+   "note": "A-frame board on the sidewalk in front of shops and cafes"
+  },
+  {
+   "name": "fruit_stand",
+   "radius": 1.3,
+   "height": 2.3,
+   "mass": 160,
+   "breakSpeed": 4,
+   "far": 200,
+   "note": "greengrocer display on the sidewalk under an awning: Spadina, Dundas, Kensington; stands against the shop front, faces the street"
+  },
+  {
+   "name": "crowd_barrier",
+   "radius": 1.15,
+   "height": 1.15,
+   "mass": 25,
+   "breakSpeed": 3,
+   "far": 180,
+   "note": "yellow steel crowd barrier, 2.3 m, track works and events"
+  },
+  {
+   "name": "toilet_portable",
+   "radius": 0.6,
+   "height": 2.3,
+   "mass": 100,
+   "breakSpeed": 6,
+   "far": 240,
+   "note": "portable toilet of a building site"
+  },
+  {
+   "name": "rolloff_bin",
+   "radius": 2.6,
+   "height": 1.9,
+   "mass": 3500,
+   "breakSpeed": -1,
+   "far": 300,
+   "note": "steel rubble container in the curb lane or behind hoarding, 6.7 m along its local x"
+  },
+  {
+   "name": "road_plate",
+   "radius": 1.5,
+   "height": 0.03,
+   "mass": 900,
+   "breakSpeed": 0,
+   "far": 140,
+   "note": "steel plate on the pavement, 1.6 to 2.4 by 3 to 4 m, no collision"
+  },
+  {
+   "name": "speed_sign_flex",
+   "radius": 0.05,
+   "height": 1.2,
+   "mass": 4,
+   "breakSpeed": 1,
+   "far": 160,
+   "note": "flexible post with a small speed sign on the centre line of two-lane streets, in pairs near schools"
+  },
+  {
+   "name": "gull",
+   "radius": 0.6,
+   "height": 0.4,
+   "mass": 0,
+   "breakSpeed": 0,
+   "far": 220,
+   "note": "ring-billed gulls: a few stand, a few circle; waterfront, parks, food courts"
+  }
+ ]
+}

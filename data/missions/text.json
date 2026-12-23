@@ -1,0 +1,134 @@
+{
+ "stations": [
+  {
+   "name": "THE ONES 98.2",
+   "tag": "Traffic and weather, together, whether you like it or not.",
+   "host": "PHILIPPA DUNNING-ADELEKE",
+   "links": [
+    "It's eight-oh-one. The westbound Gardiner is slow from the Don Valley to the idea of Mississauga.",
+    "We had a stalled vehicle on the northbound DVP at Bloor. Correction: it isn't stalled. That's the DVP.",
+    "It's {temp} degrees. With the wind it's less. With the lake it's personal.",
+    "On the TTC, no service on Line 1 between St Clair and Union for signal work. Shuttle buses are running. They've been running since Tuesday.",
+    "Queen Street is closed at Bay. If that's news to you, welcome back. A lot hasn't happened.",
+    "This report is brought to you by The Residences at Residence Park. Ninety per cent sold in 2021. Ninety-one now.",
+    "It's seven-eleven. This report has saved you no time. It was nice to talk.",
+    "There's a couch in the left lane of the Gardiner at Spadina. Drivers are slowing down to consider it.",
+    "Lake Shore is closed for a ride, a run, a walk or a parade. We've lost the sheet.",
+    "A listener reports a sports car on {road} doing {speed} in a forty. She'd like it known there used to be a camera there."
+   ],
+   "special": {"when": "After three crashes", "line": "We have another collision on {road}. One of the vehicles is always the same one."}
+  },
+  {
+   "name": "NEXT YEAR RADIO, AM 1967",
+   "tag": "It's always next year.",
+   "host": "DUTCHIE VANDERHOOF",
+   "links": [
+    "DUTCHIE: The record is {record}. I'd like to talk about next year.",
+    "DUTCHIE: Line two wants to fire everybody. Line three wants to know if you can fire them twice.",
+    "DUTCHIE: There were six teams in '67. A one-in-six chance, and we took it. Nobody gives us credit for that.",
+    "DUTCHIE: Colleen, a baby born the night we won. How old's he now? COLLEEN: Fifty-nine. DUTCHIE: How's he doing? COLLEEN: Bad knee. Still hopeful.",
+    "DUTCHIE: People ask how I stay positive. I don't. I stay up.",
+    "DUTCHIE: Power play's one for twenty-three. In fairness, the one was lovely.",
+    "DUTCHIE: I love baseball in December. Nobody's lost since September.",
+    "DUTCHIE: New to the city? Nobody's asking you to cheer. Give it one winter. You'll find out you have been.",
+    "COLLEEN: The women's team's quite good. DUTCHIE: Don't do that to me, Colleen.",
+    "COLLEEN: This hour is brought to you by Big Ray's Mattresses. DUTCHIE: Lie down. It's a long season."
+   ],
+   "special": {"when": "After a failed mission", "line": "DUTCHIE: Well. You learn more from those. We must be brilliant by now."}
+  },
+  {
+   "name": "THE THIRTY-FIVE 104.8",
+   "tag": "Quietly, it's us.",
+   "host": "MARGUERITE TOEWS-BAPTISTE",
+   "links": [
+    "This is The Thirty-Five. Thirty-five per cent by law, the rest by accident.",
+    "That was eleven minutes about a canoe. Next, the other side of the canoe.",
+    "This was recorded in a church in the Annex by four people who are now all professors.",
+    "We're at thirty-four point six for the week, so stay close. There'll be a fiddle.",
+    "This artist was born here and left at six months. We're counting it.",
+    "A dedication now, from Hamilton to Toronto. It just says, \"You could visit.\"",
+    "A love song about a highway between two places you've only ever driven past.",
+    "It's fourteen degrees in the studio. A man came about the radiator. He said it was original.",
+    "There's a loon on that track. The loon is also Canadian. Every bit helps.",
+    "If you're crossing the Viaduct right now, look south. That's the whole segment. Good night."
+   ],
+   "special": {"when": "When snow starts", "line": "It's snowing. I'm putting on the long one."}
+  },
+  {
+   "name": "BASEMENT 91.4",
+   "tag": "Mind your head.",
+   "host": "AUNTIE REG",
+   "links": [
+    "You're in the basement. Shoes off. I don't care that it's radio.",
+    "This one's for everybody on the last 510 with their hood up and one earphone in.",
+    "Big up Regent. Big up Kensington. Big up Parkdale. Liberty Village, I see you. It's not your fault.",
+    "My mother says turn it down. My mother is also the landlord.",
+    "No requests. We did requests last week and look what happened.",
+    "Grey hatchback in the laneway, you're blocking somebody. You know who you are, Andre.",
+    "The yutes say \"ahlie.\" I say \"is it not so.\" Same thing. Mine has better posture.",
+    "Carnival's in {days_to_carnival} days. Start the gym or start the excuse.",
+    "The producer made this at four in the morning on headphones, because of the condo board.",
+    "Last song. Then one more. Then the big light comes on. Text when you reach."
+   ],
+   "special": {"when": "After 02:00", "line": "It's past two. Drive nice. Somebody's mother is asleep and somebody's isn't."}
+  }
+ ],
+ "facts": [
+  "On 5 March 2007 the Gardiner Expressway was closed because ice was falling off the CN Tower.",
+  "Front Street was the front. The lake came up to it. Almost a kilometre of city has been added since the 1850s.",
+  "Davenport Road is older than the grid. It was a trail along the beach of a lake left by the ice age. Its name in Ojibwe, Gete-Onigaming, means \"at the old portage.\"",
+  "The Bloor Viaduct was built with a deck for trains in 1918. The trains arrived in 1966.",
+  "There is a second platform under Bay Station. Riders used it for six months in 1966. Film crews have used it since.",
+  "Toronto's streetcar rails are 1,495 mm apart, 60 mm wider than standard, so wagons could share them and trains couldn't.",
+  "If a streetcar's doors are open, stop two metres behind them. Passing can cost up to $183.25 and three points.",
+  "Toronto had 150 speed cameras. They were banned on 14 November 2025. A city study found drivers got faster at 101 of 104 sites.",
+  "The Toronto Islands were attached to the city until a storm on 13 April 1858. About 600 people live there now, with no cars. The waiting list for a house has 500 names, drawn by lottery.",
+  "The ferry to the island airport crosses 121 metres in about 90 seconds.",
+  "The lighthouse on the Islands was built 7.6 m from the water. The beach kept growing. It's now about 100 m inland.",
+  "The stone tower on King Street with the bearded heads was the tallest building in the British Empire for about thirty years.",
+  "The gold tower at Front and Bay has 2,500 ounces of real gold in its windows.",
+  "City councillors refused the architect of Old City Hall a plaque. He had \"EJ LENNOX ARCHITECT AD 1898\" carved under the eaves instead.",
+  "The Princes' Gates are named for two princes. The apostrophe goes after the s.",
+  "The light on top of the Canada Life Building is a forecast. Green clear, orange cloud, flashing orange rain, flashing white snow.",
+  "Casa Loma has 98 rooms. The city took it for unpaid taxes in 1924. During the war, sonar was built in the stables behind a sign that said it was being repaired.",
+  "The Winter Garden is a theatre on top of another theatre. The leaves on its ceiling are real.",
+  "Toronto's raccoon-resistant green bins came with a 31-million-dollar contract. Some raccoons got in anyway.",
+  "A raccoon you've trapped must be let go within one kilometre and one day. It's in the regulations.",
+  "In July 2015 a dead raccoon lay on Yonge Street for about fourteen hours. People brought candles and a card. Since 2025 he has a plaque.",
+  "On a street with no sign you can park for three hours. In 2025 the city wrote 139,059 tickets to people who forgot.",
+  "The Don Valley Parkway was designed for 60,000 vehicles a day. It carries about 100,000.",
+  "At least 35 per cent of the popular music on Canadian commercial radio must be Canadian.",
+  "The PATH has about 30 km of tunnels and 1,200 shops. Its colours are a compass: red south, orange west, blue north, yellow east.",
+  "SkyTower on Yonge topped out in 2026 at 351.8 m, the tallest building in Canada. The CN Tower is 553.3 m, but it isn't a building.",
+  "\"Spadina\" is from ishpadinaa, Ojibwe for a sudden rise in the land. You say it one way for the street and another for the house.",
+  "\"Toronto\" is from tkaronto, Mohawk for \"where there are trees standing in the water.\" It meant a place near Orillia.",
+  "A steamship shaped like a rolling pin was buried near the foot of the city in 1927. Nobody agrees exactly where.",
+  "Crawford Street crosses a bridge you can't see. The valley was filled in around it with earth from the subway.",
+  "The World's Biggest Bookstore had been a bowling alley. Now it's condos.",
+  "Maple Leaf Gardens was built in five months and two weeks. Queen Street has been closed at Yonge since May 2023.",
+  "On 25 January 2026, 46 cm of snow fell on the airport in a day, a record. Next season there was none to measure by 20 December.",
+  "When a new light rail line opened in December 2025, a man raced it on foot. He won by nearly 18 minutes.",
+  "In 1981 a downtown mall tied ribbons on the necks of its sixty sculpted geese. The artist went to court for the geese. He won.",
+  "Yonge Street was listed as the longest street in the world until about 1999. Then somebody checked. It's about 56 km.",
+  "A legal parking space in Toronto is 5.6 by 2.6 metres. So are some bedrooms."
+ ],
+ "callbacks": {
+  "M01": ["THE ONES", "The crane on One Bloor is nearly down. The crew thanks whoever brought the coffee. It was stone cold. They were thrilled."],
+  "M04": ["DUTCHIE", "Beer league last night, nothing-nothing. One of the goalies was a car."],
+  "M08": ["THE ONES", "A raccoon has been returned to Trinity Bellwoods. It has asked us not to say which bin."],
+  "M10": ["THE ONES", "The right lane is blocked at Front and Cherry. It's the Hendersons."],
+  "M12": ["MARGUERITE", "A film shot on Bay Street has been shelved for looking too much like Bay Street."],
+  "M13": ["DUTCHIE", "Fella rehearsed the parade again this morning. I went down. I waved."],
+  "M15": ["MARGUERITE", "That was the Jun Villanueva Trio. The bass came home by streetcar."],
+  "M17": ["AUNTIE REG", "Big up the new family on the fourteenth floor. Take the left elevator."]
+ },
+ "fail": [
+  "Nobody's hurt. Somebody's late.",
+  "That's all right. I've had worse on the 29 Dufferin.",
+  "Let's call that a rehearsal.",
+  "Again, driver. Slower where it's slow.",
+  "I'll tell them there was traffic. There's always traffic.",
+  "I've closed the window so you can't hear me sigh."
+ ],
+ "opening": ["Driver, it's Bev. You said seven. It's twenty past, so in this city you're early.", "Somebody outside Union has a tray for you. Get off at Bay, go under the trains, stop where it gets light."]
+}

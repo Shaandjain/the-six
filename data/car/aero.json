@@ -1,0 +1,27 @@
+{
+ "about": "written by tools/car/parts/aero.py: hinge of the flap (up = radians that lift the trailing edge from flat to high downforce), place of the number plate, pattern of the mesh_black slot in uv metres, triangles per group",
+ "flap": {
+  "pivot": [
+   0.0,
+   1.2913,
+   2.1243
+  ],
+  "axis": [
+   1,
+   0,
+   0
+  ],
+  "up": 0.4868
+ },
+ "triangles": {
+  "wing_main": 1500,
+  "flap": 1822,
+  "endplates": 2352,
+  "wing_hardware": 2820,
+  "necks": 6064,
+  "splitter": 1552,
+  "corner_blades": 1784,
+  "grille": 1452,
+  "hood_outlets": 2836
+ }
+}

@@ -1,0 +1,330 @@
+# Definitions of the measured curves and points.
+# C name side kind ctrl ends group note      side S pair / C crosses the centre line (stored x >= 0) / R, L one side only; kind line (dark gap) or step (edge); ctrl = spline control points; ends: o closed (for C: a loop that crosses the centre line twice), a,b named points at start and end, - free; options before the note: init=photo whose trace starts the 3D curve, s=smoothness (larger = freer), plane=axis:value:sigma, wall=curve:inset:sigma (stays above or below that curve), start=x,y,z;x,y,z... rough 3D start
+# A alias curve                              a trace called alias is a piece of that curve
+# N name group note                          what a point is
+C arch_f S step 18 arch_ff,arch_rf side front wheel arch: outer edge of the painted fender lip, from its lower front corner over the wheel to the side crease
+A arch_f1 arch_f
+C arch_r S step 22 - side rear wheel arch: outer edge of the painted lip, from the sill over the wheel to the rear crease
+A arch_r1 arch_r
+C arch_lip_f S step 12 - side crease above the front arch lip
+A lipcrease_f1 arch_lip_f
+C bumper_rear S step 10 arch_ff,- side s=.3 front bumper: painted edge ahead of the wheel, from the fender lip to the black corner piece
+C arch_trim S step 9 arch_ff,- side s=.3 black strip on the wheel side of that edge: its outer edge
+C corner_rear S step 14 fblade_tr,split_end side black corner piece ahead of the front wheel: rear edge (front boundary of the wheel opening)
+C corner_low S step 12 -,split_end side s=.3 black corner piece: lower edge with the small guide vane behind the splitter
+C arch_lip_r S step 14 - side crease above the rear arch lip
+A lipcrease_r1 arch_lip_r
+C louvre S step 34 o side s=1 outline of the black louvre plate on the front fender
+A louv_low louvre
+A louv_up_tail louvre
+C crease_side S step 12 arch_rf,- side side crease from the front arch across the door
+A crease_f0 crease_side
+A crease_f crease_side
+C door_front S line 14 door_ft,door_fb side door shut line, leading edge
+A door_front_up door_front
+A door_front_low door_front
+C door_rear S line 26 door_fb,door_rt side init=141 door shut line, bottom and trailing edge up to the belt line
+A door_bot door_rear
+A door_rear_up door_rear
+C dlo S step 36 dlo_f,dlo_f side s=.12 side window outline: upper edge back to the rounded rear tip, then the belt line forward
+A dlo_top dlo
+A dlo_bot dlo
+C bpillar S line 6 bp_top,bp_bot side gap between door glass and rear side window
+C skirt_low S step 14 - side lower edge of the black side skirt
+C skirt_step S line 10 - side side skirt: upper joint of the lower flange
+C sill_paint S step 14 - side lower edge of the painted sill
+C intake S step 26 o side s=1 side air intake outline
+A intake_rear intake
+A intake_front intake
+A intake_bot intake
+C handle S step 16 o side s=1 plane=x:.853:.01 door handle outline with its recess
+C blade_f S step 16 - side blade behind the front wheel: upper and rear edge
+A blade_s blade_f
+C blade_f_front S step 9 - side blade behind the front wheel: front edge
+A blade_s_front blade_f_front
+C blade_r S step 14 - rear blade behind the rear wheel: upper and rear edge
+C blade_r_front S step 9 - rear plane=x:.915:.02 blade behind the rear wheel: front edge
+C seam_rear S line 9 seam_arch,tl_f rear bumper shut line from the rear arch to the tail lamp
+C crease_r C step 18 -,arch_rr rear start=0,.675,2.2905;.15,.676,2.2845;.3,.677,2.2695;.42,.677,2.2475;.55,.676,2.2195;.622,.674,2.1925;.672,.671,2.1445;.716,.667,2.0805;.76,.659,1.9825;.804,.65,1.8865;.845,.64,1.7915;.885,.632,1.6975;.924,.626,1.6055;.94,.619,1.5185 rear crease right across the bumper: soft in the middle, sharp at the wheel
+C reflector S step 14 o rear s=1 red reflector outline
+C lidseam S line 9 lidseam_up,lidseam_low rear engine lid shut line, side
+C lamp_low C step 34 -,tl_f rear s=.2 painted edge of the bumper below the light bar and around the lower edge of the lamp (steps down at the lamp's inner end)
+C lamp_up C step 22 -,tl_f rear painted edge of the engine lid and quarter panel above the lamps and the light bar
+C rwin_side S step 10 - rear rear window, side edge
+C endplate S step 30 o wing s=1 wing end plate outline
+C head S step 24 o front headlamp outline
+A head_low head
+A head_front head
+C hood_side S line 22 - front front lid shut line, side
+C hood_front C line 12 - front front lid shut line, front edge
+C cowl C step 12 - front rear edge of the front lid
+C seam_front S line 14 hoodcorner_f,fbl_arch front bumper shut line from the front lid to the arch
+C stripe_in S step 16 - front inner edge of the side band of the front lid
+C ctr_stripe S step 9 - front edge of the centre band of the front lid
+C vent_in S step 9 - front hood outlet insert: inner edge along the centre band
+C vent_front S step 14 - front s=.1 hood outlet insert: front edge and rounded outer front corner
+C vent_rear S step 9 - front s=.1 hood outlet: painted edge above the mesh
+C vent_out S step 6 - front hood outlet: outer edge of the mesh opening
+C vent_lip S step 9 - front hood outlet insert: upper edge of the front lip
+C vent_step S step 24 - front s=.2 hood outlet insert: stepped edge of the four louvre plates, from the rear tip forward
+C vent_fold S step 10 - front hood outlet insert: fold between the flat plate and the louvre stack
+C splitter C step 24 - front plane=y:.108:.008 splitter: outermost edge
+C split_edge C step 20 - front wall=splitter:0:.004 start=0,.12,-2.257;.142,.12,-2.249;.289,.12,-2.223;.436,.12,-2.195;.567,.12,-2.122;.692,.122,-2.038;.813,.13,-1.952;.9,.13,-1.86 splitter: crease between its upper face and the front face
+C split_low C step 18 - front wall=splitter:.004:.008 start=0,.085,-2.257;.142,.085,-2.249;.289,.085,-2.223;.436,.085,-2.195;.567,.09,-2.122;.692,.095,-2.038;.813,.1,-1.952 splitter: lower edge of the front face
+C blade_nose S step 9 - front rear edge of the black blade at the bumper corner, ahead of the wheel
+C wing_main_le C step 14 -,wing_le_o wing plane=y:1.221:.006 start=0,1.221,1.867;.31,1.221,1.86;.55,1.221,1.84;.83,1.221,1.815 main plane, leading edge
+C wing_main_te C step 9 -,wing_te_o wing main plane, trailing edge: crease between its back and the belly
+C wing_flap_le C step 9 - wing plane=y:1.255:.01 start=0,1.255,2.06;.4,1.255,2.06;.82,1.255,2.06 flap, front edge seen from above
+C wing_flap_te C step 9 -,flap_te_o wing wall=wing_flap_te_up:.011:.005 start=0,1.268,2.2215;.4,1.268,2.2215;.78,1.268,2.2215 flap, trailing edge (flap flat): low drag position
+C wing_flap_te_up C step 9 - wing start=0,1.31,2.2115;.4,1.31,2.2115;.82,1.31,2.2115 wing flap, trailing edge, flap raised: high downforce position
+C wing_top C step 9 - wing plane=z:1.935:.02 start=0,1.247,1.935;.4,1.247,1.935;.82,1.247,1.935 main plane: highest line of its back
+C wing_belly C step 9 - wing plane=z:1.905:.02 start=0,1.18,1.905;.4,1.175,1.905;.78,1.17,1.905 main plane: lowest line of the belly
+C neck_front S step 18 - wing plane=x:.31:.02 swan neck: front and upper edge from the foot to the tip
+C neck_in S step 6 - wing plane=x:.31:.02 swan neck: underside of the hook
+C neck_rear S step 7 - wing plane=x:.31:.02 swan neck: rear edge of the rear leg
+C neck_hole S step 14 - wing plane=x:.31:.02 swan neck: opening between the legs, front foot to apex to rear foot
+C mirror_rim S step 18 o side s=1 mirror: rim around the glass
+C mirror_split S step 7 - side mirror: joint between carbon cap and painted shell
+C roof_rear C step 9 - roof start=0,1.245,.72;.2,1.24,.72;.35,1.22,.715;.45,1.19,.71 rear edge of the roof panel, upper edge of the rear glass
+C rglass_low C step 10 - rear lower edge of the rear glass
+C pillar_in S step 9 pc_bot_f,- front painted front corner: inner edge
+C pillar_out S step 14 pc_bot_r,- front painted front corner: outer edge
+C pillar_bot S step 8 pc_bot_r,pc_bot_f front painted front corner: lower edge
+C drl S step 16 -,drl_in front bumper light slot: upper edge
+C band_low C step 12 - front init=139 lower edge of the painted nose above the grille
+C mesh C step 22 o front s=.4 start=0,.307,-2.247;.12,.307,-2.246;.25,.305,-2.23;.38,.303,-2.205;.44,.298,-2.19;.475,.28,-2.175;.495,.24,-2.15;.505,.17,-2.135;.495,.14,-2.13;.45,.128,-2.16;.4,.127,-2.186;.31,.127,-2.218;.2,.127,-2.232;0,.127,-2.24 grille opening outline
+C marker S step 20 o front s=1 side marker lamp outline
+C split_top C line 12 - front joint between bumper and splitter
+C ws_side S step 12 - glass windscreen, side edge
+C ws_top C step 9 - glass windscreen, upper edge
+C ws_base C step 12 - glass windscreen, lower visible edge
+A ws_glass_low ws_base
+C fuelflap R line 14 o side s=1 fuel flap, right-hand fender only
+C fin_top S step 14 fin_f,fin_rt roof s=.5 roof fin: upper edge
+C fin_foot S step 8 fin_f,fin_rb roof roof fin: foot line on the outside
+C duck_edge C step 12 - rear trailing edge of the spoiler lip
+C roof_rail S step 14 - roof joint between roof panel and side frame
+C band_rear C step 30 -,pr_bot_f rear s=.15 lower edge of the painted rear bumper, around the corner and down to the tip in front of the blade
+C duck_low C step 10 - rear crease under the spoiler lip
+C bar_red_up C step 14 - rear light bar, upper edge of the red strip
+C bar_red_low C step 14 - rear light bar, lower edge of the red strip
+C panel_rear C step 16 -,lidseam_up rear s=.15 rear edge of the black louvred engine cover in the lid
+C plate_side S step 5 - rear side edge of the number plate recess
+C valance C step 20 - rear lower edge of the black rear bumper above the diffuser
+C diff_edge C step 14 - rear trailing edge of the diffuser plate
+C diff_side S step 12 - rear diffuser plate: outer lip, from its lower front end up and inwards along the trailing edge
+C bumper_low S step 18 notch_r,- rear black rear bumper: lower edge behind the wheel, around the corner and up along the diffuser opening
+C exh_frame C step 14 o rear plane=z:2.27:.01 surround of the two exhaust tips
+C exh_ring S step 10 o rear s=1 outer edge of an exhaust tip
+# read points: what they are
+N arch_ff side fender lip: lower front corner, where the bumper begins
+N arch_rf side front arch: rear end of the lip on the side crease
+N arch_rr rear rear arch: rear end of the lip on the rear crease
+N bp_bot side gap between door glass and rear side window, lower end on the belt line
+N bp_top side the same gap, upper end
+N crest front centre of the emblem on the nose
+N dlo_f side front corner of the side windows, behind the mirror
+N door_fb side door: lower front corner
+N door_fc side door front edge where it crosses the side crease
+N door_ft side door: upper front corner on the belt line
+N door_rt side door: upper rear corner on the belt line
+N drl_in front bumper light slot: inner tip
+N mirror_foot side mirror: middle of the foot on the door
+N notch_r rear black rear bumper: lower front corner behind the wheel
+N duck_tip rear spoiler lip: outer rear corner
+N ep_bf wing end plate: lower front corner
+N ep_br wing end plate: lower rear corner
+N ep_tr wing end plate: upper rear corner
+N exh rear centre of an exhaust tip, outer ring
+N fbl_arch front bumper seam where it meets the wheel opening
+N fblade_tr front black corner piece: upper corner on the wheel opening
+N fin_f roof roof fin: front foot
+N fin_rb roof roof fin: rear lower corner
+N fin_rt roof roof fin: rear upper corner
+N handle_f side door handle recess: front end
+N handle_r side door handle recess: rear end
+N hoodcorner_f front front lid: front corner, where bumper seam and lid gap meet
+N hub_f side front wheel: centre of the hub face
+N hub_r side rear wheel: centre of the hub face
+N intake_bot side side air intake: lowest point
+N intake_top side side air intake: upper tip
+N lamp_step rear painted bumper edge at the step beside the light bar lettering
+N lidseam_low rear engine lid seam: lower end at the lamp
+N lidseam_up rear engine lid seam: upper end at the black cover
+N louv_f side fender louvre: front tip
+N louv_rl side fender louvre: lower rear tip
+N louv_ru side fender louvre: upper rear corner
+N mirror_o side mirror: outermost point (overall width with mirrors)
+N pc_bot_f front painted front corner: lower inner tip
+N pc_bot_r front painted front corner: lower outer tip
+N plate_low rear number plate recess: lower corner
+N pr_bot_f rear painted rear corner: lowest point at the blade
+N pr_bot_r rear painted rear corner: lower rear tip
+N refl_f rear reflector: outer tip
+N refl_r rear reflector: inner tip
+N rwin_uc rear rear glass: upper corner
+N seam_arch rear rear bumper seam where it meets the rear arch
+N sensor_i rear rear bumper: inner parking sensor
+N sensor_o rear rear bumper: outer parking sensor
+N sill_r side lower rear end of the painted sill at the rear wheel
+N smk_fl front side marker lamp: lower front corner
+N smk_ru front side marker lamp: upper rear corner
+N split_end front black corner piece: lower rear corner ahead of the wheel
+N strake1_low rear outer diffuser fin: lower rear corner
+N strake2_low rear middle diffuser fin: lower rear corner
+N strake3_low rear inner diffuser fin: lower rear corner
+N tl_f rear tail lamp: front tip
+N tl_in rear tail lamp: inner end of the red lens
+N tow_f front centre of the round tow eye cover, front bumper
+N tow_r rear centre of the round tow eye cover, rear bumper
+N up_apex wing swan neck: top of the opening between the legs
+N up_ff wing swan neck: front leg, front foot on the engine cover
+N up_fr wing swan neck: front leg, rear foot
+N up_rr wing swan neck: rear leg, rear foot at the spoiler lip
+N vent_fi front hood outlet: inner front corner
+N vent_ri front hood outlet: inner rear corner
+N wing_le_o wing main plane: foremost point of the leading edge at the end plate
+N wing_te_o wing main plane: trailing edge at the end plate
+N flap_te_o wing flap: trailing edge, outer end before the fillet, flap flat
+N ws_low glass windscreen: lower corner of the glass at the side
+N ws_top glass windscreen: upper corner of the glass
+# points taken from curves: D name curve rule group note; rule = start, end, mid, a fraction of the length, or the extreme in a direction (+y = highest)
+D lamp_top head +y front headlamp: highest point
+D lamp_bot head -y front headlamp: lowest point
+D lamp_in head -x front headlamp: innermost point
+D lamp_out head +x front headlamp: outermost point
+D lamp_front head -z front headlamp: foremost point
+D lamp_rear head +z front headlamp: rearmost point
+D drl_out drl start front bumper light slot: outer end
+D hood_front_c hood_front start front front lid: front edge on the centre line
+D hood_front_o hood_front end front front lid: front edge at the start of the corner rounding
+D hood_side_f hood_side start front front lid: side gap at the start of the front corner rounding
+D hoodcorner_r hood_side end front front lid: rear corner at the windscreen
+D cowl_c cowl start front front lid: rear edge on the centre line
+D cowl_o cowl end front front lid: rear edge, outer end
+D stripe_in_r stripe_in start front side band of the lid: inner edge, rear end
+D stripe_in_f stripe_in end front side band of the lid: inner edge, front end
+D ctr_stripe_r ctr_stripe start front centre band of the lid, rear end
+D ctr_stripe_f ctr_stripe end front centre band of the lid, front end
+D vent_rear_i vent_rear start front hood outlet: painted edge above the mesh, inner end
+D vent_rear_o vent_rear end front hood outlet: painted edge above the mesh, outer end
+D vent_front_i vent_front start front hood outlet: front edge, inner end
+D vent_front_o vent_front +x front hood outlet: outermost point
+D seam_front_mid seam_front mid front bumper seam below the headlamp
+D pillar_in_top pillar_in end front painted front corner: upper end of the inner edge
+D pillar_out_top pillar_out end front painted front corner: edge above the black piece, rear end
+D pillar_out_mid pillar_out mid front painted front corner: outer edge, half height
+D band_low_c band_low start front painted nose: lower edge on the centre line
+D band_low_o band_low end front painted nose: lower edge, outer end
+D mesh_top_c mesh start front grille opening: upper edge on the centre line
+D mesh_low_c mesh end front grille opening: lower edge on the centre line
+D mesh_out mesh +x front grille opening: outermost point
+D split_top_c split_top start front joint of bumper and splitter on the centre line
+D split_top_o split_top end front joint of bumper and splitter, outer end
+D splitter_c splitter start front splitter: foremost point on the centre line
+D splitter_o splitter +x front splitter: outermost point
+D split_edge_c split_edge start front splitter: upper edge of the front face, centre
+D split_edge_o split_edge end front splitter: upper edge of the front face, outer end
+D split_low_c split_low start front splitter: lower edge of the front face, centre
+D corner_low_f corner_low start side black corner piece: where its lower edge leaves the splitter
+D corner_rear_mid corner_rear mid side black corner piece: rear edge, half height
+D slot_f_top blade_nose start front air slot ahead of the front wheel: front edge, upper end
+D slot_f_low blade_nose end front air slot ahead of the front wheel: front edge, lower end
+D marker_top marker +y front side marker lamp: highest point
+D marker_low marker -y front side marker lamp: lowest point
+D marker_f marker -z front side marker lamp: foremost point
+D marker_r marker +z front side marker lamp: rearmost point
+D arch_f_top arch_f +y side front arch: highest point of the opening
+D arch_f_out arch_f +x side front arch: outermost point of the lip
+D arch_lip_f_top arch_lip_f +y side front arch: highest point of the crease above the lip
+D arch_r_top arch_r +y side rear arch: highest point of the opening
+D arch_r_out arch_r +x side rear arch: outermost point of the lip
+D arch_r_low arch_r start side rear arch: lower front end at the sill
+D arch_lip_r_top arch_lip_r +y side rear arch: highest point of the crease above the lip
+D arch_lip_r_f arch_lip_r start side rear arch: crease above the lip, front end
+D louv_top louvre +y side fender louvre: highest point
+D crease_side_r crease_side end side side crease: where it fades out in the door
+D dlo_top dlo +y side side windows: highest point
+D dlo_r dlo +z side side windows: rear tip
+D sill_f sill_paint start side painted sill: lower edge, front end
+D sill_mid sill_paint mid side painted sill: lower edge, middle
+D intake_f intake -z side side air intake: foremost point
+D intake_r intake +z side side air intake: rearmost point
+D blade_f_top blade_f start side blade behind the front wheel: upper front corner
+D blade_f_low blade_f end side blade behind the front wheel: lower rear corner
+D blade_f_front_low blade_f_front end side blade behind the front wheel: lower front corner
+D blade_r_top blade_r start rear blade behind the rear wheel: upper front corner
+D blade_r_low blade_r end rear blade behind the rear wheel: lower rear corner
+D blade_r_front_top blade_r_front start rear blade behind the rear wheel: front edge, upper end
+D blade_r_front_low blade_r_front end rear blade behind the rear wheel: front edge, lower end
+D crease_r_mid crease_r .5 rear rear crease at the rear corner
+D crease_r_c crease_r start rear rear crease on the centre line
+D refl_top reflector +y rear reflector: highest point
+D refl_low reflector -y rear reflector: lowest point
+D lamp_low_c lamp_low start rear painted bumper edge below the light bar, centre
+D tl_low lamp_low -y rear painted bumper edge: lowest point below the lamp
+D lamp_up_c lamp_up start rear painted lid edge above the light bar, centre
+D rwin_side_top rwin_side start rear rear glass: side edge, upper end
+D rwin_side_low rwin_side end rear rear glass: side edge, lower end
+D rglass_low_c rglass_low start rear rear glass: lower edge, centre
+D rglass_low_o rglass_low end rear rear glass: lower edge, outer end
+D roof_rear_c roof_rear start roof rear edge of the roof panel, centre
+D roof_rear_o roof_rear end roof rear edge of the roof panel, outer end
+D roof_rail_f roof_rail start roof roof joint: front end
+D roof_rail_mid roof_rail mid roof roof joint: middle
+D roof_rail_r roof_rail end roof roof joint: rear end
+D fin_top_max fin_top +y roof roof fin: highest point
+D ep_top endplate +y wing end plate: highest point (overall height of the car)
+D ep_front endplate -z wing end plate: foremost point
+D ep_low endplate -y wing end plate: lowest point
+D ep_rear endplate +z wing end plate: rearmost point
+D wing_le_c wing_main_le start wing main plane: leading edge, centre
+D wing_te_c wing_main_te start wing main plane: trailing edge, centre
+D wing_top_c wing_top start wing main plane: highest line, centre
+D wing_top_o wing_top end wing main plane: highest line, outer end
+D wing_belly_c wing_belly start wing main plane: lowest line, centre
+D wing_belly_o wing_belly end wing main plane: lowest line, outer end
+D flap_le_c wing_flap_le start wing flap: leading edge, centre
+D flap_le_o wing_flap_le end wing flap: leading edge at the end plate
+D flap_te_c wing_flap_te start wing flap: trailing edge, centre, flap flat
+D flap_up_te_c wing_flap_te_up start wing flap: trailing edge, centre, flap raised
+D flap_up_te_o wing_flap_te_up end wing flap: trailing edge, outer end, flap raised
+D neck_tip neck_front end wing swan neck: rear tip on top of the wing
+D neck_top neck_front +y wing swan neck: highest point
+D neck_bend neck_front .5 wing swan neck: front edge, middle
+D mirror_top mirror_rim +y side mirror rim: highest point
+D mirror_low mirror_rim -y side mirror rim: lowest point
+D mirror_out mirror_rim +x side mirror rim: outermost point
+D mirror_in mirror_rim -x side mirror rim: innermost point
+D mirror_split_o mirror_split start side mirror: cap joint, outer end
+D mirror_split_i mirror_split end side mirror: cap joint, inner end
+D ws_side_mid ws_side mid glass windscreen: side edge, middle
+D ws_top_c ws_top start glass windscreen: upper edge, centre
+D ws_top_o ws_top end glass windscreen: upper edge, outer end
+D ws_base_c ws_base start glass windscreen: lower visible edge, centre
+D ws_base_o ws_base end glass windscreen: lower visible edge, outer end
+D flap_fuel_top fuelflap +y side fuel flap: highest point, right side only
+D flap_fuel_low fuelflap -y side fuel flap: lowest point
+D flap_fuel_f fuelflap -z side fuel flap: foremost point
+D flap_fuel_r fuelflap +z side fuel flap: rearmost point
+D duck_c duck_edge start rear spoiler lip: trailing edge, centre
+D duck_o duck_edge end rear spoiler lip: trailing edge, outer end
+D duck_low_c duck_low start rear crease under the spoiler lip, centre
+D duck_low_o duck_low end rear crease under the spoiler lip, outer end
+D band_rear_c band_rear start rear painted rear bumper: lower edge, centre
+D band_rear_corner band_rear .5 rear painted rear bumper: lower edge near the outer corner
+D panel_rear_c panel_rear start rear black engine cover: rear edge, centre
+D plate_top plate_side start rear number plate recess: upper corner
+D valance_c valance start rear black rear bumper: lower edge, centre
+D valance_o valance end rear black rear bumper: lower edge, outer end
+D diff_edge_c diff_edge start rear diffuser: trailing edge, centre
+D diff_edge_o diff_edge end rear diffuser: trailing edge, outer end
+D exh_frame_top exh_frame start rear exhaust surround: upper edge, centre
+D exh_frame_low exh_frame end rear exhaust surround: lower edge, centre
+D exh_frame_o exh_frame +x rear exhaust surround: outermost point
+D exh_top exh_ring +y rear exhaust tip: highest point
+D exh_low exh_ring -y rear exhaust tip: lowest point
+D exh_out exh_ring +x rear exhaust tip: outermost point
+D bar_up_c bar_red_up start rear red strip: upper edge, centre
+D bar_low_c bar_red_low start rear red strip: lower edge, centre
+D bar_low_o bar_red_low end rear red strip: lower edge, outer end
